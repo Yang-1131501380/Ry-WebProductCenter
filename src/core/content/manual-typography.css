@@ -1,0 +1,309 @@
+[data-site-content] {
+  min-width: 0;
+  color: var(--ry-text);
+}
+
+[data-site-content] > :first-child {
+  margin-top: 0;
+}
+
+[data-site-content] a {
+  color: var(--ry-link);
+}
+
+[data-site-content] a:hover {
+  color: var(--ry-link-hover);
+}
+
+:is(.tiptap, [data-site-content]) {
+  font-size: var(--ry-font-size-body);
+  line-height: var(--ry-line-height-body);
+}
+
+:is(.tiptap, [data-site-content]) h1 {
+  margin-bottom: var(--ry-title-space-after);
+  letter-spacing: -0.035em;
+}
+
+:is(.tiptap, [data-site-content]) h2 {
+  margin-top: var(--ry-heading-space-before);
+  padding-top: 0;
+  padding-bottom: 0;
+  border-top: 0;
+  border-bottom: 0;
+  letter-spacing: -0.02em;
+}
+
+:is(.tiptap, [data-site-content]) h3 {
+  margin-top: var(--ry-subheading-space-before);
+}
+
+:is(.tiptap, [data-site-content]) :is(h4, h5, h6) {
+  margin-top: var(--ry-minor-heading-space-before);
+}
+
+:is(.tiptap, [data-site-content]) :is(h2, h3, h4, h5, h6) {
+  margin-bottom: var(--ry-heading-space-after);
+}
+
+:is(.tiptap, [data-site-content]) mjx-container {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+:is(.tiptap, [data-site-content]) p,
+:is(.tiptap, [data-site-content]) li {
+  color: var(--ry-text);
+  overflow-wrap: break-word;
+}
+
+:is(.tiptap, [data-site-content]) mark {
+  background: #fff0a6;
+  color: var(--ry-action-text);
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+:root {
+  /* 编辑画布与资料站共用正文排版；列布局位于 shared/site/page-frame.css。 */
+  --manual-code-background: var(--ry-markdown-code-background);
+  --manual-table-background: var(--ry-table-background);
+  --manual-table-header: var(--ry-table-header);
+  --manual-table-border: var(--ry-table-border);
+  --manual-table-stripe: var(--ry-table-stripe);
+  --manual-table-hover: var(--ry-table-hover);
+  --manual-table-text: var(--ry-text);
+  --manual-table-padding-x: 10px;
+  --manual-table-column-default: 4.5em;
+  --manual-table-column-compact: 2em;
+  --manual-table-column-text: 9em;
+  --manual-image-display-width: 560px;
+  --manual-image-width-limit: var(--ry-image-width-limit, 640px);
+  --manual-image-height-limit: var(--ry-image-height-limit, min(60vh, 480px));
+  --manual-image-content-width: var(--ry-image-content-width, 85%);
+}
+
+:is(.tiptap, [data-site-content].manual-page) {
+  --manual-image-display-width: 560px;
+  --manual-image-width-limit: var(--ry-image-width-limit, 640px);
+  --manual-image-height-limit: var(--ry-image-height-limit, min(60vh, 480px));
+  --manual-image-content-width: var(--ry-image-content-width, 85%);
+  --ry-font-size-body: 12px;
+  --ry-font-size-table: 12px;
+  --ry-line-height-body: 1.8;
+  --ry-line-height-table: 1.65;
+  --ry-table-cell-padding: 8px var(--manual-table-padding-x);
+  --manual-text: var(--ry-text);
+  --manual-border: var(--ry-table-border);
+  --manual-header: var(--ry-table-header);
+  --manual-code: var(--manual-code-background);
+  --manual-quote: var(--ry-background-soft);
+  --ry-default-content-font: Inter, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-family: var(--ry-font-body, var(--ry-font-base, var(--ry-default-content-font)));
+  font-size: var(--ry-font-size-body);
+  line-height: var(--ry-line-height-body);
+  color: var(--manual-text);
+  overflow-wrap: anywhere;
+}
+
+:is(.dark, [data-theme='dark']) [data-site-content].manual-page {
+  --manual-text: var(--ry-text);
+  --manual-border: var(--ry-divider);
+  --manual-header: var(--ry-background-soft);
+  --manual-code: var(--ry-markdown-code-background);
+  --manual-quote: var(--ry-background-soft);
+}
+
+:is(.tiptap, [data-site-content].manual-page) p {
+  margin: 0 0 var(--ry-content-space);
+  color: inherit;
+  line-height: inherit;
+  overflow-wrap: anywhere;
+}
+
+:is(.tiptap, [data-site-content].manual-page) > :first-child {
+  margin-top: 0;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(h1, h2, h3, h4, h5, h6) {
+  margin: 20px 0 var(--ry-heading-space-after);
+  padding: 0;
+  border: 0;
+  font-family: var(--ry-font-heading, var(--ry-default-content-font));
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(h1, h2, h3, h4, h5, h6)[tabindex="-1"]:focus {
+  outline: none;
+}
+
+:is(.tiptap, [data-site-content].manual-page) mjx-container {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+:is(.tiptap, [data-site-content].manual-page) h1 {
+  margin-bottom: var(--ry-title-space-after);
+  letter-spacing: -0.035em;
+  font-size: 3rem;
+}
+
+:is(.tiptap, [data-site-content].manual-page) h2 {
+  margin-top: var(--ry-heading-space-before);
+  padding-top: 0;
+  padding-bottom: 0;
+  border-top: 0;
+  border-bottom: 0;
+  letter-spacing: -0.02em;
+  font-size: 2rem;
+}
+
+:is(.tiptap, [data-site-content].manual-page) h3 {
+  margin-top: var(--ry-subheading-space-before);
+  font-size: 1.25rem;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(h4, h5, h6) {
+  margin-top: var(--ry-minor-heading-space-before);
+  font-size: 1rem;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(ul, ol) {
+  margin: 0 0 var(--ry-content-space);
+  padding-left: 40px;
+}
+
+:is(.tiptap, [data-site-content].manual-page) ul {
+  list-style: disc;
+}
+
+:is(.tiptap, [data-site-content].manual-page) ol {
+  list-style: decimal;
+}
+
+:is(.tiptap, [data-site-content].manual-page) li {
+  color: inherit;
+  overflow-wrap: break-word;
+  margin: 0;
+  line-height: inherit;
+}
+
+:is(.tiptap, [data-site-content].manual-page) strong {
+  font-weight: 700;
+}
+
+:is(.tiptap, [data-site-content].manual-page) a {
+  color: var(--ry-link);
+  text-decoration: underline;
+  text-decoration-thickness: from-font;
+  /* At 20px body size, 5px clears underscores and descenders. */
+  text-underline-offset: 0.25em;
+  text-decoration-skip-ink: none;
+  font-weight: inherit;
+}
+
+:is(.tiptap, [data-site-content].manual-page) a:has(sub) {
+  text-underline-offset: 0.38em;
+}
+
+:is(.tiptap, [data-site-content].manual-page) a:has(sup):not(:has(sub)) {
+  text-underline-offset: 0.2em;
+}
+
+:is(.tiptap, [data-site-content].manual-page) blockquote {
+  margin: var(--ry-content-space) 40px var(--ry-content-space) 0;
+  border-left: 3px solid var(--ry-accent-hover);
+  padding: 4px 20px;
+  background: var(--manual-quote);
+  color: inherit;
+}
+
+:is(.tiptap, [data-site-content].manual-page) mark {
+  background: #fff0a6;
+  color: var(--ry-action-text);
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+@media (min-width: 768px) {
+  :is(.tiptap, [data-site-content].manual-page) {
+    --ry-font-size-body: var(--ry-desktop-body-size, 16px);
+    --ry-font-size-table: var(--ry-desktop-table-size, 16px);
+    --ry-line-height-body: var(--ry-desktop-line-height, 1.65);
+    --ry-default-content-font: var(--ry-font-base, "Noto Sans SC", sans-serif);
+    line-height: var(--ry-line-height-body);
+    --manual-text: var(--ry-text);
+  }
+  :is(.tiptap, [data-site-content].manual-page) p {
+    margin-bottom: var(--ry-desktop-paragraph-space, 20px);
+  }
+  :is(.tiptap, [data-site-content].manual-page) :is(h1, h2, h3, h4, h5, h6) {
+    line-height: 1.25;
+    color: var(--ry-text);
+  }
+  :is(.tiptap, [data-site-content].manual-page) h1 {
+    font-size: 3rem;
+  }
+  :is(.tiptap, [data-site-content].manual-page) h2 {
+    font-size: 2rem;
+  }
+  :is(.tiptap, [data-site-content].manual-page) h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 997px) {
+  :is(.tiptap, [data-site-content].manual-page) h5 {
+    font-size: 0.875rem;
+  }
+  :is(.tiptap, [data-site-content].manual-page) h6 {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  :is(.tiptap, [data-site-content].manual-page) {
+    --ry-table-cell-min-width: 5em;
+    --ry-table-cell-padding: 10px var(--manual-table-padding-x);
+  }
+
+  :is(.tiptap, [data-site-content].manual-page) h1 {
+    font-size: 2rem;
+  }
+  :is(.tiptap, [data-site-content].manual-page) h2 {
+    font-size: 1.5rem;
+  }
+  :root {
+    --manual-table-padding-x: 8px;
+    --manual-table-column-default: 4.5em;
+    --manual-table-column-text: 9em;
+    --manual-image-content-width: 94%;
+  }
+}
+
+[data-site-content] :is(h1, h2, h3, h4, h5, h6) {
+  scroll-margin-top: var(--ry-anchor-offset);
+}
+
+[data-site-content] :is(h1, h2, h3, h4, h5, h6)[tabindex="-1"]:focus {
+  outline: none;
+}
+
+@media (max-width: 640px) {
+  .product-overview {
+    padding: 24px 22px;
+    border-radius: 14px;
+  }
+  [data-site-content] .product-overview h2 {
+    font-size: 22px;
+  }
+}
+.site-editable-block { margin:20px 0; overflow-wrap:anywhere; }
+.site-editable-block .site-block-image { display:block; width:var(--site-image-width,100%); max-width:100%; height:auto; object-fit:var(--site-image-fit,contain); margin-inline:auto; }
+.site-editable-block[style*='font-size'] :is(h1,h2,p,a) { font-size:inherit; }
+.site-editable-block[style*='font-weight'] :is(h1,h2,p,a) { font-weight:inherit; }

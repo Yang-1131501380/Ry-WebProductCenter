@@ -1,0 +1,32 @@
+---
+import { renderThemeControl } from '../../../core/site/page-frame.mjs'
+---
+<site-theme-toggle><Fragment set:html={renderThemeControl(Astro.locals.manualFrontmatter?.locale)} /></site-theme-toggle>
+<script>
+  class SiteThemeToggle extends HTMLElement {
+    cleanup?: () => void
+    connectedCallback() {
+      const button = this.querySelector('button')!
+      const sync = () => button.setAttribute('aria-checked', String(document.documentElement.dataset.theme === 'dark'))
+      const observer = new MutationObserver(sync)
+      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] })
+      sync()
+      const toggle = () => {
+        const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+        document.documentElement.dataset.theme = theme
+        try { localStorage.setItem('starlight-theme', theme) } catch {}
+        StarlightThemeProvider.updatePickers(theme)
+      }
+      button.addEventListener('click', toggle)
+      this.cleanup = () => {
+        observer.disconnect()
+        button.removeEventListener('click', toggle)
+      }
+    }
+    disconnectedCallback() {
+      this.cleanup?.()
+      this.cleanup = undefined
+    }
+  }
+  customElements.define('site-theme-toggle', SiteThemeToggle)
+</script>

@@ -1,0 +1,4 @@
+---
+import { renderPagination } from '../../../core/site/page-frame.mjs'
+---
+<Fragment set:html={renderPagination({ ...Astro.locals.starlightRoute.pagination, locale: Astro.locals.manualFrontmatter?.locale })} />

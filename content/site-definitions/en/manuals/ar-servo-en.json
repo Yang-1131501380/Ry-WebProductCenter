@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-servo-en",
+  "locale": "en",
+  "translationOf": "ar-servo",
+  "productId": "ar-servo",
+  "kind": "product",
+  "title": "AR Series Low-Voltage Servo Drive",
+  "navigationTitle": "AR Series Low-Voltage Servo Drive User Manual",
+  "sourceDirectory": "en/products/servos/ar-servo/documents/manual",
+  "assetBase": "en/products/servos/ar-servo/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Product Overview",
+      "path": "/en/products/ar-servo/index.html",
+      "source": "en/products/servos/ar-servo/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

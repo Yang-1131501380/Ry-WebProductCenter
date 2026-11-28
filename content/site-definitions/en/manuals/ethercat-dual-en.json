@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ethercat-dual-en",
+  "kind": "product",
+  "productId": "ethercat",
+  "sourceDirectory": "en/products/ecosystem/ethercat-dual/documents/manual",
+  "assetBase": "en/products/ecosystem/ethercat-dual/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Dual-channel User Manual",
+      "path": "/en/products/ethercat-dual/index.html",
+      "source": "en/products/ecosystem/ethercat-dual/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "title": "EtherCAT Conversion Module — Dual-channel",
+  "navigationTitle": "EtherCAT Conversion Module — Dual-channel User Manual",
+  "locale": "en",
+  "translationOf": "ethercat-dual"
+}

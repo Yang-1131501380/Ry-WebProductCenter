@@ -1,0 +1,11 @@
+---
+import { publicPages, readPage } from '../../../build/page-data.mjs'
+import ManualPage from '../../layouts/ManualPage.astro'
+export function getStaticPaths() {
+  return publicPages().filter(({ output }) => output.endsWith('/index.html') && output !== 'en/index.html').map(({ relative, output }) => ({
+    params: { directory: output.slice(0, -'/index.html'.length) }, props: { relative }
+  }))
+}
+const page = await readPage(Astro.props.relative)
+---
+<ManualPage {...page} />

@@ -1,0 +1,40 @@
+/* English page copy shares the common header geometry. */
+html[lang='en'] .home-reference__heading h1 { letter-spacing:.02em; text-indent:0; }
+@media(max-width:820px) {
+  html[lang='en'] [data-site-content] .home-reference__heading h1 { font-size:clamp(20px,4.7vw,36px); line-height:calc(clamp(22px,5.8vw,36px) * 1.25); text-wrap:balance; }
+}
+html[lang='en'] .page--category .page-breadcrumbs__home { letter-spacing:0; text-indent:0; }
+html[lang='en'] .page.page--category .page-breadcrumbs .page-breadcrumbs__current { width:auto; min-width:7.458645833vw; padding-inline:1vw; }
+
+.english-downloads li { display:flex; justify-content:space-between; gap:20px; padding:12px 0; border-bottom:1px solid var(--sl-color-gray-5); }
+.english-downloads li a { min-width:0; overflow-wrap:anywhere; }
+.english-downloads span { white-space:nowrap; }
+
+/* Keep the existing sidebar layout independent of the page TOC. */
+html[lang='en'] [data-site-sidebar] .manual-sidebar :is(.manual-sidebar__title,.manual-group__summary,.manual-group__link,.manual-chapters a,.manual-sections a),
+html[lang='en'] [data-site-sidebar] .manual-group__summary a {
+  min-width:0;
+  max-width:100%;
+  overflow:hidden;
+  overflow-wrap:normal;
+  text-overflow:clip;
+  white-space:nowrap;
+}
+
+/* Make room for meaningful labels at the existing navigation font size.
+   Entries wrap at words, without a line limit or text clipping. */
+html[lang='en'] [data-site-toc] li {
+  min-width:0;
+  max-width:100%;
+}
+html[lang='en'] [data-site-toc] a {
+  white-space:normal;
+  overflow:visible;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+@media(min-width:997px) {
+  html[lang='en'] .site-grid--toc:not(.site-grid--downloads) > [data-site-toc] { padding-inline:8px; }
+  html[lang='en'] .page .site-toc-sticky .right-sidebar-panel { padding-inline:8px; }
+  html[lang='en'] .site-grid--toc:not(.site-grid--downloads) > [data-site-toc]:has(.right-sidebar-panel)::before { width:16px; }
+}

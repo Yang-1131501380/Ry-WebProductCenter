@@ -1,0 +1,1030 @@
+/* Shared header, menus, search, sidebar and table-of-contents states. */
+
+.page ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.page .manual-chapters, .page .manual-software-sections, .page .site-toc-sticky ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-site-frame-header], .site-links, [data-site-sidebar], .site-toc-sticky {
+  font-family: var(--ry-font-navigation);
+}
+
+[data-site-frame-header] {
+  background: var(--ry-topnav-background);
+  color: var(--ry-topnav-text);
+}
+
+[data-site-sidebar], #starlight__sidebar {
+  background: var(--ry-sidebar-background);
+}
+
+/* Header and controls. */
+
+[data-site-header] {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  min-width: 0;
+}
+
+.site-brand {
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  white-space: nowrap;
+}
+
+.site-title img {
+  object-fit: contain;
+}
+
+[data-site-header] .site-title {
+  color: var(--ry-topnav-text);
+  font-size: var(--ry-font-size-nav);
+  font-weight: 700;
+  gap: 22px;
+  line-height: 1.65;
+}
+
+[data-site-header] .site-title img {
+  width: 108px;
+  height: 38px;
+  border-radius: 6px;
+}
+
+.site-header-spacer {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  min-width: max-content;
+}
+
+.site-language-switch {
+  display: inline-flex;
+  flex: 0 0 72px;
+  width: 72px;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 6px;
+  color: inherit;
+  font-size: calc(var(--site-top-size, 20px) + 2px);
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.site-language-switch:focus-visible {
+  outline: 2px solid var(--ry-directory-accent);
+  outline-offset: 2px;
+}
+
+.site-language-switch:hover {
+  background: var(--ry-topnav-hover-background);
+  color: var(--ry-topnav-hover);
+}
+
+.site-language-option {
+  display: inline-flex;
+  flex: none;
+  min-width: 0;
+  min-height: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  border-radius: 5px;
+  color: var(--ry-topnav-text);
+  font: inherit;
+  text-decoration: none;
+}
+
+.site-external {
+  flex: none;
+}
+
+.site-github {
+  display: flex;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  color: var(--ry-topnav-text);
+}
+
+.page .site-github {
+  display: inline-flex;
+}
+
+.site-github svg {
+  width: 30px;
+  height: 30px;
+}
+
+.site-github:hover {
+  color: var(--ry-topnav-hover);
+}
+
+site-theme-toggle {
+  display: flex;
+  flex: 0 0 auto;
+}
+
+.site-theme-toggle {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ry-topnav-text);
+  cursor: pointer;
+}
+
+.page .site-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ry-topnav-text);
+  cursor: pointer;
+}
+
+.site-theme-toggle svg {
+  width: 28px;
+  height: 28px;
+}
+
+.site-theme-toggle:hover {
+  color: var(--ry-topnav-hover);
+  background: var(--ry-topnav-hover-background);
+}
+
+/* Top navigation and dropdowns own their regular, active and focus states. */
+
+.site-links {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--ry-font-size-nav);
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.site-links--primary {
+  margin-left: max(4px,calc(var(--site-sidebar-width,300px) - 180px));
+}
+
+.site-links--mobile {
+  display: none;
+}
+
+.site-links > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-links > a, .site-product-menu > summary {
+  min-height: 36px;
+  color: var(--ry-topnav-text);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  line-height: 1.65;
+  transition: color 160ms ease,background-color 160ms ease;
+}
+
+.site-links > a:hover, .site-product-menu > summary:hover {
+  color: var(--ry-topnav-hover);
+  background: var(--ry-topnav-hover-background);
+}
+
+.site-product-menu:has(a.active) > summary, .site-product-menu > summary.is-current, .site-product-menu[open] > summary, .site-links > a[aria-current='page'] {
+  color: var(--ry-topnav-active);
+  background: var(--ry-topnav-active-background);
+  font-weight: 700;
+}
+
+.site-links > a.site-external-link {
+  color: var(--ry-topnav-text);
+  font-weight: 400;
+}
+
+.site-links > a.site-external-link:is(:hover,:focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+nav.site-links .contact-nav__trigger {
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 8px;
+  font-size: inherit;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.site-product-menu {
+  position: relative;
+}
+
+.site-product-menu summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  list-style: none;
+}
+
+.site-product-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-chevron {
+  flex: none;
+  width: 18px;
+  height: 14px;
+  transition: transform 160ms ease;
+}
+
+.site-product-menu[open] > summary .site-chevron {
+  transform: rotate(180deg);
+}
+
+.site-product-menu__panel {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  right: auto;
+  display: grid;
+  gap: 16px;
+  width: 300px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 80px);
+  overflow: auto;
+  padding: 20px;
+  background: var(--ry-dropdown-background);
+  border: 1px solid var(--ry-divider);
+  border-radius: 8px;
+  box-shadow: 0 6px 20px #0002;
+  font-family: var(--ry-font-body,var(--ry-font-base));
+  font-weight: 400;
+}
+
+.site-product-menu__panel section {
+  display: grid;
+  gap: 4px;
+}
+
+.site-product-menu__panel strong {
+  color: var(--ry-dropdown-text);
+  font-size: 16.25px;
+}
+
+.site-product-menu__panel a {
+  display: block;
+  min-height: 44px;
+  padding: 8px;
+  color: var(--ry-dropdown-text);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+.site-product-menu__panel a:hover, .site-product-menu__panel a.active, .site-product-menu__panel a:focus-visible {
+  color: var(--ry-dropdown-hover);
+  background: var(--ry-dropdown-hover-background);
+}
+
+.site-product-menu__panel a.active {
+  color: var(--ry-dropdown-active);
+  background: var(--ry-dropdown-active-background);
+}
+
+.site-product-menu__panel a.site-product-menu__category {
+  font-family: var(--ry-font-heading,var(--ry-font-base));
+  font-weight: 700;
+  font-size: 20px;
+  border-bottom: 1px solid var(--ry-divider);
+  padding-bottom: 8px;
+}
+
+.site-product-menu__empty {
+  padding: 8px;
+  color: var(--ry-text-muted);
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.site-custom-menu {
+  position: relative;
+}
+
+.site-custom-menu > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.site-custom-menu > div {
+  position: absolute;
+  z-index: 50;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid var(--ry-divider);
+  border-radius: 8px;
+  background: var(--ry-topnav-background);
+  box-shadow: 0 5px 20px #0002;
+}
+
+.site-custom-menu a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: var(--ry-topnav-text);
+}
+
+.site-custom-sidebar .site-custom-menu > div {
+  position: static;
+}
+
+.site-custom-sidebar a {
+  display: block;
+  padding: 8px 10px;
+  text-decoration: none;
+}
+
+/* Search control and the lightweight search dialog used by frozen previews. */
+
+.site-search {
+  flex: 0 0 auto;
+  min-width: 32px;
+}
+
+.site-search site-search {
+  width: auto;
+}
+
+.site-search button[data-open-modal] {
+  width: clamp(240px,20vw,340px);
+  max-width: 100%;
+  height: 36px;
+  gap: 12px;
+  padding: 0 8px 0 10px;
+  padding-inline: 14px 10px;
+  border: 1px solid color-mix(in srgb,var(--ry-topnav-text) 20%,var(--ry-topnav-background));
+  border-radius: 22px;
+  background: var(--ry-topnav-background);
+  color: var(--ry-topnav-text);
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 400;
+  transition: border-color 160ms ease,background-color 160ms ease;
+}
+
+.page .site-search button[data-open-modal] {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.site-search button[data-open-modal]:hover {
+  border-color: var(--ry-topnav-hover);
+  background: var(--ry-topnav-hover-background);
+}
+
+.site-search button[data-open-modal]:focus-visible {
+  outline: 2px solid var(--ry-directory-accent);
+  outline-offset: 3px;
+}
+
+.site-search button[data-open-modal] > svg {
+  flex: none;
+  width: 24px;
+  height: 24px;
+}
+
+.page .site-search kbd {
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-search button[data-open-modal] > kbd {
+  gap: 4px;
+  margin-inline-start: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.site-search button[data-open-modal] > kbd > kbd {
+  min-width: 26px;
+  padding: 0 4px;
+  border: 1px solid color-mix(in srgb,var(--ry-topnav-text) 12%,var(--ry-topnav-background));
+  border-radius: 4px;
+  background: color-mix(in srgb,var(--ry-topnav-text) 4%,var(--ry-topnav-background));
+  font: 400 14px/26px var(--ry-font-navigation);
+  text-align: center;
+}
+
+.page [data-site-search-dialog] {
+  width: min(640px,90vw);
+  max-height: 75vh;
+  padding: 24px;
+  border: 1px solid var(--ry-divider);
+  border-radius: 12px;
+  background: var(--ry-background);
+  color: var(--ry-text);
+}
+
+.page [data-site-search-dialog]::backdrop {
+  background: #17223c80;
+}
+
+.page [data-site-search-dialog] form {
+  display: flex;
+  gap: 12px;
+}
+
+.page [data-site-search-dialog] input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  font: inherit;
+}
+
+.page [data-site-search-results] {
+  display: grid;
+  margin-top: 18px;
+}
+
+.page [data-site-search-results] a {
+  padding: 8px;
+  color: var(--ry-link);
+}
+
+/* Chapter navigation and table of contents. */
+
+.manual-chapters {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.manual-chapters li {
+  list-style: none;
+}
+
+.manual-chapters a {
+  display: block;
+  padding: 9px 12px 9px 10.4px;
+  border-radius: 6px;
+  color: var(--ry-sidebar-text);
+  text-decoration: none;
+  font-family: var(--ry-font-navigation);
+  font-size: var(--ry-font-size-sidebar);
+  font-weight: 400;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.manual-chapters a.active {
+  color: var(--ry-sidebar-active);
+  background: var(--ry-sidebar-active-background);
+  border-left: 3px solid color-mix(in srgb,var(--ry-sidebar-active) 40%,var(--ry-sidebar-active-background));
+  border-radius: 8px;
+}
+
+.manual-chapters a:hover {
+  color: var(--ry-sidebar-hover);
+  background: var(--ry-sidebar-hover-background);
+}
+
+.manual-sidebar > .manual-chapters > li > a, .manual-sidebar > .manual-chapters > li > details > summary > a {
+  font-weight: 700;
+}
+
+.manual-chapters .manual-chapters a, .manual-software-sections a {
+  font-size: 17.5px;
+  font-weight: 400;
+}
+
+.manual-software-nav > summary {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+}
+
+.manual-software-nav > summary::-webkit-details-marker {
+  display: none;
+}
+
+.manual-software-nav > summary > a {
+  flex: 1;
+  min-width: 0;
+}
+
+.manual-software-nav__chevron {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: var(--ry-sidebar-text);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1;
+  transition: transform 160ms;
+}
+
+.manual-software-nav[open] .manual-software-nav__chevron {
+  transform: rotate(90deg);
+}
+
+.manual-software-sections {
+  list-style: none;
+  margin: 4px 0 8px 11px;
+  padding: 0 0 0 12px;
+  border-left: 1px solid var(--ry-divider);
+}
+
+.manual-software-nav > summary:focus-visible {
+  outline: 2px solid var(--ry-directory-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.manual-chapters a:focus-visible, .site-theme-toggle:focus-visible, .site-links a:focus-visible, .site-links summary:focus-visible {
+  outline: 2px solid var(--ry-directory-accent);
+  outline-offset: 2px;
+}
+
+.site-toc-sticky {
+  background: var(--ry-aside-background);
+}
+
+.site-toc-sticky a {
+  color: var(--ry-aside-text);
+}
+
+.site-toc-sticky a:hover {
+  color: var(--ry-sidebar-hover);
+  background: var(--ry-sidebar-hover-background);
+}
+
+.site-toc-sticky a[aria-current='true'] {
+  color: var(--ry-sidebar-active);
+  background: var(--ry-sidebar-hover-background);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.site-toc-sticky starlight-toc nav {
+  position: relative;
+  border-left: 1px solid var(--ry-divider);
+  padding: 0 0 8px 12px;
+}
+
+.site-toc-sticky starlight-toc nav::before {
+  content: '';
+  position: absolute;
+  left: -2px;
+  top: var(--ry-toc-marker-top, 0px);
+  width: 3px;
+  height: var(--ry-toc-marker-height, 36px);
+  border-radius: 3px;
+  background: var(--ry-sidebar-active);
+  opacity: var(--ry-toc-marker-opacity, 0);
+  transition: top 180ms ease, height 180ms ease, opacity 180ms ease;
+  pointer-events: none;
+}
+
+.site-toc-sticky #starlight__on-this-page {
+  display: block;
+  margin: 0 0 12px;
+  padding-inline: 12px;
+  color: #111;
+  font-family: var(--ry-font-navigation);
+  font-size: 17.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+:root[data-theme='dark'] .site-toc-sticky #starlight__on-this-page,
+:root[data-theme='dark'] [data-site-sidebar] .manual-sidebar__title {
+  color: #f5f5f5;
+}
+
+.site-toc-sticky starlight-toc a {
+  display: block;
+  margin: 0;
+  padding: 5.6px 9px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: var(--ry-font-navigation);
+  font-size: 17.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  transition: color 160ms ease,background-color 160ms ease;
+}
+
+.site-toc-sticky starlight-toc [data-heading-depth='2'] > a {
+  font-weight: 600;
+}
+
+mobile-starlight-toc {
+  font-family: var(--ry-font-navigation);
+}
+
+mobile-starlight-toc .isMobile a {
+  color: var(--ry-aside-text);
+  font-size: 17.5px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+mobile-starlight-toc .isMobile a:hover {
+  color: var(--ry-aside-hover);
+  background: var(--ry-aside-hover-background);
+}
+
+mobile-starlight-toc .isMobile a[aria-current='true'] {
+  color: var(--ry-aside-active);
+  background: var(--ry-aside-active-background);
+  font-weight: 600;
+}
+
+mobile-starlight-toc .isMobile a[aria-current='true']::after {
+  display: none;
+}
+
+.site-toc-sticky starlight-toc a:focus-visible, mobile-starlight-toc .isMobile a:focus-visible {
+  outline: 2px solid var(--ry-aside-text);
+  outline-offset: 2px;
+}
+
+:is(.dark,[data-theme='dark']) .site-product-menu__panel a:is(:hover,:focus-visible,.active) {
+  box-shadow: inset 0 0 0 1px var(--ry-divider);
+}
+
+@media(min-width:997px) {
+  #starlight__sidebar {
+    --ry-font-size-sidebar: 18.8px;
+  }
+  [data-site-header] .site-title {
+    font-size: 24px;
+  }
+  .site-links--primary {
+    margin-left: clamp(16px,2.4vw,48px);
+  }
+  [data-site-header] .site-links, [data-site-header] .site-links summary {
+    font-size: var(--site-top-size,20px);
+    line-height: var(--site-nav-line,1.45);
+  }
+  [data-site-header] nav.site-links, [data-site-header] nav.site-links summary {
+    font-size: calc(var(--site-top-size,20px) + 2px);
+  }
+  [data-site-sidebar] .manual-chapters a {
+    font-size: var(--site-side-size,20px);
+    line-height: var(--site-nav-line,1.45);
+    padding-block: var(--site-nav-spacing,9px);
+  }
+  .site-toc-sticky starlight-toc a, .site-toc-sticky #starlight__on-this-page {
+    font-size: var(--site-aside-size,17.5px);
+    line-height: var(--site-nav-line,1.45);
+  }
+}
+
+@media(min-width:997px) and (max-width:1279px) {
+  .site-links {
+    gap: 6px;
+    font-size: 20px;
+  }
+  .site-search button[data-open-modal] {
+    width: 210px;
+    justify-content: center;
+    padding: 0;
+    padding-inline: 14px 10px;
+  }
+  [data-site-header] .site-title img {
+    width: 96px;
+    height: 34px;
+  }
+  [data-site-header] .site-title {
+    gap: 16px;
+    font-size: 22px;
+  }
+}
+
+@media(max-width:996px) {
+  [data-site-header] > .site-links, [data-site-header] > .site-github {
+    display: none;
+  }
+  .site-search {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .site-search button[data-open-modal] {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
+    border-color: transparent;
+    background: transparent;
+  }
+  .site-search button[data-open-modal] > :is(span,kbd) {
+    display: none !important;
+  }
+  .site-links--mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--ry-divider);
+    font-size: 20px;
+  }
+  .site-links--mobile > a, .site-links--mobile .site-product-menu summary {
+    display: flex;
+    padding: 6px 8px;
+  }
+  .site-links--mobile .site-product-menu__panel {
+    position: static;
+    width: 100%;
+    max-height: none;
+    padding: 12px;
+    box-shadow: none;
+  }
+  .site-links--mobile .contact-nav__trigger {
+    padding-inline: 8px;
+  }
+}
+
+@media(max-width:599px) {
+  [data-site-header] .site-title {
+    gap: 12px;
+    font-size: 18px;
+  }
+  [data-site-header] .site-title img {
+    width: 80px;
+    height: 30px;
+  }
+  .site-language-switch {
+    flex-basis: 56px;
+    width: 56px;
+    font-size: 16px;
+  }
+}
+
+
+/* Reference-style reading directory groups (产品手册 / 下载中心 / ...). */
+[data-site-sidebar] .manual-group {
+  border-bottom: 1px solid var(--ry-divider);
+}
+[data-site-sidebar] .manual-group:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+[data-site-sidebar] .manual-group__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--ry-sidebar-text);
+  font-family: var(--ry-font-navigation);
+  list-style: none;
+  cursor: pointer;
+}
+[data-site-sidebar] .manual-group__summary::-webkit-details-marker { display: none; }
+[data-site-sidebar] .manual-group__summary:hover { color: var(--ry-sidebar-hover); }
+[data-site-sidebar] .manual-group__chevron {
+  display: grid;
+  place-items: center;
+  font-weight: 400;
+  line-height: 1;
+  transition: transform 160ms;
+  width: 24px;
+  height: 24px;
+  font-size: 24px;
+}
+[data-site-sidebar] .manual-group[open] .manual-group__chevron { transform: rotate(90deg); }
+
+/* Single-chapter groups render as one top-level entry, not a duplicated label. */
+[data-site-sidebar] .manual-group__link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--ry-divider);
+  color: var(--ry-sidebar-text);
+  font-family: var(--ry-font-navigation);
+  text-decoration: none;
+}
+[data-site-sidebar] .manual-group__link:hover { color: var(--ry-sidebar-hover); }
+[data-site-sidebar] .manual-group__link.active { color: var(--ry-sidebar-active); }
+[data-site-sidebar] .manual-group--chapter { border-bottom: 1px solid var(--ry-divider); }
+[data-site-sidebar] .manual-group--chapter .manual-software-sections { margin: 4px 0 8px 22px; }
+
+/* Group summaries and nested section links inherit the reading-directory look. */
+[data-site-sidebar] .manual-group__summary a {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+[data-site-sidebar] .manual-group__summary a:hover,
+[data-site-sidebar] .manual-software-sections a:hover { color: var(--ry-sidebar-hover); }
+[data-site-sidebar] .manual-group__summary a.active,
+[data-site-sidebar] .manual-software-sections a.active { color: var(--ry-sidebar-active); }
+[data-site-sidebar] .manual-software-sections a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 6px;
+  color: var(--ry-sidebar-text);
+  font-family: var(--ry-font-navigation);
+  font-size: var(--ry-font-size-sidebar);
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+[data-site-sidebar] .manual-software-sections a:hover { background: var(--ry-sidebar-hover-background); }
+
+/* Reading directory level 1: current product model. */
+.manual-sidebar {
+  --ry-manual-title-size: 19px;
+  --ry-manual-title-leading: 1.35;
+}
+[data-site-sidebar] .manual-sidebar__title {
+  display: block;
+  border-bottom: 0;
+  color: var(--ry-sidebar-text);
+  font-family: var(--ry-font-navigation);
+  text-decoration: none;
+  margin: 0 0 6px;
+  padding: 0 10px 4px;
+  font-size: var(--ry-manual-title-size);
+  font-weight: 700;
+  line-height: var(--ry-manual-title-leading);
+}
+[data-site-sidebar] .manual-sidebar__title:hover { color: var(--ry-sidebar-hover); }
+
+/* Reading directory typography: reference-like sizes, tighter vertical rhythm.
+   型号 > 分组 > 页面/章节标题. */
+[data-site-sidebar] .manual-group,
+[data-site-sidebar] .manual-group__link {
+  margin: 16px 0 0;
+  padding: 12px 0 4px;
+  border-bottom: 0;
+  border-top: 1px solid var(--ry-divider);
+  font-size: 15px;
+}
+[data-site-sidebar] .manual-sidebar__title + .manual-group,
+[data-site-sidebar] .manual-sidebar__title + .manual-group__link {
+  border-top: 0;
+  margin-top: 0;
+  padding-top: 2px;
+}
+[data-site-sidebar] .manual-group__summary {
+  padding: 4px 10px;
+  line-height: 1.35;
+}
+[data-site-sidebar] .manual-group__link {
+  padding: 12px 10px 4px;
+  line-height: 1.35;
+}
+[data-site-sidebar] .manual-group .manual-chapters a,
+[data-site-sidebar] .manual-chapters a {
+  padding: 5px 10px 5px 22px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+[data-site-sidebar] .manual-chapters a.active { font-weight: 500; }
+[data-site-sidebar] .manual-group__summary a { font-size: 15px; font-weight: 700; }
+[data-site-sidebar] .manual-sections {
+  margin: 2px 0 2px;
+  padding: 0;
+  list-style: none;
+}
+[data-site-sidebar] .manual-sections a {
+  display: block;
+  padding: 4px 10px 4px 22px;
+  border-radius: 4px;
+  color: var(--ry-sidebar-text);
+  font-family: var(--ry-font-navigation);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+[data-site-sidebar] .manual-sections--2 a { padding-left: 34px; font-size: 12.5px; }
+[data-site-sidebar] .manual-sections a:hover { color: var(--ry-sidebar-hover); background: var(--ry-sidebar-hover-background); }
+[data-site-sidebar] .manual-sections a.active { color: var(--ry-sidebar-active); background: var(--ry-sidebar-active-background); }
+
+/* Keep drawer/default spacing; align the full desktop manual directory to the breadcrumb row. */
+[data-site-sidebar] {
+  padding-top: 22px;
+}
+@media(max-width:996px) {
+  [data-site-sidebar] { padding-top: 14px; }
+}
+@media(min-width:997px) {
+  .page:not(.page--home,.page--category) [data-site-sidebar]:has(> .manual-sidebar > .manual-sidebar__title) { padding-top: 0; }
+  [data-site-sidebar] > .manual-sidebar:has(> .manual-sidebar__title) {
+    padding-top: calc(var(--ry-reading-nav-inset) - var(--ry-sidebar-top-inset) + (var(--ry-reading-nav-row) - var(--ry-manual-title-size) * var(--ry-manual-title-leading)) / 2);
+  }
+}
+
+/* 产品手册固定展开，不显示折叠箭头；其他可折叠分组默认收起。 */
+[data-site-sidebar] .manual-group--static > .manual-group__summary { margin: 0; cursor: default; }
+
+/* 一级目录与二级选中项使用同一亮蓝色，不画选中框。 */
+[data-site-sidebar] .manual-group__summary,
+[data-site-sidebar] .manual-group__link,
+[data-site-sidebar] .manual-group__summary a,
+[data-site-sidebar] .manual-group__summary a.active,
+[data-site-sidebar] .manual-group__link.active {
+  color: var(--ry-sidebar-active);
+  font-size: 18px;
+  font-weight: 700;
+}
+[data-site-sidebar] .manual-group__summary a { flex: 1; padding-block: 2px; }
+[data-site-sidebar] .manual-group__summary a.active,
+[data-site-sidebar] .manual-group__link.active {
+  background: transparent;
+  border-left: 0;
+  box-shadow: none;
+}
+[data-site-sidebar] .manual-group__summary a.active::before,
+[data-site-sidebar] .manual-group__link.active::before {
+  content: none;
+  display: none;
+}
+
+/* 二级页面与小节采用同一字号；选中蓝色框与右侧本页目录一致。
+   保留透明边框占位，切换选中项时文字不会左右跳动。 */
+[data-site-sidebar] .manual-sidebar :is(.manual-chapters, .manual-sections) a {
+  margin: 0;
+  padding: 5px 10px 5px 19px;
+  border-inline-start: 3px solid transparent;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+[data-site-sidebar] .manual-sidebar :is(.manual-chapters, .manual-sections) a.active {
+  color: var(--ry-sidebar-active);
+  background: var(--ry-sidebar-hover-background);
+  border-inline-start-color: var(--ry-sidebar-active);
+  box-shadow: none;
+  font-weight: 600;
+}
+[data-site-sidebar] .manual-sidebar :is(.manual-chapters, .manual-sections) a.active::before {
+  content: none;
+  display: none;
+}
+
+/* 两侧目录完整显示：优先使用短名称，长项换行而不是省略。 */
+[data-site-sidebar] .manual-sidebar a {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  overflow: visible;
+  text-overflow: clip;
+}
+[data-site-sidebar] .manual-group__summary { min-width: 0; }
+
+/* 右侧目录同样允许换行，保留每个小节的完整入口。 */
+[data-site-toc] a {
+  display: block;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  overflow: visible;
+}

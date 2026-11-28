@@ -1,0 +1,9 @@
+---
+import { withoutDocsBase } from '../../build/public-url.mjs'
+import { renderSiteNavigation } from '../../../core/site/page-frame.mjs'
+import { readPublicSiteConfig } from '../../build/site-data.mjs'
+import { projectRoot } from '../../../core/filesystem/paths.mjs'
+const { mobile = false, area = 'all' } = Astro.props
+const config = Astro.locals.siteConfig ?? readPublicSiteConfig()
+---
+<Fragment set:html={renderSiteNavigation({ config, page:{ ...Astro.locals.manualFrontmatter, path:Astro.locals.logicalRoute ?? withoutDocsBase(Astro.url.pathname) }, area, mobile })} />

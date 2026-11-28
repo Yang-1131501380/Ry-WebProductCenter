@@ -1,0 +1,80 @@
+---
+import { withoutDocsBase } from '../../build/public-url.mjs'
+import Sidebar from '@astrojs/starlight/components/Sidebar.astro'
+import SiteLinks from './SiteLinks.astro'
+import { renderManualNavigation } from '../../../core/site/page-frame.mjs'
+const fm = Astro.locals.manualFrontmatter
+---
+<div data-site-sidebar>
+  {fm?.manualNavigation ? <Fragment set:html={renderManualNavigation({ navigation:{ ...fm.manualNavigation, chapterPages:fm.pageClass?.includes('manual-chapter-page') }, path:Astro.locals.logicalRoute ?? withoutDocsBase(Astro.url.pathname), locale:fm.locale })} /> : <Sidebar />}
+  <SiteLinks mobile />
+</div>
+<script is:inline>
+  // 左栏展开的小节随正文滚动高亮，和右侧本页导航一样能看出当前读到哪。
+  const setupSectionHighlight = () => {
+    if (window.__manualSectionScroll) {
+      for (const event of ['scroll', 'resize', 'hashchange']) window.removeEventListener(event, window.__manualSectionScroll)
+    }
+    window.__manualSectionOffsetObserver?.disconnect()
+    window.__manualSectionScroll = null
+    const links = [...document.querySelectorAll('.manual-sidebar .manual-sections a[href*="#"]')]
+      .filter(link => link.origin === location.origin && link.pathname === location.pathname)
+    if (!links.length) return
+    const items = links.map(link => {
+      const target = document.getElementById(decodeURIComponent(link.hash.slice(1)))
+      return target ? { link, target } : null
+    }).filter(Boolean)
+    if (!items.length) return
+    const update = () => {
+      // Use the same measured header/breadcrumb offset as anchor scrolling and the right TOC.
+      const offset = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ry-anchor-offset')) || 100
+      let current = items[0]
+      for (const item of items) if (item.target.getBoundingClientRect().top <= offset + 2) current = item
+      for (const item of items) {
+        item.link.classList.toggle('active', item === current)
+        if (item === current) item.link.setAttribute('aria-current', 'location')
+        else item.link.removeAttribute('aria-current')
+      }
+    }
+    window.__manualSectionScroll = update
+    window.addEventListener('scroll', update, { passive: true })
+    window.addEventListener('resize', update, { passive: true })
+    window.addEventListener('hashchange', update)
+    // Breadcrumbs measure their sticky height after page load and font layout.
+    // A refreshed hash may already be scrolled into place before that measure,
+    // so no further scroll event arrives to correct the initial selection.
+    let observedOffset = getComputedStyle(document.documentElement).getPropertyValue('--ry-anchor-offset')
+    const offsetObserver = new MutationObserver(() => {
+      const offset = getComputedStyle(document.documentElement).getPropertyValue('--ry-anchor-offset')
+      if (offset !== observedOffset) {
+        observedOffset = offset
+        update()
+      }
+    })
+    offsetObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] })
+    window.__manualSectionOffsetObserver = offsetObserver
+    document.fonts.ready.then(() => { if (window.__manualSectionScroll === update) update() })
+    update()
+  }
+  setupSectionHighlight()
+  document.addEventListener('astro:page-load', setupSectionHighlight)
+</script>
+<script>
+  import { displayNavigationLabel } from '../../../core/site/navigation-labels.mjs'
+
+  const setupEnglishSidebarLabels = () => {
+    if (document.documentElement.lang !== 'en') return
+    for (const link of document.querySelectorAll('[data-site-sidebar] .manual-sidebar a')) {
+      const label = (link.getAttribute('title') || link.textContent || '').trim()
+      const shortLabel = displayNavigationLabel(label, 'en')
+      if (!label || !shortLabel) continue
+      link.title = label
+      const textNode = [...link.childNodes].find(node => node.nodeType === Node.TEXT_NODE && node.textContent.trim())
+      if (textNode) textNode.textContent = shortLabel
+      else link.textContent = shortLabel
+    }
+  }
+
+  setupEnglishSidebarLabels()
+  document.addEventListener('astro:page-load', setupEnglishSidebarLabels)
+</script>

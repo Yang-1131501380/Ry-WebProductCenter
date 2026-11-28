@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "bundles": [
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/software.zip",
+      "fingerprint": "7cda94183ba4534fe90b609ef29ebdc4c1ddcfee4b1eb99a5c045d33e9d4565d",
+      "filename": "RY-H1(16)-A2-上位机软件与驱动.zip",
+      "size": 558474791,
+      "sha256": "9821cb980adb2a031f6872d493a54c965a6596f1188e23544fdf08842654d363",
+      "etag": "lq2mV3x2bI7HZNSSnPKMgmn4vdia"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/mechanical.zip",
+      "fingerprint": "91b46bb307fa4c45e37561c1f8119371846012d7039628de69b4873eac22a953",
+      "filename": "RY-H1(16)-A2-机械与仿真资料.zip",
+      "size": 221003860,
+      "sha256": "7aafc7b61b771ec879853fd257c78d5584f3baf162ec4f595574913fbde6d2d9",
+      "etag": "lk03bBo4yHLf2UM6tuAfOwRDl-Z_"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/sdk-windows.zip",
+      "fingerprint": "fe25edee25802f715151c0968aa3692c2272506d43ac7a6d63a2cc879898e0ca",
+      "filename": "RY-H1(16)-A2-Windows 开发资料.zip",
+      "size": 1531940,
+      "sha256": "2f72a44ea7bbbbd698d9ec1a9efea654c1cb03db1bffa9b31e9b090e194ab3b9",
+      "etag": "FgLoU_ok5GbJv7nQ-tgVKD8kD_uR"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/sdk-linux.zip",
+      "fingerprint": "75671e596d514ea8ea64ce3a055df2b2aa77a5e06b0c351fb906b2322f940702",
+      "filename": "RY-H1(16)-A2-Linux 开发资料.zip",
+      "size": 198073,
+      "sha256": "e9fabb662c1fc4ccd569a0fbc681588f9b299bfbc352dbd28ed9287a361920e1",
+      "etag": "FubOKfOoWAu7_wGYGOA-xu2-At2Z"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/sdk-arm.zip",
+      "fingerprint": "d581b09d974ea69c71e3961e36cdfd7484277b2ff90dc582809fbdb9b5f673d5",
+      "filename": "RY-H1(16)-A2-嵌入式-ARM 开发资料.zip",
+      "size": 152066,
+      "sha256": "642cbb55f7db5afa25319a380551310dd57c03b11375a03d6a14d3209256c011",
+      "etag": "FkGWfbsqzNJtgzBWIqbomKOyBiYs"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/actions.zip",
+      "fingerprint": "16a55ff6043642afe8a186f0b39c3c5ac3225dac62207d4e6f12107bd0ac637e",
+      "filename": "RY-H1(16)-A2-手部动作组.zip",
+      "size": 8981,
+      "sha256": "09392145c084d89c4728d4628aa1c130b7cdc853cb0f33a5104256a7cabc3b39",
+      "etag": "FrFCnGFWh01MrFMTXPz9EsnDLkc4"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16-a2/repair.zip",
+      "fingerprint": "2a240199debb4004dfaef986f479ebf3e5bc70e0d17303e46fa3be7827895bd6",
+      "filename": "RY-H1(16)-A2-修复工具.zip",
+      "size": 198821591,
+      "sha256": "7a4531df34c9ae4619cdd6b48a4fd0868cbf06c183a11eb2949190573f32f530",
+      "etag": "lplWKqoq5MGIXo2MH9dCSNLB-ksB"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/software.zip",
+      "fingerprint": "781c118b5d61e70c7f43a56ca823464611d3f8c248dd44adfe276c644897b4f8",
+      "filename": "RY-H2-A1-上位机软件与驱动.zip",
+      "size": 558474711,
+      "sha256": "66bd19887dec43462bee9a07bb845c04d66a2ff7cec0013b2a089c5157a07909",
+      "etag": "lqIhTrw5m6NFvBQl68JJyw9b-2P0"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/mechanical.zip",
+      "fingerprint": "89d9347e010d8acfb84cffc2ce344c0f44bdecc8d1ed36bed1eb8f871d847d1a",
+      "filename": "RY-H2-A1-机械与仿真资料.zip",
+      "size": 295612943,
+      "sha256": "5e43f0a4290a2e727852d904316b7254ba4595774b6e6c343faf9fcaedff1114",
+      "etag": "lnh7p-E4OnIBqREAWbkRuSUIr2mW"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/sdk-windows.zip",
+      "fingerprint": "5fa5bc66f3d7452d4da1c24ddfd889810e071e08acf3cb3e04efeb61879c2d96",
+      "filename": "RY-H2-A1-Windows 开发资料.zip",
+      "size": 57871760,
+      "sha256": "049f686a40ebfe4e0eed0cb09a891290e687a8a17522a112a1b2ad7269db3607",
+      "etag": "ltwh-y77gdgi4AZaVUfC2jo5zrDC"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/sdk-linux.zip",
+      "fingerprint": "1cbd01445eb3c72e7d3a42e81d7cb052f23de0d191fa6b62b0a276e384e7f75b",
+      "filename": "RY-H2-A1-Linux 开发资料.zip",
+      "size": 734377,
+      "sha256": "ecb9f3bf35f02c97d24e5f2a8db1b88ea176a43926faa19caa222d23a55959a7",
+      "etag": "Fk8yDpC4mfRR9MqMZyvHCtEgCHOT"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/sdk-arm.zip",
+      "fingerprint": "09ee821bdd0ecb5864e4a6bcd563537d2d2448bd819f60af57d4e3f86b36e31b",
+      "filename": "RY-H2-A1-嵌入式-ARM 开发资料.zip",
+      "size": 156858,
+      "sha256": "e6bd15b5be096a2e8e28ffa938525dad1c0adbf53e3f8ce9102c569156a0ffbe",
+      "etag": "Fpmc0tTshn3wvAS8J7RmgCo812Fd"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/actions.zip",
+      "fingerprint": "9d8af0a1cfe14bd42f58cfc55352db6a2fcf99106ce156c749260082708fa555",
+      "filename": "RY-H2-A1-手部动作组.zip",
+      "size": 1991,
+      "sha256": "fd128d5743f50dc8c1a1903ac7ea8df02124d96eee5d80a019ae2141cc11dc17",
+      "etag": "Fl-rDjBTVUeaC_W9Ke12gToTQWMC"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/config.zip",
+      "fingerprint": "57c65e9f5fc2c5a352562f25e3337cc1e00fb8ee66ec4ba77c064533aacc7b27",
+      "filename": "RY-H2-A1-配置文件.zip",
+      "size": 42334746,
+      "sha256": "5bdd3d14021c571549ed1d1ca94b3cb614910e485bd98802e5b5192678f53316",
+      "etag": "lvbYPv9X_LGce1ZKHzQs6gmBT2ts"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-a1/repair.zip",
+      "fingerprint": "f3704b61775193825d23b9da2e09bbf4857d10979672be2b1afb2c8b75b06f84",
+      "filename": "RY-H2-A1-修复工具.zip",
+      "size": 198821567,
+      "sha256": "f85a212b36e08c34b703aca6f198eb45dd55477e4a57e1fed5fa58c677b967bb",
+      "etag": "lkoQsSx_-YY_yEplCjOQEInbXxVR"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/software.zip",
+      "fingerprint": "f62cddb5e2923b5248b584081c04630632e349487457f7a14b66d1740592e393",
+      "filename": "RY-H5-上位机软件与驱动.zip",
+      "size": 558474651,
+      "sha256": "d5b74f61b9ed87580ee25f3503262bdccfb6b461313720f4a826587786eb8791",
+      "etag": "llCNBzA16VHI--y3l4WcUaVs1Haq"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/mechanical.zip",
+      "fingerprint": "7b3cbdfdae5ac0b7dab4b8b36f38fbb93548dc7c9c7b1ca2de92a96b85e10398",
+      "filename": "RY-H5-机械与仿真资料.zip",
+      "size": 87970424,
+      "sha256": "db42546816d4d7503e13448327857eda6f6183ffe46b99a14c3fcd8e00aae3cf",
+      "etag": "lt6DKbZKC1K1JLwcyU923ocv12mU"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/sdk-windows.zip",
+      "fingerprint": "55fa3a9bec0c7a9e8231dc9394592274bdbb93a15761ef559514cac86a24d038",
+      "filename": "RY-H5-Windows 开发资料.zip",
+      "size": 56619187,
+      "sha256": "020ec9a6f9c0c4bce6375357cd015bf2580298f2cb199adcb40921b2c10f2ec8",
+      "etag": "lh-BuVljB5InezahE7G72Tw1R4rH"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/sdk-linux.zip",
+      "fingerprint": "bc78fd4d29e32eb9701bf26201628caccd5e2cedf4b1613849bbbb8e38410bef",
+      "filename": "RY-H5-Linux 开发资料.zip",
+      "size": 734287,
+      "sha256": "74a090b658279f1d12fe156dd4c91c514ec8119b83743801891da02800831e9e",
+      "etag": "FjeMLOwpeysPu-_WwhEpBYQcseKc"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/sdk-arm.zip",
+      "fingerprint": "1b272ca7184e0a5dea1371b342a5c8b9b40b034db593b0ad7d8b4b5b9373e7b3",
+      "filename": "RY-H5-嵌入式-ARM 开发资料.zip",
+      "size": 156756,
+      "sha256": "d5e636b6cf2710dad47d3d23d4ec27a68714f3ade2298d61b91d4c8d450b93c1",
+      "etag": "FodK0Iok9OxRPyxqIlNeBetD6Hi-"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/actions.zip",
+      "fingerprint": "567f889c33ec38d1af7c4fde3bbade6e8385007d7c1ec34312f6e51c46bdd46e",
+      "filename": "RY-H5-手部动作组.zip",
+      "size": 2399,
+      "sha256": "ff97004804fdf358007b80b00ab1f552120612909686d611a45a23379a52aae1",
+      "etag": "Fl4gAdhWXLL8gC_L4GRCtlk-o716"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/config.zip",
+      "fingerprint": "c308f5f4a7d99f67dcd3f097f2420ca2bcf363ea0c909cba148777e1632b2907",
+      "filename": "RY-H5-配置文件.zip",
+      "size": 42334722,
+      "sha256": "18922d968e42309b222ad12294777cb4735dee2723ca6fcef894cb10bd481f60",
+      "etag": "lhkT9gyq9NP3gVo4eFzS0PYV7Q4o"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h5/repair.zip",
+      "fingerprint": "536d094da992550f8c1e23f66f661188744bfb4ec1883fd1738421245199d6d6",
+      "filename": "RY-H5-修复工具.zip",
+      "size": 198821549,
+      "sha256": "1b729829dc435a7396c83d0c5c1a10ca4e00538cb2f6eec51ece9f1a428e4eb8",
+      "etag": "lsWY-pt8uxEfbnOMx1yUU_aM1I6V"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/software.zip",
+      "fingerprint": "d2ed897ad053aa87bddcb70eda89341b442e2b5dc540e5d9ca67b3e97333eb10",
+      "filename": "RY-H6-上位机软件与驱动.zip",
+      "size": 558474651,
+      "sha256": "b3d9c4413fbd6cc4a156c73b429a9ddc996db42158555ed5bbced20b63610985",
+      "etag": "lrdyEifJxoXuFqYmDncO_iSbwCGr"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/mechanical.zip",
+      "fingerprint": "dfb5af10b530f7a11f528b2808a58752488b941215e24528d0030c9e2a63d12d",
+      "filename": "RY-H6-机械与仿真资料.zip",
+      "size": 140009554,
+      "sha256": "03d7ea3acd46f1731781286157052132f279f47ad952de5ab0ea83aab0f0f539",
+      "etag": "lqdc4DZI5ByXktH_iIxjqVx9Ge_p"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/sdk-windows.zip",
+      "fingerprint": "4941d7f1ac35b1d875aebd441fdad8f002384cbf905ea9a80e4bb9cffbb04a15",
+      "filename": "RY-H6-Windows 开发资料.zip",
+      "size": 56619187,
+      "sha256": "76826e614dba195ffe879de9f8612a0dc7a9dd146bd59eadf757475d55c8e503",
+      "etag": "loGd5tKyZPhkvkApD7iFWBQsdWnU"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/sdk-linux.zip",
+      "fingerprint": "1c5e9cb942dd91171b0083aa7d56a5d3e2c0465fbd1c94e81b22482d369308d4",
+      "filename": "RY-H6-Linux 开发资料.zip",
+      "size": 734287,
+      "sha256": "6b48d3843dad645d4887651a943a789db80f8637fb3bea2e104e84342e403a6d",
+      "etag": "FscrJWfDtfDp_6ew5kPyTf7a845J"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/sdk-arm.zip",
+      "fingerprint": "f534e8fd78fcc3b29d1ae2d8bb24f8b42fbf87fa36ae43b3bb17f41cb1ff4e83",
+      "filename": "RY-H6-嵌入式-ARM 开发资料.zip",
+      "size": 156756,
+      "sha256": "1e567da54103dfb25d76a62f523eb86b28e2953bbb9a9af9f3c4b34e083969e5",
+      "etag": "Fso3ILJv8gbqw6rZ3CSzWj3pMCOX"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/actions.zip",
+      "fingerprint": "5c1dbf50ad3420cac8985f2ac2973523cbd949d8ea66f0a7eee3ee68fa9d6f71",
+      "filename": "RY-H6-手部动作组.zip",
+      "size": 1865,
+      "sha256": "84d38ad303946d7c2655165af14c92b4eada57c0a29de0af511a4e82d3690fd7",
+      "etag": "FtNQXNKgkrPAH4rD6JRL966mwtQe"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/config.zip",
+      "fingerprint": "634cf5faa3742ad7f9b160bf1ad21c69f10999dc9231d45512fc8aad054587b2",
+      "filename": "RY-H6-配置文件.zip",
+      "size": 42334722,
+      "sha256": "7fdb0c9fbb61bc61e5b3247ae08870b6ae3fb54432d61913e5ad3b9454bc3b45",
+      "etag": "loDxjiqXpb4Y2I-BkyiWW8DIN5vz"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h6/repair.zip",
+      "fingerprint": "7e268b9c8dad87609f9cb5b19f3f8057a9864903d90005790509a29b305151d1",
+      "filename": "RY-H6-修复工具.zip",
+      "size": 198821549,
+      "sha256": "70994f8f8666b93752abc6efeba8e9b269cce570f7eac80866c0da58062a0cbd",
+      "etag": "lqIQElqcE_IpQzXqbJnArxVr8Na2"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/software.zip",
+      "fingerprint": "ad42d9f99a42cf0943004397a8631b1efd8425283d57ffb5b617fd825b74281b",
+      "filename": "RY-H1(16)-上位机软件与驱动.zip",
+      "size": 558474731,
+      "sha256": "e4db26260958b7a0faf873f761988a2a712bdab1b2e3bc9f46a1b412d952961d",
+      "etag": "lijHd8X3Egkk5_z5pt8I5jk17RwG"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/mechanical.zip",
+      "fingerprint": "69a0ed38a40ac099ae7fa638eff1d979ac9aa29e96402a0c9afcec649a22d168",
+      "filename": "RY-H1(16)-机械与仿真资料.zip",
+      "size": 225258339,
+      "sha256": "4076a499cd7ef026b5d249068c6f8a300b91a792a23f7d44d3c63ac6fdbd140e",
+      "etag": "lsJxij4iA_Yfiyuj38BRPcsBEpxs"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/sdk-windows.zip",
+      "fingerprint": "6ef442b1a35d832b21b33ea1e0fa356d776ac612782490a2a21edea451019232",
+      "filename": "RY-H1(16)-Windows 开发资料.zip",
+      "size": 2894426,
+      "sha256": "6cee74a8d10d09b90decf6370f942f58a235911053b4c4a6f06f90005a8a8005",
+      "etag": "FtkO5SGQ70PBYPwzi8PBF-j8lacF"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/sdk-linux.zip",
+      "fingerprint": "e4f1f282679819cf217f7b5f06e6348eb5c98135ea90aceee07be371c4635d93",
+      "filename": "RY-H1(16)-Linux 开发资料.zip",
+      "size": 342910,
+      "sha256": "7a954cba908686ced243329986df09fe3cbadad84b084462d6b48bf9b344cb7a",
+      "etag": "FmfJY8WypyYzZdDg6f2Tra9G-esC"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/sdk-arm.zip",
+      "fingerprint": "895ed045335238e703b6201a90d9b4a67e4045b9315ad4967261b00dee5f466e",
+      "filename": "RY-H1(16)-嵌入式-ARM 开发资料.zip",
+      "size": 204703,
+      "sha256": "c3fd541145abcd9c72bfcfffbec89df29a089bf1c219af17d11c35419de006ec",
+      "etag": "Fk_cAA3DiOm8OPqy7bRh0QggquFE"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/actions.zip",
+      "fingerprint": "041b2fb71a9162ffebb0b6b92423d1638e23253f93faa0e4d520badf5cf46b67",
+      "filename": "RY-H1(16)-手部动作组.zip",
+      "size": 8963,
+      "sha256": "d01a0825f3d71067ab9ef581673eb14a963629663eb9c22880084dd216443a8e",
+      "etag": "FlK-HGP2acoCvnyXlMgpiHFY1jzl"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h1-16/repair.zip",
+      "fingerprint": "e177e85339dc7b87092a3d96394375c967d20367c29a2b4f18baf64e8b58a710",
+      "filename": "RY-H1(16)-修复工具.zip",
+      "size": 198821573,
+      "sha256": "bcbe03830f3fbb03c13eff6296d5c06d9a226615cb423bd94017a8bd96c655ec",
+      "etag": "lkI5NcQh2yg908e13cI0aEslBjP5"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/software.zip",
+      "fingerprint": "53f4168e6cad4d45972dd1bbc93532fca0b416c0cab5aba842f4d4e8a0a3fde0",
+      "filename": "RY-H2-上位机软件与驱动.zip",
+      "size": 558474651,
+      "sha256": "cdb3ed2069e910a640974e5a686d3bee287449bf703b89160e72d68a540ea909",
+      "etag": "lo_ValpAggjIcCHqMQzJuE21fNWy"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/mechanical.zip",
+      "fingerprint": "57b9586f78814042ae177a749973bf05ee86921bf093e0a44ea5997afb15cbc5",
+      "filename": "RY-H2-机械与仿真资料.zip",
+      "size": 52533757,
+      "sha256": "0143671fa542362ac19f2b440e522b76b0ad1a140014ba516efcff401af8a9ba",
+      "etag": "ln1knptviXRziddqLLvr31o4qwAc"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/sdk-windows.zip",
+      "fingerprint": "efcc7f969dc5628ac23a1de1558476c39c3a5694121a51df1ad793be95acb0bf",
+      "filename": "RY-H2-Windows 开发资料.zip",
+      "size": 56619187,
+      "sha256": "9259386a49dd4ce51c2aa94bb7e2e0b5d95799f2e6c49d7e985ba5d427d9289a",
+      "etag": "lhssWgigv_5VBQlD4Q1DX2lqZvhA"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/sdk-linux.zip",
+      "fingerprint": "83251ad32e73b421f098dfaa4383e647b2a0dc893f322f0cc0502d8bbc6f42b8",
+      "filename": "RY-H2-Linux 开发资料.zip",
+      "size": 769822,
+      "sha256": "251791c0ac7ac60ad6d4471f678027f276e4bfbef8914b4ef3a8087f3d810949",
+      "etag": "FiygE_Teet3n4Gjlje4wOMedXP1R"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/sdk-arm.zip",
+      "fingerprint": "9cdda05285116c7a01a63dcc2ed37cc60c0fc38ce6c757274fc46afd85fa73fb",
+      "filename": "RY-H2-嵌入式-ARM 开发资料.zip",
+      "size": 190443,
+      "sha256": "f686b4d079e601c9fe8b0da2c636d3cbc71920d8f3bd3d73f86e6348d322ca5a",
+      "etag": "FsP4LMpjij6evNRrYEQf84kk-cEm"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/actions.zip",
+      "fingerprint": "9a26e516e4ae556834a46e8f1ae43f36d37124b203b2a44d3911eea739ea2151",
+      "filename": "RY-H2-手部动作组.zip",
+      "size": 8164,
+      "sha256": "ba5f41e4fbe0911fc727ab826e5bcfb50469b754017c063a0af19681e72e37f7",
+      "etag": "FkLxAYwrKRXcwQ88cvcezuzZDw5k"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/config.zip",
+      "fingerprint": "e601a5383a0c06770a2477477383d1ca18add2d59a06ece3e76155b6ce027a37",
+      "filename": "RY-H2-配置文件.zip",
+      "size": 42334722,
+      "sha256": "c8b1ee7b2dc4e2f0807d68444812cdf72370a2b2b8c86bbef4fb9ba57f21f024",
+      "etag": "luAnFkTIusO_iWHxU31KnxYo-xjL"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2/repair.zip",
+      "fingerprint": "d952b6aa2f0412c932b0a55dd43ca6bee5fd8df4cea639dbc46084be518a907e",
+      "filename": "RY-H2-修复工具.zip",
+      "size": 198821549,
+      "sha256": "18c1da38c06fc0ed4e242529218699ecd6ca949be7a5773acf64e54df50a31e6",
+      "etag": "lsHWxB3m4BEG_9Q4J9aEzzv-E1V1"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-w0611/mechanical.zip",
+      "fingerprint": "2a3fa8efd85744140141e52ae3c21b4f966893769a3ec27cfc6b2bffe9cabdfa",
+      "filename": "RY-H2-W0611-机械与仿真资料.zip",
+      "size": 157601625,
+      "sha256": "da27952f6d70b62be3c7a9d5560e9e3b17546a1b316f79efa353abac11bbd9ca",
+      "etag": "li9FWDsHxgqI6DTwkybBkwELvHax"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-w0611/sdk-windows.zip",
+      "fingerprint": "d73d417696f226ef029aeb8d179bc06bcd405aecd194877aa06060e96c0706d0",
+      "filename": "RY-H2-W0611-Windows 开发资料.zip",
+      "size": 55697207,
+      "sha256": "8e8eeb89844b5275decd41cd6dff760d3cea51d816e45579eddb14be4dda75a4",
+      "etag": "lusuLJIey8xmd-KOxFIW3maMHIiQ"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-w0611/sdk-linux.zip",
+      "fingerprint": "c1f7a136042960467c9382485a540fda7304b6d9fc0d4c8c054f38fb8de36ddf",
+      "filename": "RY-H2-W0611-Linux 开发资料.zip",
+      "size": 173652,
+      "sha256": "2f291d181c18bedbbaf842ef3e54715194b4d85cd70a993364c18311fb016a71",
+      "etag": "FoW--nRMCWOiTpInFRz0NSMmDWhT"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-w0611/sdk-arm.zip",
+      "fingerprint": "38e26fcfee89ddd2f9b7495fbd130f6846e77d662a244bdb42723a5eb16fa4ea",
+      "filename": "RY-H2-W0611-嵌入式-ARM 开发资料.zip",
+      "size": 131338,
+      "sha256": "1c3da482df9fb1d1a061feed78bebc064a903597b0b4101ced7d40671abde772",
+      "etag": "Fry1d0WX3Be20SDrjyrIJz4FieAH"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-w0611/config.zip",
+      "fingerprint": "e1be7eb13b383a10ae5f6f78eff1712501b33cc29501c2ec7fc4bf96d2b0b02f",
+      "filename": "RY-H2-W0611-配置文件.zip",
+      "size": 42334770,
+      "sha256": "520a623259e8cfb574b3d32b29effd7c08e90cecfd278a7a1fec01d7c2c5f6db",
+      "etag": "lv5oFvIb7qE7Zb6dZioLw17jYM-l"
+    },
+    {
+      "key": "ProductsCenter/bundles/hands/ry-h2-w0611/repair.zip",
+      "fingerprint": "859922ecdfc2ff36296e01083e36ee88b2e6b165d7525db0cfdbb6ec2f5bba72",
+      "filename": "RY-H2-W0611-修复工具.zip",
+      "size": 198821585,
+      "sha256": "c6aa67f445b2ae176b4e4d3132fa138d0b4fe3f2368fa44c9f72200ad0d7aecd",
+      "etag": "lqN_B7A7JQLUPngfB5NinFXFaVZt"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-120/mechanical.zip",
+      "fingerprint": "8c861ebfd0112a8f212ca628039a93c4d5dbd56c31cd9f65f7c45924a03ba786",
+      "filename": "RY-J1-0102-120-机械与仿真资料.zip",
+      "size": 12197057,
+      "sha256": "d5929acd0ea4cb09475dbf08cb13fa8926cbc3943503a58590a75a1572a760e8",
+      "etag": "llvuCA4IZWi-rq2pEVDE5jWjO86j"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-120/sdk-windows.zip",
+      "fingerprint": "b48963a426007f5016a77bd2aaed832d23072b0c213b96defcf459df87e40d5a",
+      "filename": "RY-J1-0102-120-Windows 开发资料.zip",
+      "size": 2873479,
+      "sha256": "c0977c70e09b78e24e7073e6c331c960cf8833aeff6910d3b2da10e2cac52ee8",
+      "etag": "FocluoDO2tZ-P9_gtAxYOTxMPJD9"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-120/sdk-linux.zip",
+      "fingerprint": "a1867befd2bcbc3245f35c3896456a500d82fe6de6de6388ac234316b7732261",
+      "filename": "RY-J1-0102-120-Linux 开发资料.zip",
+      "size": 51308,
+      "sha256": "f24d59b8d8ddb2856e3c170a3e80bcf8a6ad78bdceb57af2dc70f09180a402e8",
+      "etag": "FuSc4G53u83hRShrheTMeMVv5DAO"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-110/mechanical.zip",
+      "fingerprint": "9ec4688000601d5f616b95b3ad534a68d3237862fc5351912e1cb9c639ff3350",
+      "filename": "RY-J1-0102-110-机械与仿真资料.zip",
+      "size": 32396351,
+      "sha256": "bb519a311949659f1f9278f58eecb098dc1260e3bacea3a2dd29a8497d8f90b0",
+      "etag": "liboktzuNwTp3pRoBwAT9ID7dWoz"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-110/sdk-windows.zip",
+      "fingerprint": "4836aa006f6fc68964f35096991c5c1aa56a5a34f82a5a478415ba35ff8fabaa",
+      "filename": "RY-J1-0102-110-Windows 开发资料.zip",
+      "size": 25354368,
+      "sha256": "63142e0bd5beff188d8f708ee05cdf56f60924d0996e48504d543f1bb38caacc",
+      "etag": "lkQVmPCalkqE7CFhvdKvuBiX9FGv"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-110/sdk-linux.zip",
+      "fingerprint": "c0bbacf260356146d5b48f014f5f393fb84b8bab282a3d4d57e746628e9c9b0d",
+      "filename": "RY-J1-0102-110-Linux 开发资料.zip",
+      "size": 2198776,
+      "sha256": "2d3fc338ccd2d02b4995e6cf4326a2963b71b30a6153f1d5fe9c93280b526399",
+      "etag": "FhM61hb7v8T9WqXhqm72wfxkg8iD"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-110/config.zip",
+      "fingerprint": "6ebd33cc1e186e5f875859f1ac2e9d2acbcc4c4975411a646aced8275dcdb688",
+      "filename": "RY-J1-0102-110-配置文件.zip",
+      "size": 44276,
+      "sha256": "d80e7ed40e38ac58759914b65b6309067966afc7b522ba6e6602d769ca5721bb",
+      "etag": "FgYr2rpeEtZgHH9hFxhvqG4mp9sD"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-90/mechanical.zip",
+      "fingerprint": "bac6c90a7231e5d5b2e1dfc3ec084851a819057a4250dd3d6410790e3e5be630",
+      "filename": "RY-J1-0102-90-机械与仿真资料.zip",
+      "size": 6066023,
+      "sha256": "8ee592410be18ebe818bd243e3c62d0750ab36f81d5cbd620f4fd240095859cc",
+      "etag": "lpI-G8A5_cEXANopllnWeiNYyCN1"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-90/sdk-windows.zip",
+      "fingerprint": "f3496b373871457480691ee199c8feb468efab09879de5bf8a90822f442783ba",
+      "filename": "RY-J1-0102-90-Windows 开发资料.zip",
+      "size": 2873469,
+      "sha256": "5d3efc09f83cec7075757c0e540617c2d0116ff4ce21a099144317ac3f598de8",
+      "etag": "FvNhGKXw0pQXPIuWQ4Z7yd-GOHiE"
+    },
+    {
+      "key": "ProductsCenter/bundles/grippers/ry-j1-0102-90/sdk-linux.zip",
+      "fingerprint": "9be5ef65b026f130bae1e50f681dd33d5a47881bbf622066ad3344e1a7114055",
+      "filename": "RY-J1-0102-90-Linux 开发资料.zip",
+      "size": 51302,
+      "sha256": "df79a2f0203beef24e69bf69314a311f04b80f2daf968547daeda1d5c9925e9d",
+      "etag": "FhHnyqYtEJnkyEu4q8rq5nyBmbsB"
+    },
+    {
+      "key": "ProductsCenter/bundles/ecosystem/ethercat/software.zip",
+      "fingerprint": "f9fa9f0078b5a7e10499e397777b28acaea08f2c9fa487b0ba126edf26f2e7d7",
+      "filename": "EtherCAT-上位机软件与驱动.zip",
+      "size": 6967963,
+      "sha256": "37893ba1104c1c3d87aa63bfaa291bab8845e880fedeabe160da6762109c18be",
+      "etag": "lvfZ5WOvbfG94pYJrVcKgO4vo0Mg"
+    },
+    {
+      "key": "ProductsCenter/bundles/ecosystem/ethercat/mechanical.zip",
+      "fingerprint": "b166e2ba512da58042bd8d94e8efc94e475e8ee869f4d817e9d192a980593169",
+      "filename": "EtherCAT-机械与仿真资料.zip",
+      "size": 70079432,
+      "sha256": "126e4f074e3225e123e96ba5886e01124a3222ae175c611bdc798b36809ce524",
+      "etag": "lt3jCqhineqCybccvXwesN2PtHYl"
+    },
+    {
+      "key": "ProductsCenter/bundles/ecosystem/ethercat/sdk-windows.zip",
+      "fingerprint": "8aa4d73379f27a6af0f092d8afba52cfa9119c9db6e2d11ffefac70dd154771c",
+      "filename": "EtherCAT-Windows 开发资料.zip",
+      "size": 55543716,
+      "sha256": "2229aa392e18909f8d6d715e96eadfb6c531cee342f8d522768e575104fe43b8",
+      "etag": "lj8q61SNb_WAc2WDgwGk1VEdnkAV"
+    },
+    {
+      "key": "ProductsCenter/bundles/ecosystem/ethercat/sdk-linux.zip",
+      "fingerprint": "92ac4d53b066f012b4a98d0b390485bb8f4fc2794dc5d2786ccf23a8eaa10119",
+      "filename": "EtherCAT-Linux 开发资料.zip",
+      "size": 642097,
+      "sha256": "d488b6f74797013cddd21d8011a856c232d4bdf5845baa4bf69a1737797ec12f",
+      "etag": "FpaRVnDTLzib1y5jx4tdx3LJCrm3"
+    },
+    {
+      "key": "ProductsCenter/bundles/ecosystem/ethercat/config.zip",
+      "fingerprint": "b2763f06f58019760cc52ad537b35a51dcb4cba365b7d755c9526712549765aa",
+      "filename": "EtherCAT-配置文件.zip",
+      "size": 1935552,
+      "sha256": "4ed67880124bae49f9a82e5b6874822228a4dcfef177fc97245bbb64781d8872",
+      "etag": "FnwSY46FC4ytekXF3kbfOUrdL7jl"
+    }
+  ]
+}

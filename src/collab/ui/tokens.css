@@ -1,0 +1,25 @@
+/* Workbench scale. The public logo supplies the blue-violet accent. */
+.workbench {
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s6:24px; --s8:32px; --s12:48px; --s16:64px;
+  --xs:12px; --sm:14px; --base:16px; --lg:18px; --xl:24px; --display:36px; --medium:500; --bold:700;
+  --paper:hsl(0 0% 100%); --rail:hsl(226 30% 98%); --wash:hsl(226 24% 96%); --line:hsl(226 19% 89%);
+  --line-strong:hsl(226 13% 56%); --muted:hsl(224 13% 42%); --secondary:hsl(224 16% 31%); --ink:hsl(226 31% 15%);
+  --brand-wash:hsl(236 100% 97%); --brand-tint:hsl(236 92% 94%); --brand-line:hsl(236 75% 85%);
+  --brand:hsl(239 64% 54%); --brand-dark:hsl(237 61% 40%); --ok:hsl(161 62% 26%); --ok-wash:hsl(154 50% 95%);
+  --warning:hsl(32 84% 26%); --warning-wash:hsl(42 100% 91%); --danger:hsl(354 64% 40%); --danger-wash:hsl(355 84% 95%);
+  --r1:4px; --r2:8px; --pill:999px; --pop-shadow:0 4px 16px hsl(227 32% 20% / .12); --dialog-shadow:0 16px 48px hsl(227 32% 20% / .18);
+  --chapter-paper:var(--paper); --chapter-panel:var(--wash); --chapter-ink:var(--ink); --chapter-muted:var(--muted); --chapter-line:var(--line); --chapter-link:var(--brand-dark);
+  --chapter-font:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif; --chapter-body-size:var(--base); --chapter-leading:1.75;
+  --bg-canvas:var(--paper); --border-hairline:var(--line); --status-ok:var(--ok); --chapter-blue:var(--brand);
+  --rail-width:clamp(216px,18vw,256px); --guide-width:clamp(208px,16.5vw,256px); --gut:clamp(24px,3.35vw,64px); --folio:960px;
+}
+/* Product workbench visual system */
+.workbench {
+  --paper:#fff; --rail:#F8F9FB; --wash:#F3F4F6; --line:#E5E7EB; --line-strong:#D1D5DB;
+  --muted:#6B7280; --secondary:#374151; --ink:#111827; --brand-wash:#EFF6FF; --brand-tint:#EFF6FF;
+  --brand-line:#BFDBFE; --brand:#2563EB; --brand-dark:#1D4ED8; --ok:#10B981; --ok-wash:#ECFDF5;
+  --warning:#92400E; --danger:#EF4444; --danger-wash:#FEF2F2;
+  --chapter-font:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --chapter-ink:#111827; --chapter-muted:#6B7280; --chapter-line:#E5E7EB; --chapter-link:#2563EB;
+  --rail-width:248px; --guide-width:224px; --gut:48px; --display:28px;
+}

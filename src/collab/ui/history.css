@@ -1,0 +1,104 @@
+.history-overlay.chapter-page {
+  --history-border: #e4e7ed;
+  --history-muted: #626d7d;
+  --history-accent: #315dbe;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) clamp(245px, 27vw, 350px);
+  background: #f5f6f8;
+  color: #202631;
+  font-size: 14px;
+}
+.history-overlay button {
+  border: 1px solid var(--history-border);
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+  padding: 6px 10px;
+  font: inherit;
+  cursor: pointer;
+}
+.history-overlay button:disabled { opacity: .48; cursor: default; }
+.history-overlay button:focus-visible { outline: 2px solid var(--history-accent); outline-offset: 2px; }
+.history-toolbar, .history-sidebar-heading {
+  box-sizing: border-box;
+  min-height: 58px;
+  border-bottom: 1px solid var(--history-border);
+  background: #fff;
+}
+.history-toolbar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+}
+.history-back { justify-self: start; }
+.history-overlay .history-restore { color: var(--history-accent); border-color: #c7d5f2; }
+.history-navigation { justify-self: end; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: var(--history-muted); }
+.history-navigation span { font-variant-numeric: tabular-nums; }
+.history-sidebar-heading {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.history-document-pane, .history-sidebar { overflow: auto; overscroll-behavior: contain; }
+.history-document-pane .history-document {
+  width: min(calc(100% - 32px), 840px);
+  max-width: none;
+  margin-block: 20px 40px;
+  padding: clamp(20px, 5vw, 52px);
+  border: 1px solid var(--history-border);
+  border-radius: 9px;
+  background: #fff;
+}
+.history-message { padding: 8px 18px; margin: 10px 0; color: var(--history-muted); }
+.history-message[role='alert'] { color: #973d35; }
+.history-sidebar, .history-sidebar-heading { border-inline-start: 1px solid var(--history-border); }
+.history-sidebar { padding: 10px 14px 18px; background: #fff; }
+.history-bucket h3 { margin: 14px 4px 5px; color: var(--history-muted); font-size: 13px; font-weight: 650; }
+.history-timeline-group { margin-block: 3px; }
+.history-timeline-row { display: flex; align-items: center; padding-inline-start: 24px; position: relative; }
+.history-overlay .history-toggle { position: absolute; inset-inline-start: 0; padding: 4px; width: 24px; border: 0; background: transparent; color: var(--history-muted); }
+.history-overlay .history-entry { width: 100%; border-color: transparent; text-align: start; padding: 7px 8px; }
+.history-overlay :is(.history-entry, .history-toggle):hover:not(:disabled) { background: #f3f5f8; }
+.history-overlay .history-entry[aria-current='true'] { background: #edf3ff; border-color: #d9e3fa; }
+.history-entry-heading, .history-entry-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.history-entry-heading { font-weight: 600; font-variant-numeric: tabular-nums; }
+.history-entry-meta { margin-top: 3px; color: var(--history-muted); font-size: 12px; overflow-wrap: anywhere; }
+.history-author-dot { flex: 0 0 8px; height: 8px; border-radius: 50%; }
+.history-badge { color: var(--history-muted); background: #eff1f5; border-radius: 4px; font-size: 11px; padding: 0 5px; font-weight: 500; }
+.history-badge-latest { color: var(--history-accent); background: #e4edfe; }
+.history-subentries { margin: 4px 0 4px 35px; border-inline-start: 1px solid var(--history-border); padding-inline-start: 6px; }
+.history-more { margin: 12px 0 0 24px; }
+.history-change {
+  margin-block: 8px 16px;
+  padding: 6px 9px;
+  border-inline-start: 3px solid #b4c8f2;
+  border-radius: 4px;
+  background: #f0f5ff;
+  scroll-margin-block: 12px;
+}
+.history-change[data-kind='deleted'] { background: #fdf2f0; border-color: #e5b7ae; }
+.history-change[data-history-active] { outline: 2px solid var(--history-accent); outline-offset: 2px; }
+.history-author-tag { display: inline-block; margin-bottom: 3px; border-radius: 4px; padding: 0 6px; background: #dfebfd; color: #345691; font-size: 12px; }
+.history-change[data-kind='deleted'] .history-author-tag { background: #f9e1db; color: #93473b; }
+.history-change summary { cursor: pointer; color: #93473b; font-size: 13px; }
+.history-change > :is(h1,h2,h3,h4,h5,h6) { margin-top: 4px; }
+.history-change > :last-child, .history-change details > :last-child { margin-bottom: 0; }
+.history-document video { max-width: 100%; }
+.history-document :is(img,figure,table)[data-align='center'] { display: block; margin-inline: auto; }
+.history-document table[data-align='center'] { display: table; }
+.history-document :is(img,figure)[data-align='right'] { display: block; margin-inline-start: auto; }
+@media (max-width: 760px) {
+  .history-overlay.chapter-page { grid-template-columns: minmax(0, 1fr) minmax(155px, 30%); }
+  .history-toolbar { grid-template-columns: 1fr auto; padding-inline: 8px; gap: 5px; }
+  .history-navigation { grid-column: 1 / -1; justify-self: start; }
+  .history-sidebar { padding-inline: 4px; }
+  .history-document-pane .history-document { width: calc(100% - 12px); padding: 12px; }
+}

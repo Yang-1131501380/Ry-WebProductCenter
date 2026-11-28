@@ -1,0 +1,6 @@
+---
+import { readPage } from '../../build/page-data.mjs'
+import ManualPage from '../layouts/ManualPage.astro'
+const page = await readPage('index.md')
+---
+<ManualPage {...page} />

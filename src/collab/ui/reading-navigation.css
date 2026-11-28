@@ -1,0 +1,27 @@
+.outline-host { min-width:0; min-height:0; background:var(--paper); border-left:1px solid var(--line) }
+.chapter-outline { padding:var(--s6) var(--s4); display:flex; flex-direction:column; height:100%; min-height:0; gap:var(--s3) }
+.outline-head > span { display:flex; align-items:center; gap:var(--s2); font-size:var(--base); font-weight:var(--bold) }
+.outline-head > span > svg { color:var(--brand) }
+.outline-meta small { font-variant-numeric:tabular-nums }
+.section-list { list-style:none; margin:0; padding:0; min-height:0; overflow:auto; scrollbar-width:thin }
+.section-list li { margin:0 }
+.section-list li[data-top=true]:not(:first-child) { margin-top:var(--s2) }
+.section-list button { display:block; width:100%; overflow-wrap:anywhere; text-align:start; background:transparent; border:0; border-left:2px solid var(--line); border-radius:0 var(--r1) var(--r1) 0; padding:var(--s2) var(--s3); color:var(--muted); line-height:1.45; font-size:var(--sm) }
+.section-list li[data-top=true] button { font-weight:var(--bold); color:var(--secondary) }
+.workbench .section-list button[aria-current] { background:var(--brand-wash); border-left-color:var(--brand); font-weight:var(--bold); color:var(--brand-dark) }
+.section-editor { flex:none; padding:var(--s3); border-radius:var(--r2); background:var(--rail); border:1px solid var(--line); display:grid; gap:var(--s2) }
+.section-editor strong { overflow-wrap:anywhere }
+.section-actions,.add-section { display:flex; align-items:center; gap:var(--s1) }
+.section-actions > button { height:var(--s8); padding-inline:var(--s2); background:var(--paper) }
+.section-actions .danger { margin-left:auto }
+.section-editor .add-section { color:var(--brand-dark); justify-self:start; padding-left:0; background:transparent; border:0 }
+.empty-outline { color:var(--muted); font-size:var(--sm) }
+.workbench .outline-toggle,.workbench .outline-close,.workbench .outline-scrim { display:none }
+@media (max-width:1179px) {
+  .workbench .outline-toggle,.workbench .outline-close { display:inline-flex }
+  .workbench .outline-toggle { color:var(--brand-dark) }
+  .outline-host { display:none }
+  .outline-host[data-open=true] { display:block; position:absolute; z-index:9; right:0; top:0; bottom:0; width:min(288px,83vw); box-shadow:var(--pop-shadow) }
+  .workbench .outline-scrim,.workbench .outline-scrim:hover:not(:disabled) { display:block; position:absolute; z-index:8; inset:0; background:hsl(225 31% 15% / .16); border:0; border-radius:0 }
+}
+@media (max-width:760px) { .outline-toggle span { display:none } }

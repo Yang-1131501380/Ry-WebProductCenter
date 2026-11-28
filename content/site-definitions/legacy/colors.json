@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "colors": {
+    "light": {
+      "dropdown": {
+        "text": "#111111",
+        "hover": "#111111",
+        "active": "#111111",
+        "background": "#ffffff",
+        "hoverBackground": "#f3f4f6",
+        "activeBackground": "#f3f4f6"
+      },
+      "sidebar": {
+        "text": "#111111",
+        "hover": "#563568",
+        "active": "#563568",
+        "background": "#ffffff",
+        "hoverBackground": "#00000000",
+        "activeBackground": "#56356817"
+      },
+      "topnav": {
+        "text": "#111111",
+        "hover": "#111111",
+        "active": "#111111",
+        "background": "#ffffff",
+        "hoverBackground": "#f3f4f6",
+        "activeBackground": "#f3f4f6"
+      },
+      "aside": {
+        "text": "#111111",
+        "hover": "#563568",
+        "active": "#563568",
+        "background": "#ffffff",
+        "hoverBackground": "#f5f5f6",
+        "activeBackground": "#f5f5f6"
+      },
+      "resources": {
+        "text": "#2469a5",
+        "hover": "#1d5688",
+        "background": "#f2f0fd",
+        "actionText": "#8c40bf",
+        "actionHover": "#644078",
+        "buttonText": "#111111",
+        "buttonBackground": "#b8b2ec",
+        "buttonBorder": "#a199e9"
+      }
+    },
+    "dark": {
+      "dropdown": {
+        "text": "#dfdfd6",
+        "hover": "#dfdfd6",
+        "active": "#dfdfd6",
+        "background": "#1b1b1f",
+        "hoverBackground": "#382b45",
+        "activeBackground": "#533d64"
+      },
+      "sidebar": {
+        "text": "#a4a4ac",
+        "hover": "#d4b9e8",
+        "active": "#d4b9e8",
+        "background": "#1b1b1f",
+        "hoverBackground": "#00000000",
+        "activeBackground": "#c7a6df26"
+      },
+      "topnav": {
+        "text": "#dfdfd6",
+        "hover": "#dfdfd6",
+        "active": "#dfdfd6",
+        "background": "#1b1b1f",
+        "hoverBackground": "#382b45",
+        "activeBackground": "#533d64"
+      },
+      "aside": {
+        "text": "#a4a4ac",
+        "hover": "#d4b9e8",
+        "active": "#c7a6df",
+        "background": "#1b1b1f",
+        "hoverBackground": "#382b45",
+        "activeBackground": "#533d64"
+      },
+      "resources": {
+        "text": "#8ec5ff",
+        "hover": "#b3d8ff",
+        "background": "#202127",
+        "actionText": "#d4b9e8",
+        "actionHover": "#c7a6df",
+        "buttonText": "#111111",
+        "buttonBackground": "#a199e9",
+        "buttonBorder": "#c7c3f3"
+      }
+    }
+  },
+  "appearance": {
+    "typography": {
+      "bodyFont": "default",
+      "headingFont": "default",
+      "uiFont": "default",
+      "codeFont": "default",
+      "bodySize": 16,
+      "tableSize": 16,
+      "bodyLineHeight": 1.65,
+      "paragraphSpacing": 20
+    },
+    "layout": {
+      "contentWidth": 75
+    },
+    "media": {
+      "imageWidthLimit": 960,
+      "imageHeightLimit": 640,
+      "imageContentWidth": 85,
+      "tableImageWidthLimit": 480,
+      "tableImageHeightLimit": 420
+    }
+  }
+}

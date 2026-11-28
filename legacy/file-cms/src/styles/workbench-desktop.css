@@ -1,0 +1,75 @@
+/* Refactoring UI · 桌面工作台。
+ * 主：白色正文纸面；次：当前手册与位置；辅：工具、维护与状态。发布是唯一实心主动作。
+ * §2.1／§3.6：先分组与留白，再用色。内距 4／8／12px，组间 16／24px；字号 18／16／14／12px。
+ * §5.3／§6.4：目录使用柔和中性灰阶，品牌蓝用于主操作；仅纸面与模态浮层表达深度。
+ * 本文件只作用于 900px 及以上；共享基础样式继续负责移动端，不在这里改正文主题。
+ */
+@media (min-width: 900px) {
+  :root {
+    --admin-canvas: #f0f2f5;
+    --admin-navigation: #f1f2f4;
+    --admin-navigation-selected: #e2e5e9;
+    --admin-navigation-indicator: #626975;
+    --admin-navigation-current: #ffffff;
+    --admin-toolbar-surface: #f0f2f5;
+    --admin-header-surface: #ffffff;
+    --admin-navigation-text: #383b49;
+    --admin-navigation-secondary: #4a4f61;
+    --admin-navigation-muted: #5d6578;
+    --admin-success-soft: #f0fffd;
+    --admin-warning-soft: #fff8e9;
+    --admin-info-text: #14328b;
+    --admin-paper-shadow: 0 2px 8px rgb(24 32 46 / 6%);
+  }
+
+  /* 第一行专注编辑上下文，第二行承担查找与说明。 */
+  .wb-top { grid-template-columns: 44px minmax(0, 1fr) auto; grid-template-rows: auto auto; gap: 8px 16px; background: var(--admin-header-surface); }
+  .wb-navigation-toggle { grid-column: 1; grid-row: 1; }
+  .wb-location { grid-column: 2; grid-row: 1; }
+  .wb-location em { color: var(--admin-navigation-text); }
+  .wb-workflow { display: contents; }
+  .wb-workflow-controls { grid-column: 3; grid-row: 1; max-width: 60vw; }
+  .wb-actions { flex: 0 1 auto; max-width: 100%; flex-wrap: wrap; justify-content: flex-end; }
+  .wb-navigation-tools { display: flex; grid-column: 1 / 3; grid-row: 2; gap: 12px; min-width: 0; align-items: center; }
+  .wb-header-search { flex: 1; max-width: 280px; background: var(--admin-surface); }
+  .wb-new-manual { flex: none; }
+  .wb-top .wb-publish-hint { grid-column: 3; grid-row: 2; margin-top: 0; max-width: 60vw; }
+  .wb-publish-hint.has-warning { padding: 4px 8px; border-left: 2px solid var(--admin-warning); border-radius: 4px; background: var(--admin-warning-soft); color: var(--admin-warning); }
+  .wb-publish-hint.has-info { padding: 4px 8px; border-left: 2px solid var(--admin-accent); border-radius: 4px; background: var(--admin-accent-soft); color: var(--admin-info-text); }
+  .wb-save-state { min-height: 32px; padding: 4px 8px; border-radius: 6px; background: var(--admin-success-soft); color: var(--admin-success); }
+  .wb-save-state:is([data-status=unsaved], [data-status=offline]) { background: var(--admin-warning-soft); color: var(--admin-warning); }
+  .wb-save-state[data-status=saving] { background: var(--admin-accent-soft); color: var(--admin-info-text); }
+  .wb-save-state:is([data-status=failed], [data-status=conflict]) { background: var(--admin-danger-soft); color: var(--admin-danger); }
+  .wb .wb-page-preview-button { color: var(--admin-info-text); }
+
+  /* 当前手册形成一组，不把所有产品都做成同等醒目的卡片。 */
+  .wb-pages { --wb-nav-level-one: var(--admin-navigation-text); --wb-nav-level-two: var(--admin-navigation-secondary); --wb-nav-level-three: var(--admin-navigation-muted); background: var(--admin-navigation); }
+  .wb-pages .wb-category { margin-block: 24px; }
+  .wb-pages .wb-category:first-of-type { margin-top: 0; }
+  .wb-category-toggle small { display: inline-grid; place-items: center; min-width: 24px; min-height: 24px; padding-inline: 4px; border-radius: 6px; background: var(--admin-surface); color: var(--admin-navigation-muted); }
+  .wb-nav-chevron { color: var(--admin-navigation-muted); }
+  .wb-manual:has(.wb-product-row.is-current) { padding: 4px; border-radius: 8px; background: var(--admin-navigation-current); }
+  .wb-manual:has(.wb-product-row.is-current) .wb-chapter-tree { margin: 8px 0 4px 8px; }
+  .wb-reading-group.has-repeated-title > h4 { display: none; }
+  .wb-pages button:hover:not(:disabled) { background: var(--admin-surface); color: var(--admin-navigation-text); }
+  .wb-pages button.selected, .wb-pages .wb-chapter-link.selected { background: var(--admin-navigation-selected); color: var(--admin-navigation-text); box-shadow: inset 2px 0 var(--admin-navigation-indicator); }
+  .wb-pages .wb-content-language { background: var(--admin-surface); }
+  .wb-pages .wb-content-language button { color: var(--admin-navigation-muted); }
+  .wb-pages .wb-content-language button[aria-pressed=true] { border-color: transparent; background: var(--admin-navigation-selected); color: var(--admin-navigation-text); box-shadow: inset 0 -2px var(--admin-navigation-indicator); }
+
+  /* 编辑面不再与外壳同平面；工具以功能组而非逐个描边按钮组织。 */
+  .wb-chapter-surface { border-radius: 8px; box-shadow: var(--admin-paper-shadow); }
+  .wb button.wb-chapter-settings-button { border-color: transparent; background: var(--admin-surface-muted); color: var(--admin-navigation-secondary); }
+  .wo-rich-toolbar { gap: 8px 12px; border: 0; background: var(--admin-toolbar-surface); }
+  .wo-tool-group { gap: 4px; padding-right: 12px; }
+  .wo-tool-group button { border-color: transparent; background: transparent; color: var(--admin-navigation-secondary); }
+  .wo-tool-group button:hover:not(:disabled) { border-color: transparent; background: var(--admin-surface); }
+  .wo-tool-group button[aria-pressed=true] { background: var(--admin-surface); color: var(--admin-accent); box-shadow: inset 0 -2px var(--admin-accent); }
+  .wo-tool-group select { border-color: transparent; color: var(--admin-navigation-secondary); }
+  .wo-mode-toggle { background: var(--admin-surface); }
+  .wo-mode-toggle button.selected { background: var(--admin-accent-soft); box-shadow: none; color: var(--admin-info-text); font-weight: 600; }
+  .wb-note { color: var(--admin-info-text); }
+  .wb-drawer > header { padding-bottom: 16px; border-bottom: 1px solid var(--admin-border); color: var(--admin-navigation-text); }
+  .wb-drawer h3 { color: var(--admin-navigation-secondary); }
+  .wb-drawer-description { padding: 12px; border-radius: 6px; background: var(--admin-surface-muted); color: var(--admin-navigation-secondary); }
+}

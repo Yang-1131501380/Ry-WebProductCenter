@@ -1,0 +1,27 @@
+node_modules/
+.cache/
+/dist/
+tmp/
+.astro/
+/.agents/notes/.scratch/
+/.scratch/*
+!/.scratch/mariadb-product-manual-source/
+
+# Collaboration runtime state and secrets
+.admin-data/
+.env
+.env.*
+!.env.example
+
+src/site/.astro/
+
+# Product files are staged locally for publishing; only Markdown is versioned.
+/content/zh-CN/products/**/*
+/content/en/products/**/*
+!/content/zh-CN/products/**/
+!/content/en/products/**/
+!/content/zh-CN/products/**/documents/*/*.md
+!/content/en/products/**/documents/*/*.md
+
+/dist-collab/
+/src/collab/mariadb/

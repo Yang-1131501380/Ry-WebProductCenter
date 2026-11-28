@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "id": "site",
+    "title": "睿研智控",
+    "description": "睿研智控产品手册、SDK、图纸、软件及文件下载。",
+    "logo": "site-image-21cf69a7",
+    "icp": "粤ICP备2022012863号-2",
+    "footer": "©2025深圳市睿研智能控制有限公司",
+    "github": "https://github.com/RuiYanDexHand",
+    "tocTitle": "页面导航",
+    "contactLabel": "联系我们",
+    "address": "深圳市南山区粤海街道科技园社区\n澳特创新中心A栋23层",
+    "phone": "15711961403/15012829903",
+    "email": "support@ruirobot.cn"
+  },
+  "theme": {
+    "id": "theme",
+    "colors": {
+      "light": {
+        "dropdown": {
+          "text": "#111111",
+          "hover": "#111111",
+          "active": "#111111",
+          "background": "#ffffff",
+          "hoverBackground": "#f3f4f6",
+          "activeBackground": "#f3f4f6"
+        },
+        "sidebar": {
+          "text": "#111111",
+          "hover": "#4052e0",
+          "active": "#5162fb",
+          "background": "#f7f8fa",
+          "hoverBackground": "#e6edfd",
+          "activeBackground": "#00000000"
+        },
+        "topnav": {
+          "text": "#555555",
+          "hover": "#111111",
+          "active": "#111111",
+          "background": "#ffffff",
+          "hoverBackground": "#00000000",
+          "activeBackground": "#00000000"
+        },
+        "aside": {
+          "text": "#555555",
+          "hover": "#111111",
+          "active": "#111111",
+          "background": "#f7f8fa",
+          "hoverBackground": "#00000000",
+          "activeBackground": "#00000000"
+        },
+        "resources": {
+          "text": "#4d6cf1",
+          "hover": "#3756d8",
+          "background": "#f2f0fd",
+          "actionText": "#8c40bf",
+          "actionHover": "#644078",
+          "buttonText": "#111111",
+          "buttonBackground": "#b8b2ec",
+          "buttonBorder": "#a199e9"
+        }
+      },
+      "dark": {
+        "dropdown": {
+          "text": "#dfdfd6",
+          "hover": "#f5f5f5",
+          "active": "#f5f5f5",
+          "background": "#1b1b1f",
+          "hoverBackground": "#29292e",
+          "activeBackground": "#35353b"
+        },
+        "sidebar": {
+          "text": "#a4a4ac",
+          "hover": "#b6c4ff",
+          "active": "#9aadff",
+          "background": "#1b1b1f",
+          "hoverBackground": "#263452",
+          "activeBackground": "#00000000"
+        },
+        "topnav": {
+          "text": "#a4a4ac",
+          "hover": "#f5f5f5",
+          "active": "#f5f5f5",
+          "background": "#1b1b1f",
+          "hoverBackground": "#00000000",
+          "activeBackground": "#00000000"
+        },
+        "aside": {
+          "text": "#a4a4ac",
+          "hover": "#f5f5f5",
+          "active": "#f5f5f5",
+          "background": "#1b1b1f",
+          "hoverBackground": "#00000000",
+          "activeBackground": "#00000000"
+        },
+        "resources": {
+          "text": "#7893ff",
+          "hover": "#9cacff",
+          "background": "#202127",
+          "actionText": "#d4b9e8",
+          "actionHover": "#c7a6df",
+          "buttonText": "#111111",
+          "buttonBackground": "#a199e9",
+          "buttonBorder": "#c7c3f3"
+        }
+      }
+    },
+    "appearance": {
+      "typography": {
+        "bodyFont": "default",
+        "headingFont": "default",
+        "uiFont": "default",
+        "codeFont": "default",
+        "bodySize": 16,
+        "tableSize": 16,
+        "bodyLineHeight": 1.65,
+        "paragraphSpacing": 20
+      },
+      "layout": {
+        "contentWidth": 60
+      },
+      "media": {
+        "imageWidthLimit": 960,
+        "imageHeightLimit": 640,
+        "imageContentWidth": 85,
+        "tableImageWidthLimit": 480,
+        "tableImageHeightLimit": 420
+      }
+    },
+    "layout": {
+      "contentMaxWidth": 960,
+      "topnavSize": 20,
+      "sidebarSize": 20,
+      "asideSize": 17.5,
+      "headerHeight": 81,
+      "navLineHeight": 1.45,
+      "navSpacing": 9,
+      "cardRadius": 12,
+      "cardGap": 24,
+      "cardTitleSize": 18,
+      "cardTextSize": 13,
+      "cardImageSize": 80,
+      "cardPadding": 24,
+      "sidebarWidth": 300,
+      "rightAsideWidth": 280
+    }
+  },
+  "navigation": {
+    "id": "nav",
+    "areas": {
+      "primary": [
+        {
+          "id": "category-hands",
+          "label": "灵巧手",
+          "visible": true,
+          "target": {
+            "kind": "category-menu",
+            "categoryId": "hands"
+          },
+          "children": []
+        },
+        {
+          "id": "category-grippers",
+          "label": "夹爪",
+          "visible": true,
+          "target": {
+            "kind": "category-menu",
+            "categoryId": "grippers"
+          },
+          "children": []
+        },
+        {
+          "id": "category-servos",
+          "label": "伺服器",
+          "visible": true,
+          "target": {
+            "kind": "category-menu",
+            "categoryId": "servos"
+          },
+          "children": []
+        },
+        {
+          "id": "category-ecosystem",
+          "label": "生态产品",
+          "visible": true,
+          "target": {
+            "kind": "category-menu",
+            "categoryId": "ecosystem"
+          },
+          "children": []
+        }
+      ],
+      "utility": [
+        {
+          "id": "contact",
+          "label": "联系我们",
+          "visible": true,
+          "target": {
+            "kind": "contact"
+          },
+          "children": []
+        },
+        {
+          "id": "official",
+          "label": "睿研官网",
+          "visible": true,
+          "target": {
+            "kind": "external",
+            "href": "https://www.ruirobot.cn/"
+          },
+          "children": []
+        }
+      ],
+      "sidebar": []
+    }
+  }
+}

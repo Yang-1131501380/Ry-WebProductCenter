@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "modbus-rtu-en",
+  "locale": "en",
+  "translationOf": "modbus-rtu",
+  "kind": "topic",
+  "title": "Modbus RTU Description",
+  "navigationTitle": "Modbus RTU Description",
+  "sourceDirectory": "en/products/hands/common/documents/modbus-rtu",
+  "assetBase": "en/products/hands/common/documents/modbus-rtu",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Modbus RTU Description",
+      "path": "/en/protocols/modbus-rtu.html",
+      "source": "en/products/hands/common/documents/modbus-rtu/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

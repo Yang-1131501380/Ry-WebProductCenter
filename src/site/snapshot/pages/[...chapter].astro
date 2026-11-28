@@ -1,0 +1,99 @@
+---
+import { readFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import chapterCss from '../../../core/content/collab-chapter.css?raw'
+import { formalMount, snapshotRouteSegments } from '../../../core/content/snapshot-routes.mjs'
+import { allProductEntries } from '../product-data.mjs'
+import { catalogAliases } from '../catalog-aliases.mjs'
+
+export async function getStaticPaths() {
+  const source = await readFile(join(process.env.COLLAB_BUILD_INPUT, 'index.json'), 'utf8')
+  const manuals = JSON.parse(source)
+  const entries = await allProductEntries(process.env.COLLAB_BUILD_INPUT)
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '') + '/'
+  const mount = await readFile(join(process.env.COLLAB_BUILD_INPUT, 'mount.json'), 'utf8')
+    .then(JSON.parse).catch(error => { if (error.code === 'ENOENT') return null; throw error })
+  return [
+    { params: { chapter: undefined }, props: { manuals, entries } },
+    ...(mount?.base === formalMount ? catalogAliases.map(catalog => {
+      const localeEntries = entries.filter(e => e.language === catalog.language)
+      const cards = catalog.lines ? localeEntries.filter(e => catalog.lines.includes(e.line)) : localeEntries
+      const cardRoutes = new Set(cards.map(e => e.href))
+      const catalogManuals = manuals.filter(m => m.language === catalog.language && (!catalog.lines ||
+        m.chapters.some(c => catalog.id === 'software' ? /(?:software|sdk|download)/i.test(c.route ?? '') : cardRoutes.has(c.route))))
+      return { params: { chapter: catalog.source }, props: { manuals: catalogManuals, entries: localeEntries, cards, catalog } }
+    }) : []),
+    ...manuals.flatMap(manual => manual.chapters.map(ch => ({
+      params: { chapter: ch.route ? snapshotRouteSegments(ch.route, base).join('/') : ch.id }, props: { manual, ch, entries: entries.filter(entry => entry.language === manual.language) },
+    }))),
+  ]
+}
+const { manuals, manual, ch, entries, cards = entries, catalog } = Astro.props
+const base = import.meta.env.BASE_URL.replace(/\/$/, '') + '/'
+const mounted = Boolean(ch?.route ?? manuals?.some(m=>m.chapters.some(c=>c.route))) || import.meta.env.BASE_URL.endsWith('/')
+const page = ch ? manual.chapters.findIndex(c => c.id === ch.id) : -1
+const previous = page > 0 ? manual.chapters[page - 1] : undefined
+const following = page >= 0 ? manual.chapters[page + 1] : undefined
+const href = c => c.route ?? `../${c.id}/`
+const reading = ch ? JSON.parse(await readFile(join(process.env.COLLAB_BUILD_INPUT, `${ch.id}.reading.json`), 'utf8')) : null
+const language = manual?.language ?? catalog?.language ?? 'zh-CN'
+const english = language === 'en'
+const title = ch?.title || catalog?.title || '产品文档'
+const html = ch ? await readFile(join(process.env.COLLAB_BUILD_INPUT, `${ch.id}.html`), 'utf8') : ''
+---
+<!doctype html>
+<html lang={language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <title>{title}</title>
+    {mounted && <link rel="canonical" href={new URL(ch?.route ?? (catalog ? base + catalog.source + '/' : base), Astro.site).href} />}
+    <style is:inline set:html={chapterCss} />
+    <style is:inline>
+      .product-navigation { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; padding:1rem 5vw; border-bottom:1px solid #bcc7d1; }
+      .product-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr)); gap:1rem; }
+      .product-card { display:block; padding:1rem; border:1px solid #bcc7d1; border-radius:.5rem; }
+      .product-card img { display:block; width:100%; height:8rem; object-fit:contain; }
+    </style>
+  </head>
+  <body class="chapter-page">
+    {!!entries.length && <nav class="product-navigation" data-product-nav aria-label={english ? 'Products' : '产品型号'}>
+      {entries.map(e => <a lang={e.language} data-product-id={e.id} href={e.href}>{e.name}</a>)}
+    </nav>}
+    {ch ? (
+    <div class="published-chapter">
+    <nav class="published-tree" aria-label={english ? 'Chapters' : '章节目录'}>
+      <strong>{manual.title}</strong>
+      {manual.chapters.map(c => <a href={href(c)} style={`padding-inline-start:${c.depth * 1.05}em`} aria-current={c.id === ch.id ? 'page' : undefined}>{c.title}</a>)}
+    </nav>
+    <main class="chapter-sheet" data-chapter={ch.id}>
+      <a href={mounted ? base : '../'}>← {manual.title}</a>
+      {!reading.hasOwnTitle && <h1 class="chapter-title">{ch.title}</h1>}
+      <article class="chapter-prose" data-site-content set:html={html} />
+      {(previous || following) && <nav class="chapter-neighbors" aria-label={english ? 'Chapter navigation' : '章节翻页'}>
+        {previous && <a href={href(previous)}>{english ? 'Previous' : '上一页'} · {previous.title}</a>}
+        {following && <a href={href(following)}>{english ? 'Next' : '下一页'} · {following.title}</a>}
+      </nav>}
+    </main>
+    {!!reading.headings.length && <aside class="published-outline"><details open>
+      <summary>{english ? 'On this page' : '本页目录'}</summary>
+      <nav>{reading.headings.filter(h => h.anchor).map(h => <a href={'#' + encodeURIComponent(h.anchor)} style={`padding-inline-start:${(h.level - 1) * .65}em`}>{h.text}</a>)}</nav>
+    </details></aside>}
+    </div>
+  ) : (
+    <main class="chapter-sheet" data-catalog><h1>{title}</h1>
+      {!!cards.length && <section aria-label="产品型号 / Products" class="product-cards" data-product-cards>
+        {cards.map(e => <a class="product-card" lang={e.language} data-product-id={e.id} href={e.href}>
+          <img src={e.image} alt="" loading="lazy" />
+          <strong>{e.name}</strong><p>{e.description}</p>
+        </a>)}
+      </section>}
+      {manuals.map(m => <section lang={m.language}>
+        <h2>{m.title}</h2><nav>{m.chapters.map(c =>
+          <p style={`margin-inline-start:${c.depth * 1.5}em`}><a href={c.route ?? `./${c.id}/`}>{c.title}</a></p>
+        )}</nav>
+      </section>)}
+    </main>
+  )}</body>
+</html>

@@ -1,0 +1,44 @@
+/* Compatibility names only: shared components consume the semantic theme. */
+:root, :root[data-theme='dark'], .dark {
+  --vp-font-family-base: var(--ry-font-base);
+  --vp-sidebar-width: var(--site-sidebar-width, 300px);
+  --vp-nav-height: var(--site-header-height, 76px);
+  --vp-c-bg: var(--ry-background);
+  --vp-c-bg-alt: var(--ry-background);
+  --vp-c-bg-elv: var(--ry-background);
+  --vp-c-bg-soft: var(--ry-background-soft);
+  --vp-c-text-1: var(--ry-text);
+  --vp-c-text-2: var(--ry-text-muted);
+  --vp-c-text-3: var(--ry-text-muted);
+  --vp-c-divider: var(--ry-divider);
+  --vp-c-border: var(--ry-divider);
+  --vp-c-gutter: var(--ry-divider);
+  --vp-c-brand-1: var(--ry-directory-hover);
+  --vp-c-brand-2: var(--ry-directory-accent);
+  --vp-c-brand-3: var(--ry-directory-hover);
+  --vp-c-brand-soft: var(--ry-directory-soft);
+  --vp-c-warning-1: var(--ry-warning);
+  --vp-c-warning-soft: var(--ry-warning-soft);
+  --vp-nav-bg-color: var(--ry-background);
+  --vp-nav-home-bg-color: var(--ry-background);
+  --vp-sidebar-bg-color: var(--ry-background);
+  --vp-local-nav-bg-color: var(--ry-background);
+  --sl-font: var(--ry-font-base);
+  --sl-sidebar-width: var(--site-sidebar-width, 300px);
+  --sl-content-width: var(--ry-content-max-width);
+  --sl-nav-height: var(--site-header-height, 76px);
+  --sl-mobile-toc-height: 0px;
+  --sl-content-inline-start: var(--ry-content-inline-start, 0px);
+  --sl-color-accent: var(--ry-directory-accent);
+  --sl-color-accent-high: var(--ry-directory-hover);
+  --sl-color-accent-low: var(--ry-directory-soft);
+  --sl-color-bg: var(--ry-background);
+  --sl-color-bg-nav: var(--ry-topnav-background, var(--ry-background));
+  --sl-color-bg-sidebar: var(--ry-sidebar-background, var(--ry-background));
+  --sl-color-text: var(--ry-text);
+  --sl-color-hairline-shade: var(--ry-divider);
+  --sl-color-hairline-light: var(--ry-divider);
+  --sl-sidebar-pad-x: var(--ry-sidebar-gutter);
+  --sl-nav-pad-x: var(--ry-nav-pad-x, 12px);
+  --sl-nav-pad-y: 0px;
+}

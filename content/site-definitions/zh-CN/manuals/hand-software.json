@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hand-software",
+  "kind": "software",
+  "title": "睿研智控灵巧手上位机",
+  "sourceDirectory": "zh-CN/products/hands/common/documents/hand-software",
+  "assetBase": "zh-CN/products/hands/common/documents/hand-software",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "睿研智控灵巧手上位机",
+      "path": "/products/hand-software/index.html",
+      "source": "zh-CN/products/hands/common/documents/hand-software/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "navigationTitle": "睿研智控灵巧手上位机"
+}

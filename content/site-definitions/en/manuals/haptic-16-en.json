@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "haptic-16-en",
+  "locale": "en",
+  "translationOf": "haptic-16",
+  "kind": "software",
+  "title": "16-DOF Host Computer Haptic Instructions",
+  "navigationTitle": "16-DOF Haptics",
+  "sourceDirectory": "en/products/hands/common/documents/haptic-16",
+  "assetBase": "en/products/hands/common/documents/haptic-16",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "16-DOF Host Computer Haptic Instructions",
+      "path": "/en/products/haptic-16/index.html",
+      "source": "en/products/hands/common/documents/haptic-16/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

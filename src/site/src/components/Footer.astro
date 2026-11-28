@@ -1,0 +1,6 @@
+---
+import Footer from '@astrojs/starlight/components/Footer.astro'
+const landing = ['home-cards-page', 'category-page'].includes(Astro.locals.manualFrontmatter?.pageClass)
+---
+{/* 章节翻页留在正文后；全局法律信息由 PageFrame 单独渲染。 */}
+{!landing && <Footer />}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "aq-servo",
+  "kind": "product",
+  "title": "AQ系列低压伺服驱动器",
+  "sourceDirectory": "zh-CN/products/servos/aq-servo/documents/manual",
+  "assetBase": "zh-CN/products/servos/aq-servo/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "产品介绍",
+      "path": "/products/aq-servo/index.html",
+      "source": "zh-CN/products/servos/aq-servo/documents/manual/index.md",
+      "headingsMeta": true,
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "aq-servo"
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "hands",
+      "name": "灵巧手",
+      "folder": "hands",
+      "description": "灵巧手与智能交互平台的产品手册、技术参数及开发说明。",
+      "image": "site-image-82e5002a",
+      "status": "visible",
+      "order": 0
+    },
+    {
+      "id": "grippers",
+      "name": "夹爪",
+      "folder": "grippers",
+      "description": "夹爪使用说明、通信协议与开发资料。",
+      "image": "site-image-160f6f9a",
+      "status": "visible",
+      "order": 1
+    },
+    {
+      "id": "servos",
+      "name": "伺服器",
+      "folder": "servos",
+      "description": "伺服器产品手册、技术参数及开发资料。",
+      "image": "site-image-home-servos",
+      "icon": "servo",
+      "status": "visible",
+      "order": 2
+    },
+    {
+      "id": "ecosystem",
+      "name": "生态产品",
+      "folder": "ecosystem",
+      "description": "智能交互平台等生态产品的使用说明与技术资料。",
+      "image": "site-image-home-ecosystem",
+      "icon": "ecosystem",
+      "status": "visible",
+      "order": 3
+    }
+  ],
+  "products": [
+    {
+      "id": "ry-h1-16-a2",
+      "slug": "ry-h1-16-a2",
+      "title": "RY-H1(16)-A2 灵巧手",
+      "categoryId": "hands",
+      "description": "RY-H1 灵巧手具备16个主动自由度，21个关节，采用无刷空心杯电机与创新直线驱动，实现极致拟人动作。",
+      "image": "site-image-e323e191",
+      "sourceDirectory": "zh-CN/products/hands/ry-h1-16-a2/documents/manual",
+      "tags": [
+        "RY-H1灵巧手",
+        "16主动自由度",
+        "5被动自由度"
+      ],
+      "softwareSourceIds": [
+        "hand-software",
+        "ry-h1-16-a2-software"
+      ],
+      "status": "visible",
+      "order": 0,
+      "cardTitle": "RY-H1L/R-1621-C0-A2-00",
+      "cardAction": "RY-H1获取产品文档"
+    },
+    {
+      "id": "ry-h2-a1",
+      "slug": "ry-h2-a1",
+      "title": "RY-H2-A1 灵巧手",
+      "categoryId": "hands",
+      "description": "RY-H2 灵巧手拥有6个自由度和11个运动关节，内置6个高速高功率密度的空心杯无刷电机。缩小体积，增加抓握力的同时，反应速度更快，实现快速且流畅的动作响应。",
+      "image": "site-image-692db33b",
+      "sourceDirectory": "zh-CN/products/hands/ry-h2-a1/documents/manual",
+      "tags": [
+        "RY-H2灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "softwareSourceIds": [
+        "hand-software",
+        "ry-h2-a1-software"
+      ],
+      "status": "visible",
+      "order": 1,
+      "cardTitle": "RY-H2L/R-0611-C1-A1-01",
+      "cardAction": "RY-H2获取产品文档"
+    },
+    {
+      "id": "ry-h5",
+      "slug": "ry-h5",
+      "title": "RY-H5 灵巧手",
+      "categoryId": "hands",
+      "description": "RY-H5 灵巧手具备6个主动自由度，15个运动关节，内置6个空心杯无刷减速电机，五个滚珠丝杆模组，滚珠丝杆+连杆传动，创新型脱离结构，可实现手指和拇指回弹，高度模块化指节设计。",
+      "image": "site-image-801a94d1",
+      "sourceDirectory": "zh-CN/products/hands/ry-h5/documents/manual",
+      "tags": [
+        "RY-H5灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "softwareSourceIds": [
+        "hand-software",
+        "ry-h5-software"
+      ],
+      "status": "visible",
+      "order": 2,
+      "cardTitle": "RY-H5L/R-0615-C1-A0-00",
+      "cardAction": "RY-H5获取产品文档"
+    },
+    {
+      "id": "ry-h6",
+      "slug": "ry-h6",
+      "title": "RY-H6 灵巧手",
+      "categoryId": "hands",
+      "description": "RY-H6 面向小尺寸人形机器人、轻量化机械臂与受限空间作业场景打造，在紧凑机身内集成空心杯无刷电机、触觉传感与柔性力控能力，实现小体积下的强抓力、高精度与稳定输出。",
+      "image": "site-image-ac413c78",
+      "sourceDirectory": "zh-CN/products/hands/ry-h6/documents/manual",
+      "tags": [
+        "RY-H6灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "softwareSourceIds": [
+        "hand-software",
+        "ry-h6-software"
+      ],
+      "status": "visible",
+      "order": 3,
+      "cardTitle": "RY-H6L/R-S611-C1-A0-00",
+      "cardAction": "RY-H6获取产品文档"
+    },
+    {
+      "id": "ry-h1-16",
+      "slug": "ry-h1-16",
+      "title": "RY-H1(16) 灵巧手",
+      "categoryId": "hands",
+      "description": "RY-H1 灵巧手具备16个主动自由度，21个关节，采用无刷空心杯电机与创新直线驱动，实现极致拟人动作。",
+      "image": "site-image-f8cad711",
+      "sourceDirectory": "zh-CN/products/hands/ry-h1-16/documents/manual",
+      "tags": [
+        "RY-H1灵巧手",
+        "16主动自由度",
+        "5被动自由度"
+      ],
+      "softwareSourceIds": [
+        "hand-software",
+        "ry-h1-16-software"
+      ],
+      "status": "visible",
+      "order": 4,
+      "cardTitle": "RY-H1L/R-1621-C0-A1-00",
+      "cardAction": "RY-H1获取产品文档"
+    },
+    {
+      "id": "ry-h2",
+      "slug": "ry-h2",
+      "title": "RY-H2 灵巧手",
+      "categoryId": "hands",
+      "description": "RY-H2 灵巧手拥有6个自由度和11个运动关节，内置6个高速高功率密度的空心杯无刷电机。缩小体积，增加抓握力的同时，反应速度更快，实现快速且流畅的动作响应。",
+      "image": "site-image-5430af64",
+      "sourceDirectory": "zh-CN/products/hands/ry-h2/documents/manual",
+      "tags": [
+        "RY-H2灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "softwareSourceIds": [
+        "hand-software",
+        "ry-h2-software"
+      ],
+      "status": "visible",
+      "order": 5,
+      "cardTitle": "RY-H2L/R-0611-C1-A0-00",
+      "cardAction": "RY-H2获取产品文档"
+    },
+    {
+      "id": "ry-h2-w0611",
+      "slug": "ry-h2-w0611",
+      "title": "RY-H2-W0611 灵巧手",
+      "image": "site-image-692db33b",
+      "sourceDirectory": "zh-CN/products/hands/ry-h2-w0611/documents/manual",
+      "tags": [
+        "6主动自由度",
+        "11个运动关节",
+        "55 N 最大抓握力"
+      ],
+      "description": "RY-H2-W0611 灵巧手具备 6 个自由度和 11 个运动关节，整手最大抓握力为 55 N，支持 CAN/CANFD、RS485 和 EtherCAT。",
+      "cardTitle": "RY-H2-W0611",
+      "cardAction": "RY-H2-W0611 获取产品文档",
+      "order": 6,
+      "categoryId": "hands",
+      "status": "visible"
+    },
+    {
+      "id": "ry-j1-0102-120",
+      "slug": "ry-j1-0102-120",
+      "title": "RY-J1-0102-120 二指夹爪",
+      "categoryId": "grippers",
+      "description": "RY-J1夹爪，全系列采用自研闭环控制算法，支持夹持力、开合行程、运动速度的无级可调，搭配预紧消隙结构彻底消除反向空程，哪怕是微米级精密电子元件、大重量金属工件，都能实现力度均匀的稳定支持。",
+      "image": "site-image-75de1316",
+      "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual",
+      "tags": [],
+      "status": "visible",
+      "order": 7,
+      "cardTitle": "RY-J1-0102-120",
+      "cardAction": "RY-J1获取产品文档"
+    },
+    {
+      "id": "ry-j1-0102-110",
+      "slug": "ry-j1-0102-110",
+      "title": "RY-J1-0102-110 二指夹爪",
+      "categoryId": "grippers",
+      "description": "RY-J1夹爪，全系列采用自研闭环控制算法，支持夹持力、开合行程、运动速度的无级可调，搭配预紧消隙结构彻底消除反向空程，哪怕是微米级精密电子元件、大重量金属工件，都能实现力度均匀的稳定支持。",
+      "image": "site-image-b044fdeb",
+      "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-110/documents/manual",
+      "tags": [],
+      "status": "visible",
+      "order": 8,
+      "cardTitle": "RY-J1-0102-110",
+      "cardAction": "RY-J1获取产品文档"
+    },
+    {
+      "id": "ry-j1-0102-90",
+      "slug": "ry-j1-0102-90",
+      "title": "RY-J1-0102-90 二指夹爪",
+      "categoryId": "grippers",
+      "description": "90mm 二指夹爪使用手册，包含产品参数、安装接线、通信协议、机械资料与 SDK。",
+      "image": "site-image-ry-j1-0102-90",
+      "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-90/documents/manual",
+      "tags": [],
+      "status": "visible",
+      "order": 9,
+      "cardTitle": "RY-J1-0102-90",
+      "cardAction": "获取产品文档"
+    },
+    {
+      "id": "ry-e1",
+      "slug": "ry-e1",
+      "title": "RY-E1 智能交互平台",
+      "categoryId": "ecosystem",
+      "description": "RY-E1 桌面一体化仿生灵巧手智能交互终端，是专为具身智能与科研交互打造的桌面级硬核工作站。产品打破传统形态，创新性集成高性能主控台与高自由度仿生灵巧手，实现“强劲大脑”与“灵敏触觉”的完美一体化。",
+      "image": "site-image-351eccd4",
+      "sourceDirectory": "zh-CN/products/ecosystem/ry-e1/documents/manual",
+      "tags": [],
+      "status": "visible",
+      "order": 12,
+      "cardTitle": "RY-E1L/R-0611-C1-A1-00",
+      "cardAction": "RY-E1获取产品文档"
+    },
+    {
+      "id": "aq-servo",
+      "slug": "aq-servo",
+      "title": "AQ系列低压伺服驱动器",
+      "categoryId": "servos",
+      "description": "1. 高性能矢量控制算法。\n2. 支持多种类型电机编码器接口（HALL、HALL+ABZ、BISS、多摩川编码器）。\n3. 支持 EtherCAT、CAN、RS485、RS232 多种通信接口。\n4. 支持经典三环控制及混合控制模式，可用于双足仿人或仿生四足机器人、协作机械臂、轮式机器人、消费等应用场景。\n5. 过流、过热、过压、电机堵转保护，确保驱动器系统安全。\n6. 支持电机参数自学习。\n7. 支持客户功能定制。",
+      "image": "site-image-c1f01202",
+      "sourceDirectory": "zh-CN/products/servos/aq-servo/documents/manual",
+      "tags": [],
+      "cardAction": "获取产品文档",
+      "status": "visible",
+      "order": 10
+    },
+    {
+      "id": "ar-servo",
+      "slug": "ar-servo",
+      "title": "AR系列低压伺服驱动器",
+      "categoryId": "servos",
+      "description": "1. 高性能矢量控制算法。\n2. 支持多种类型电机编码器接口（HALL、HALL+ABZ、BISS、多摩川编码器）。\n3. 支持 EtherCAT、CAN、RS485、RS232 多种通信接口。\n4. 支持经典三环控制及混合控制模式，可用于双足仿人或仿生四足机器人、协作机械臂、轮式机器人、消费等应用场景。\n5. 过流、过热、过压、电机堵转保护，确保驱动器系统安全。\n6. 支持电机参数自学习。\n7. 支持客户功能定制。",
+      "image": "site-image-5a664994",
+      "sourceDirectory": "zh-CN/products/servos/ar-servo/documents/manual",
+      "tags": [],
+      "cardAction": "获取产品文档",
+      "status": "visible",
+      "order": 11
+    },
+    {
+      "id": "ethercat",
+      "slug": "ethercat",
+      "title": "EtherCAT",
+      "categoryId": "ecosystem",
+      "description": "支持 EtherCAT 与多种工业总线协议（CANFD/CAN/RS485）之间的协议互转，参数可灵活自定义配置，实现不同协议设备的无缝通信对接。一机多用的转换方案，配置灵活，参数可存储，并支持远程固件升级，维护便捷。",
+      "image": "site-image-41338250",
+      "sourceDirectory": "zh-CN/products/ecosystem/ethercat/documents/manual",
+      "tags": [],
+      "cardAction": "获取产品文档",
+      "status": "visible",
+      "order": 13
+    }
+  ]
+}

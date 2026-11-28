@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "title": "睿研智控",
+    "description": "睿研智控产品手册、SDK、图纸、软件及文件下载。",
+    "logo": "logo.png",
+    "icp": "粤ICP备2022012863号-2",
+    "footer": "©2025深圳市睿研智能控制有限公司",
+    "github": "https://github.com/RuiYanDexHand",
+    "tocTitle": "页面导航",
+    "contactLabel": "联系方式",
+    "address": "深圳市南山区粤海街道科技园社区\n澳特创新中心A栋23层",
+    "phone": "15711961403/15012829903",
+    "email": "support@ruirobot.cn"
+  },
+  "homepage": {
+    "blocks": [
+      {
+        "title": "睿研产品文档",
+        "description": "睿研智控产品手册、SDK、图纸、软件及文件下载。",
+        "image": "home-background.webp",
+        "visible": true,
+        "id": "hero",
+        "type": "hero",
+        "text": "",
+        "style": {},
+        "subtitle": "RUIYAN PRODUCT DOCUMENTATION"
+      },
+      {
+        "id": "categories",
+        "type": "category-grid",
+        "title": "",
+        "visible": true,
+        "columns": 4,
+        "order": 0,
+        "style": {}
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "hands",
+      "name": "灵巧手",
+      "folder": "hands",
+      "image": "categories/icon-hands.png",
+      "description": "灵巧手与智能交互平台的产品手册、技术参数及开发说明。",
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "grippers",
+      "name": "夹爪",
+      "folder": "grippers",
+      "image": "categories/icon-grippers.png",
+      "description": "夹爪使用说明、通信协议与开发资料。",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "servos",
+      "name": "伺服器",
+      "folder": "servos",
+      "icon": "servo",
+      "description": "伺服器产品手册、技术参数及开发资料。",
+      "image": "categories/home-servos.png",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "ecosystem",
+      "name": "生态产品",
+      "folder": "ecosystem",
+      "icon": "ecosystem",
+      "description": "智能交互平台等生态产品的使用说明与技术资料。",
+      "image": "categories/home-ecosystem.png",
+      "visible": true,
+      "order": 3
+    }
+  ],
+  "products": [
+    {
+      "slug": "ry-h1-16-a2",
+      "title": "RY-H1(16)-A2 灵巧手",
+      "group": "灵巧手",
+      "image": "cards/ry-h1-16-a2.png",
+      "sourceDirectory": "zh-CN/products/hands/ry-h1-16-a2/documents/manual",
+      "software": [
+        "hand-software",
+        "ry-h1-16-a2-software"
+      ],
+      "description": "RY-H1 灵巧手具备16个主动自由度，21个关节，采用无刷空心杯电机与创新直线驱动，实现极致拟人动作。",
+      "visible": true,
+      "archived": false,
+      "order": 0,
+      "tags": [
+        "RY-H1灵巧手",
+        "16主动自由度",
+        "5被动自由度"
+      ],
+      "cardTitle": "RY-H1L/R-1621-C0-A2-00",
+      "cardAction": "RY-H1获取产品文档"
+    },
+    {
+      "slug": "ry-h2-a1",
+      "title": "RY-H2-A1 灵巧手",
+      "group": "灵巧手",
+      "image": "cards/ry-h2-a1.png",
+      "sourceDirectory": "zh-CN/products/hands/ry-h2-a1/documents/manual",
+      "software": [
+        "hand-software",
+        "ry-h2-a1-software"
+      ],
+      "description": "RY-H2 灵巧手拥有6个自由度和11个运动关节，内置6个高速高功率密度的空心杯无刷电机。缩小体积，增加抓握力的同时，反应速度更快，实现快速且流畅的动作响应。",
+      "visible": true,
+      "archived": false,
+      "order": 1,
+      "tags": [
+        "RY-H2灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "cardTitle": "RY-H2L/R-0611-C1-A1-01",
+      "cardAction": "RY-H2获取产品文档"
+    },
+    {
+      "slug": "ry-h5",
+      "title": "RY-H5 灵巧手",
+      "group": "灵巧手",
+      "image": "cards/ry-h5.png",
+      "sourceDirectory": "zh-CN/products/hands/ry-h5/documents/manual",
+      "software": [
+        "hand-software",
+        "ry-h5-software"
+      ],
+      "description": "RY-H5 灵巧手具备6个主动自由度，15个运动关节，内置6个空心杯无刷减速电机，五个滚珠丝杆模组，滚珠丝杆+连杆传动，创新型脱离结构，可实现手指和拇指回弹，高度模块化指节设计。",
+      "visible": true,
+      "archived": false,
+      "order": 2,
+      "tags": [
+        "RY-H5灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "cardTitle": "RY-H5L/R-0615-C1-A0-00",
+      "cardAction": "RY-H5获取产品文档"
+    },
+    {
+      "slug": "ry-h6",
+      "title": "RY-H6 灵巧手",
+      "group": "灵巧手",
+      "image": "cards/ry-h6.png",
+      "sourceDirectory": "zh-CN/products/hands/ry-h6/documents/manual",
+      "software": [
+        "hand-software",
+        "ry-h6-software"
+      ],
+      "description": "RY-H6 面向小尺寸人形机器人、轻量化机械臂与受限空间作业场景打造，在紧凑机身内集成空心杯无刷电机、触觉传感与柔性力控能力，实现小体积下的强抓力、高精度与稳定输出。",
+      "visible": true,
+      "archived": false,
+      "order": 3,
+      "tags": [
+        "RY-H6灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "cardTitle": "RY-H6L/R-S611-C1-A0-00",
+      "cardAction": "RY-H6获取产品文档"
+    },
+    {
+      "slug": "ry-h1-16",
+      "title": "RY-H1(16) 灵巧手",
+      "group": "灵巧手",
+      "image": "cards/ry-h1-16.png",
+      "sourceDirectory": "zh-CN/products/hands/ry-h1-16/documents/manual",
+      "software": [
+        "hand-software",
+        "ry-h1-16-software"
+      ],
+      "description": "RY-H1 灵巧手具备16个主动自由度，21个关节，采用无刷空心杯电机与创新直线驱动，实现极致拟人动作。",
+      "visible": true,
+      "archived": false,
+      "order": 4,
+      "tags": [
+        "RY-H1灵巧手",
+        "16主动自由度",
+        "5被动自由度"
+      ],
+      "cardTitle": "RY-H1L/R-1621-C0-A1-00",
+      "cardAction": "RY-H1获取产品文档"
+    },
+    {
+      "slug": "ry-h2",
+      "title": "RY-H2 灵巧手",
+      "group": "灵巧手",
+      "image": "cards/ry-h2.png",
+      "sourceDirectory": "zh-CN/products/hands/ry-h2/documents/manual",
+      "software": [
+        "hand-software",
+        "ry-h2-software"
+      ],
+      "description": "RY-H2 灵巧手拥有6个自由度和11个运动关节，内置6个高速高功率密度的空心杯无刷电机。缩小体积，增加抓握力的同时，反应速度更快，实现快速且流畅的动作响应。",
+      "visible": true,
+      "archived": false,
+      "order": 5,
+      "tags": [
+        "RY-H2灵巧手",
+        "6主动自由度",
+        "5被动自由度"
+      ],
+      "cardTitle": "RY-H2L/R-0611-C1-A0-00",
+      "cardAction": "RY-H2获取产品文档"
+    },
+    {
+      "slug": "ry-j1-0102-120",
+      "title": "RY-J1-0102-120 二指夹爪",
+      "group": "夹爪",
+      "image": "cards/ry-g1.png",
+      "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual",
+      "description": "RY-J1夹爪，全系列采用自研闭环控制算法，支持夹持力、开合行程、运动速度的无级可调，搭配预紧消隙结构彻底消除反向空程，哪怕是微米级精密电子元件、大重量金属工件，都能实现力度均匀的稳定支持。",
+      "visible": true,
+      "archived": false,
+      "order": 7,
+      "tags": [],
+      "cardTitle": "RY-J1-0102-120",
+      "cardAction": "RY-J1获取产品文档"
+    },
+    {
+      "slug": "ry-j1-0102-110",
+      "title": "RY-J1-0102-110 二指夹爪",
+      "group": "夹爪",
+      "image": "cards/ry-g1a.png",
+      "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-110/documents/manual",
+      "description": "RY-J1夹爪，全系列采用自研闭环控制算法，支持夹持力、开合行程、运动速度的无级可调，搭配预紧消隙结构彻底消除反向空程，哪怕是微米级精密电子元件、大重量金属工件，都能实现力度均匀的稳定支持。",
+      "visible": true,
+      "archived": false,
+      "order": 8,
+      "tags": [],
+      "cardTitle": "RY-J1-0102-110",
+      "cardAction": "RY-J1获取产品文档"
+    },
+    {
+      "slug": "ry-j1-0102-90",
+      "title": "RY-J1-0102-90 二指夹爪",
+      "group": "夹爪",
+      "image": "card-artwork/category/ry-j1-0102-90.webp",
+      "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-90/documents/manual",
+      "description": "90mm 二指夹爪使用手册，包含产品参数、安装接线、通信协议、机械资料与 SDK。",
+      "visible": true,
+      "archived": false,
+      "order": 9,
+      "tags": [],
+      "cardTitle": "RY-J1-0102-90",
+      "cardAction": "获取产品文档"
+    },
+    {
+      "slug": "ry-e1",
+      "title": "RY-E1 智能交互平台",
+      "group": "生态产品",
+      "image": "cards/ry-e1.png",
+      "sourceDirectory": "zh-CN/products/ecosystem/ry-e1/documents/manual",
+      "description": "RY-E1 桌面一体化仿生灵巧手智能交互终端，是专为具身智能与科研交互打造的桌面级硬核工作站。产品打破传统形态，创新性集成高性能主控台与高自由度仿生灵巧手，实现“强劲大脑”与“灵敏触觉”的完美一体化。",
+      "visible": true,
+      "archived": false,
+      "order": 12,
+      "tags": [],
+      "cardTitle": "RY-E1L/R-0611-C1-A1-00",
+      "cardAction": "RY-E1获取产品文档"
+    },
+    {
+      "slug": "aq-servo",
+      "title": "AQ系列低压伺服驱动器",
+      "group": "伺服器",
+      "image": "cards/aq-servo.png",
+      "sourceDirectory": "zh-CN/products/servos/aq-servo/documents/manual",
+      "description": "1. 高性能矢量控制算法。\n2. 支持多种类型电机编码器接口（HALL、HALL+ABZ、BISS、多摩川编码器）。\n3. 支持 EtherCAT、CAN、RS485、RS232 多种通信接口。\n4. 支持经典三环控制及混合控制模式，可用于双足仿人或仿生四足机器人、协作机械臂、轮式机器人、消费等应用场景。\n5. 过流、过热、过压、电机堵转保护，确保驱动器系统安全。\n6. 支持电机参数自学习。\n7. 支持客户功能定制。",
+      "visible": true,
+      "archived": false,
+      "order": 10,
+      "tags": [],
+      "cardAction": "获取产品文档"
+    },
+    {
+      "slug": "ar-servo",
+      "title": "AR系列低压伺服驱动器",
+      "group": "伺服器",
+      "image": "cards/ar-servo.png",
+      "sourceDirectory": "zh-CN/products/servos/ar-servo/documents/manual",
+      "description": "1. 高性能矢量控制算法。\n2. 支持多种类型电机编码器接口（HALL、HALL+ABZ、BISS、多摩川编码器）。\n3. 支持 EtherCAT、CAN、RS485、RS232 多种通信接口。\n4. 支持经典三环控制及混合控制模式，可用于双足仿人或仿生四足机器人、协作机械臂、轮式机器人、消费等应用场景。\n5. 过流、过热、过压、电机堵转保护，确保驱动器系统安全。\n6. 支持电机参数自学习。\n7. 支持客户功能定制。",
+      "visible": true,
+      "archived": false,
+      "order": 11,
+      "tags": [],
+      "cardAction": "获取产品文档"
+    },
+    {
+      "slug": "ethercat",
+      "title": "EtherCAT",
+      "group": "生态产品",
+      "image": "cards/ethercat.png",
+      "sourceDirectory": "zh-CN/products/ecosystem/ethercat/documents/manual",
+      "description": "支持 EtherCAT 与多种工业总线协议（CANFD/CAN/RS485）之间的协议互转，参数可灵活自定义配置，实现不同协议设备的无缝通信对接。一机多用的转换方案，配置灵活，参数可存储，并支持远程固件升级，维护便捷。",
+      "visible": true,
+      "archived": false,
+      "order": 13,
+      "tags": [],
+      "cardAction": "EtherCAT获取产品文档"
+    }
+  ],
+  "navigation": {
+    "primary": [
+      {
+        "id": "products",
+        "label": "产品文档",
+        "type": "product-menu",
+        "visible": true,
+        "order": 0,
+        "href": "",
+        "children": []
+      },
+      {
+        "id": "downloads",
+        "label": "下载中心",
+        "type": "link",
+        "href": "/downloads.html",
+        "visible": true,
+        "order": 1,
+        "children": []
+      }
+    ],
+    "utility": [
+      {
+        "id": "official",
+        "label": "睿研官网",
+        "type": "external",
+        "href": "https://www.ruirobot.cn/",
+        "visible": true,
+        "order": 0,
+        "children": []
+      }
+    ],
+    "sidebar": []
+  },
+  "manuals": {},
+  "layout": {
+    "contentMaxWidth": 1240,
+    "sidebarWidth": 300,
+    "rightAsideWidth": 280,
+    "topnavSize": 20,
+    "sidebarSize": 20,
+    "asideSize": 17.5,
+    "headerHeight": 72,
+    "navLineHeight": 1.45,
+    "navSpacing": 9,
+    "cardRadius": 12,
+    "cardGap": 24,
+    "cardTitleSize": 18,
+    "cardTextSize": 13,
+    "cardImageSize": 80,
+    "cardPadding": 24
+  }
+}

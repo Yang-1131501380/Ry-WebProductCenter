@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "hand-software-en",
+  "locale": "en",
+  "translationOf": "hand-software",
+  "kind": "software",
+  "title": "Dexterous Hand Host Computer",
+  "navigationTitle": "Hand Host Computer",
+  "sourceDirectory": "en/products/hands/common/documents/hand-software",
+  "assetBase": "en/products/hands/common/documents/hand-software",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Host Computer Installation and Usage",
+      "path": "/en/products/hand-software/index.html",
+      "source": "en/products/hands/common/documents/hand-software/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

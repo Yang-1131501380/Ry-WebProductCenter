@@ -1,0 +1,18 @@
+.product-bar-actions { display:flex; align-items:center; gap:var(--s2); margin-left:auto }
+.product-bar-actions > button { white-space:nowrap; padding:var(--s1) var(--s3) }
+.product-manager { width:min(680px, calc(100% - 24px)); max-height:90dvh; padding:20px; border:1px solid var(--line); border-radius:12px; background:var(--paper); color:var(--ink); overflow:auto }
+.product-manager::backdrop { background:#11182766 }
+.product-manager header,.product-manager footer { display:flex; justify-content:space-between; align-items:center; gap:12px }
+.product-manager header h2 { margin:0 }
+.product-manager fieldset { display:grid; gap:12px; margin:16px 0; padding:12px; border:1px solid var(--line); min-width:0 }
+.product-manager legend { font-weight:700 }
+.product-manager-fields { display:grid; grid-template-columns:2fr 1fr 1fr; gap:12px }
+.product-manager label { display:grid; min-width:0; gap:4px; font-weight:600 }
+.product-manager input,.product-manager select,.product-manager textarea { box-sizing:border-box; min-width:0; width:100%; padding:6px; color:inherit; background:var(--paper); border:1px solid var(--line); border-radius:4px; font:inherit; font-weight:400 }
+.product-manager small { color:var(--muted); font-weight:400 }
+.product-manager-readiness { background:var(--wash); padding:8px; border-radius:4px }
+.product-manager-readiness ul { margin:4px 0; padding-left:24px }
+.product-manager-card { max-width:120px; max-height:100px; object-fit:contain }
+.product-manager [role=alert] { color:#a32121 }
+@media (max-width:760px) { .product-bar-actions { grid-column:2; grid-row:1 } .product-manager-fields { grid-template-columns:1fr } }
+@media (max-width:760px) { .product-nav { flex-wrap:wrap } }

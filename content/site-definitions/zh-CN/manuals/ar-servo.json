@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-servo",
+  "kind": "product",
+  "title": "AR系列低压伺服驱动器",
+  "sourceDirectory": "zh-CN/products/servos/ar-servo/documents/manual",
+  "assetBase": "zh-CN/products/servos/ar-servo/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "产品介绍",
+      "path": "/products/ar-servo/index.html",
+      "source": "zh-CN/products/servos/ar-servo/documents/manual/index.md",
+      "headingsMeta": true,
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ar-servo"
+}

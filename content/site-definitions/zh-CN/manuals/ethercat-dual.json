@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ethercat-dual",
+  "kind": "product",
+  "productId": "ethercat",
+  "sourceDirectory": "zh-CN/products/ecosystem/ethercat-dual/documents/manual",
+  "assetBase": "zh-CN/products/ecosystem/ethercat-dual/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "双通道使用手册",
+      "path": "/products/ethercat-dual/index.html",
+      "source": "zh-CN/products/ecosystem/ethercat-dual/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "title": "EtherCAT 转换模块（双通道）",
+  "navigationTitle": "EtherCAT 转换模块（双通道）使用手册"
+}

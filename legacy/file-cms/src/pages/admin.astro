@@ -1,0 +1,22 @@
+---
+import Workbench from '../components/Workbench'
+import '../../../shared/styles.css'
+import '../styles/admin-tokens.css'
+import '../styles/admin.css'
+import '../styles/workbench.css'
+import '../styles/editor.css'
+import '../styles/canvas.css'
+import '../styles/workbench-ui.css'
+import '../styles/workbench-desktop.css'
+const english = Astro.url.searchParams.get('lang') === 'en'
+---
+<!doctype html>
+<html lang={english ? 'en' : 'zh-CN'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{english ? 'Content Workbench · Ruiyan Admin' : '可视化编辑工作台 · 睿研后台'}</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='20'%3E✎%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body><Workbench client:only="react" /></body>
+</html>

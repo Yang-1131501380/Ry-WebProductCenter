@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "haptic-16",
+  "kind": "software",
+  "title": "16自由度上位机触觉操作说明",
+  "navigationTitle": "16自由度触觉操作",
+  "sourceDirectory": "zh-CN/products/hands/common/documents/haptic-16",
+  "assetBase": "zh-CN/products/hands/common/documents/haptic-16",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "16自由度上位机触觉操作说明",
+      "path": "/products/haptic-16/index.html",
+      "source": "zh-CN/products/hands/common/documents/haptic-16/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

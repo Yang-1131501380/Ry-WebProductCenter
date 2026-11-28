@@ -1,0 +1,304 @@
+{
+  "videos": [
+    {
+      "source": "content/zh-CN/products/hands/common/videos/h1-16-quick-start.mov",
+      "references": [
+        {
+          "page": "/products/ry-h1-16/index.html",
+          "text": {
+            "zh-CN": "RY-H1(16) 灵巧手使用视频",
+            "en": "RY-H1(16) Dexterous Hand Usage Video"
+          }
+        },
+        {
+          "page": "/products/ry-h1-16-a2/index.html",
+          "text": {
+            "zh-CN": "快速开始视频"
+          }
+        },
+        {
+          "page": "/products/ry-h1-16/software.html",
+          "text": {
+            "zh-CN": "RY-H1(16) 灵巧手使用视频",
+            "en": "RY-H1(16) Dexterous Hand Usage Video"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/hands/common/videos/h1-16-quick-start.mov",
+      "references": [
+        {
+          "page": "/en/products/ry-h1-16/index.html",
+          "text": {
+            "zh-CN": "RY-H1(16) 灵巧手使用视频",
+            "en": "RY-H1(16) Dexterous Hand Usage Video"
+          }
+        },
+        {
+          "page": "/en/products/ry-h1-16/software.html",
+          "text": {
+            "zh-CN": "RY-H1(16) 灵巧手使用视频",
+            "en": "RY-H1(16) Dexterous Hand Usage Video"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/hands/common/videos/hand-software-usage.mp4",
+      "references": [
+        {
+          "page": "/products/ry-h2/index.html",
+          "text": {
+            "zh-CN": "RY-H2 灵巧手使用视频",
+            "en": "RY-H2 Dexterous Hand Usage Video"
+          }
+        },
+        {
+          "page": "/products/ry-h2/software.html",
+          "text": {
+            "zh-CN": "RY-H2 灵巧手使用视频",
+            "en": "RY-H2 Dexterous Hand Usage Video"
+          }
+        },
+        {
+          "page": "/products/ry-h5/index.html",
+          "text": {
+            "zh-CN": "RY-H5 灵巧手使用视频",
+            "en": "RY-H5 Dexterous Hand Usage Video"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/hands/common/videos/hand-software-usage.mp4",
+      "references": [
+        {
+          "page": "/en/products/ry-h2/index.html",
+          "text": {
+            "zh-CN": "RY-H2 灵巧手使用视频",
+            "en": "RY-H2 Dexterous Hand Usage Video"
+          }
+        },
+        {
+          "page": "/en/products/ry-h5/index.html",
+          "text": {
+            "zh-CN": "RY-H5 灵巧手使用视频",
+            "en": "RY-H5 Dexterous Hand Usage Video"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ethercat/videos/ethercat-six-motor-500hz.mp4",
+      "references": [
+        {
+          "page": "/products/ethercat/index.html",
+          "text": {
+            "zh-CN": "Ecat6 电机灵巧手控制",
+            "en": "Ecat6 Motor Dexterous Hand Control"
+          }
+        },
+        {
+          "page": "/products/ethercat-dual/index.html",
+          "text": {
+            "zh-CN": "Ecat6 电机灵巧手控制",
+            "en": "Ecat6 Motor Dexterous Hand Control"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ethercat/videos/ethercat-six-motor-500hz.mp4",
+      "references": [
+        {
+          "page": "/en/products/ethercat/index.html",
+          "text": {
+            "zh-CN": "Ecat6 电机灵巧手控制",
+            "en": "Ecat6 Motor Dexterous Hand Control"
+          }
+        },
+        {
+          "page": "/en/products/ethercat-dual/index.html",
+          "text": {
+            "zh-CN": "Ecat6 电机灵巧手控制",
+            "en": "Ecat6 Motor Dexterous Hand Control"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ethercat/videos/ethercat-configuration-demo.mp4",
+      "references": [
+        {
+          "page": "/products/ethercat/index.html",
+          "text": {
+            "zh-CN": "参数配置与操作演示",
+            "en": "Parameter Configuration and Operation Demonstration"
+          }
+        },
+        {
+          "page": "/products/ethercat-dual/index.html",
+          "text": {
+            "zh-CN": "参数配置与操作演示",
+            "en": "Parameter Configuration and Operation Demonstration"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ethercat/videos/ethercat-configuration-demo.mp4",
+      "references": [
+        {
+          "page": "/en/products/ethercat/index.html",
+          "text": {
+            "zh-CN": "参数配置与操作演示",
+            "en": "Parameter Configuration and Operation Demonstration"
+          }
+        },
+        {
+          "page": "/en/products/ethercat-dual/index.html",
+          "text": {
+            "zh-CN": "参数配置与操作演示",
+            "en": "Parameter Configuration and Operation Demonstration"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ethercat/videos/ethercat-control-demo.mp4",
+      "references": [
+        {
+          "page": "/products/ethercat/index.html",
+          "text": {
+            "zh-CN": "固件更新",
+            "en": "Firmware Update"
+          }
+        },
+        {
+          "page": "/products/ethercat-dual/index.html",
+          "text": {
+            "zh-CN": "固件更新",
+            "en": "Firmware Update"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ethercat/videos/ethercat-control-demo.mp4",
+      "references": [
+        {
+          "page": "/en/products/ethercat/index.html",
+          "text": {
+            "zh-CN": "固件更新",
+            "en": "Firmware Update"
+          }
+        },
+        {
+          "page": "/en/products/ethercat-dual/index.html",
+          "text": {
+            "zh-CN": "固件更新",
+            "en": "Firmware Update"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ry-e1/videos/ry-e1-unboxing-guide.mp4",
+      "references": [
+        {
+          "page": "/products/ry-e1/index.html",
+          "text": {
+            "zh-CN": "RY-E1 智能交互平台使用视频",
+            "en": "RY-E1 Intelligent Interaction Platform Usage Video"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/ecosystem/ry-e1/videos/ry-e1-unboxing-guide.mp4",
+      "references": [
+        {
+          "page": "/en/products/ry-e1/index.html",
+          "text": {
+            "zh-CN": "RY-E1 智能交互平台使用视频",
+            "en": "RY-E1 Intelligent Interaction Platform Usage Video"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/hands/common/videos/dexterous-hand-demo.mp4",
+      "references": [
+        {
+          "page": "/products/ry-h2/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/products/ry-h2-a1/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/products/ry-h5/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/products/ry-h6/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/products/ry-h2-w0611/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        }
+      ]
+    },
+    {
+      "source": "content/zh-CN/products/hands/common/videos/dexterous-hand-demo.mp4",
+      "references": [
+        {
+          "page": "/en/products/ry-h2/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/en/products/ry-h2-a1/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/en/products/ry-h5/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        },
+        {
+          "page": "/en/products/ry-h6/sdk.html",
+          "text": {
+            "zh-CN": "睿尔曼控制示例",
+            "en": "RealMan Control Example"
+          }
+        }
+      ]
+    }
+  ]
+}

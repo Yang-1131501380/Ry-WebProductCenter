@@ -1,0 +1,50 @@
+:is(.tiptap, [data-site-content].manual-page) a:not([data-static-asset]):hover {
+  color: var(--ry-link-hover);
+}
+
+[data-site-content] a[data-static-asset] {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 10px;
+  border: 1px solid var(--ry-resources-button-border);
+  border-radius: 6px;
+  background: var(--ry-resources-button-background);
+  color: var(--ry-resources-button-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(a[href*='/previews/'], a[data-static-asset]:not(.download-card__button)) {
+  display: inline;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ry-link);
+  font: inherit;
+  font-weight: inherit;
+  letter-spacing: normal;
+  line-height: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: from-font;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(a[href*='/previews/'], a[data-static-asset]:not(.download-card__button)):has(sub) {
+  text-underline-offset: 0.38em;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(a[href*='/previews/'], a[data-static-asset]:not(.download-card__button)):has(sup):not(:has(sub)) {
+  text-underline-offset: 0.2em;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(a[href*='/previews/'], a[data-static-asset]:not(.download-card__button)):hover {
+  color: var(--ry-link-hover);
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(a[href*='/previews/'], a[data-static-asset]:not(.download-card__button)):focus-visible {
+  border-radius: 1px;
+  outline: 2px solid var(--ry-directory-hover);
+  outline-offset: 3px;
+}

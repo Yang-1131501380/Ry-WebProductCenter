@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ros-1621-en",
+  "locale": "en",
+  "translationOf": "ros-1621",
+  "kind": "software",
+  "title": "1621 ROS Operation Manual",
+  "navigationTitle": "1621 ROS",
+  "sourceDirectory": "en/products/hands/common/documents/ros-1621",
+  "assetBase": "en/products/hands/common/documents/ros-1621",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "1621 ROS Operation Manual",
+      "path": "/en/products/ros-1621/index.html",
+      "source": "en/products/hands/common/documents/ros-1621/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

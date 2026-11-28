@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+staged_code=$(git diff --cached --name-only --diff-filter=ACMR | grep -E '^(src|scripts)/.*\.[cm]?[jt]sx?$' || true)
+if [ -n "$staged_code" ]; then
+  # shellcheck disable=SC2086
+  node scripts/lint-ratchet.ts $staged_code
+fi
+
+node scripts/check-boundaries.mjs
+node scripts/check-repo.mjs

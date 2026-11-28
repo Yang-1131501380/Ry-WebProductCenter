@@ -1,0 +1,77 @@
+/* 工作台基础控件与业务反馈。布局由 workbench-ui.css 负责。 */
+.wb {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--admin-canvas);
+  color: var(--admin-text);
+  font: 14px/1.5 var(--ry-font-ui, system-ui), sans-serif;
+}
+
+.wb [hidden] { display: none !important; }
+.wb :is(button, input, select, textarea) { font: inherit; }
+.wb button {
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 1px solid var(--admin-border);
+  border-radius: 7px;
+  background: var(--admin-surface);
+  color: var(--admin-text);
+  cursor: pointer;
+}
+.wb button:hover:not(:disabled) { border-color: var(--admin-border-strong); background: var(--admin-surface-muted); }
+.wb button:disabled { opacity: .5; cursor: not-allowed; }
+.wb button.primary { border-color: var(--admin-accent); background: var(--admin-accent); color: var(--admin-on-dark); }
+.wb button.primary:hover:not(:disabled) { border-color: var(--admin-accent-hover); background: var(--admin-accent-hover); }
+.wb button.selected { background: var(--admin-accent-soft); color: var(--admin-accent); }
+.wb button.danger { color: var(--admin-danger); }
+.wb button.danger:hover:not(:disabled) { background: var(--admin-danger-soft); border-color: var(--admin-danger-border); }
+.wb :is(button, a, input, textarea, select, summary):focus-visible { outline: 2px solid var(--admin-focus); outline-offset: 3px; }
+.wb :is(input, textarea, select):disabled { color: var(--admin-muted); -webkit-text-fill-color: var(--admin-muted); }
+.wb-hint { margin: 8px 0; color: var(--admin-muted); font-size: 12px; line-height: 1.7; }
+.wb-eyebrow { color: var(--admin-muted); font-size: 12px; font-weight: 500; }
+.wb-loading { display: grid; place-items: center; height: 100dvh; padding: 24px; color: var(--admin-muted); text-align: center; }
+
+.wb-status, .wb-save-state { display: flex; align-items: center; gap: 8px; color: var(--admin-muted); font-size: 12px; }
+:is(.wb-status, .wb-save-state) i { width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--admin-success); }
+:is(.wb-status, .wb-save-state)[data-status=unsaved] i { background: var(--admin-warning); }
+:is(.wb-status, .wb-save-state)[data-status=saving] i { background: var(--admin-accent); }
+:is(.wb-status, .wb-save-state)[data-status=offline] i { background: var(--admin-warning); }
+:is(.wb-status, .wb-save-state):is([data-status=failed], [data-status=conflict]) { color: var(--admin-danger); }
+:is(.wb-status, .wb-save-state):is([data-status=failed], [data-status=conflict]) i { background: var(--admin-danger); }
+.wb-status:is(.wb-lease-occupied, .wb-lease-checking, .wb-lease-denied) i { background: var(--admin-warning); }
+.wb-status.wb-lease-lost i { background: var(--admin-danger); }
+
+.wb-notices { flex: none; max-height: 28dvh; overflow: auto; }
+
+.wb-recovery, .wb-error, .wb-asset-issues, .wb-access-notice {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 8px 24px;
+  background: #fff8e9;
+  color: var(--admin-warning);
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+:is(.wb-recovery, .wb-error, .wb-asset-issues, .wb-access-notice) > span { flex: 1; min-width: 160px; overflow-wrap: anywhere; }
+:is(.wb-recovery, .wb-error, .wb-asset-issues, .wb-access-notice) button { min-height: 32px; font-size: 12px; }
+.wb-error { background: var(--admin-danger-soft); color: var(--admin-danger); }
+.wb-note { padding: 12px 16px; border-radius: 7px; background: var(--admin-accent-soft); color: var(--admin-muted); font-size: 12px; line-height: 1.7; }
+
+.wb-repository { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.wb-repository > strong, .wb-repository > span, .wb-repository > details { flex-basis: 100%; min-width: 0; overflow-wrap: anywhere; }
+.wb-repository > span[role=status] { padding: 12px; background: var(--admin-surface-muted); border-radius: 7px; font-size: 12px; }
+.wb-repository details { margin-top: 8px; }
+.wb-repository summary { cursor: pointer; color: var(--admin-muted); }
+.wb-repository details > p { overflow-wrap: anywhere; }
+.wb-repository form { margin-block: 16px; }
+.wb-repository label { display: grid; gap: 8px; }
+.wb-repository input { width: 100%; min-width: 0; }
+.wb-repository-local-notice { width: 100%; margin: 0; padding: 12px; border-radius: 7px; background: var(--admin-accent-soft); font-size: 12px; }
+.wb-repository .wb-error { flex-basis: 100%; }

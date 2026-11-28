@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ry-h2-a1",
+  "kind": "product",
+  "title": "RY-H2-A1 灵巧手",
+  "sourceDirectory": "zh-CN/products/hands/ry-h2-a1/documents/manual",
+  "assetBase": "zh-CN/products/hands/ry-h2-a1/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "产品介绍与快速开始",
+      "path": "/products/ry-h2-a1/index.html",
+      "source": "zh-CN/products/hands/ry-h2-a1/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "specifications",
+      "title": "技术参数与机械资料",
+      "path": "/products/ry-h2-a1/specifications.html",
+      "source": "zh-CN/products/hands/ry-h2-a1/documents/manual/specifications.md",
+      "order": 1,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "protocol",
+      "title": "通信协议",
+      "path": "/products/ry-h2-a1/protocol.html",
+      "source": "zh-CN/products/hands/ry-h2-a1/documents/manual/protocol.md",
+      "order": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "sdk",
+      "title": "SDK 与二次开发",
+      "path": "/products/ry-h2-a1/sdk.html",
+      "source": "zh-CN/products/hands/ry-h2-a1/documents/manual/sdk.md",
+      "order": 3,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "software",
+      "title": "上位机使用",
+      "path": "/products/ry-h2-a1/software.html",
+      "fragments": [
+        {
+          "kind": "markdown",
+          "file": "zh-CN/products/hands/ry-h2-a1/documents/manual/software-title.md"
+        },
+        {
+          "kind": "markdown",
+          "file": "zh-CN/products/hands/ry-h2-a1/documents/manual/software-installation-drivers.md"
+        },
+        {
+          "kind": "markdown",
+          "file": "zh-CN/products/hands/ry-h2-a1/documents/manual/software.md",
+          "contextManualId": "ry-h2-a1-software"
+        }
+      ],
+      "headingsMeta": true,
+      "order": 4,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "faq",
+      "title": "常见问题与支持",
+      "path": "/products/ry-h2-a1/faq.html",
+      "source": "zh-CN/products/hands/ry-h2-a1/documents/manual/faq.md",
+      "order": 5,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ry-h2-a1",
+  "navigationTitle": "RY-H2-A1 灵巧手用户使用手册"
+}

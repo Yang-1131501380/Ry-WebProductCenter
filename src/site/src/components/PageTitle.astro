@@ -1,0 +1,4 @@
+---
+import { pageBreadcrumbs, renderBreadcrumb } from '../../../core/site/breadcrumbs.mjs'
+---
+<Fragment set:html={renderBreadcrumb(Astro.locals.manualFrontmatter, pageBreadcrumbs(Astro.locals.manualFrontmatter, Astro.locals.siteConfig))} />

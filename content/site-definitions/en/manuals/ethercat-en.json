@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ethercat-en",
+  "locale": "en",
+  "translationOf": "ethercat",
+  "productId": "ethercat",
+  "kind": "product",
+  "title": "EtherCAT Conversion Module — Single-channel",
+  "navigationTitle": "EtherCAT Conversion Module — Single-channel User Manual",
+  "sourceDirectory": "en/products/ecosystem/ethercat/documents/manual",
+  "assetBase": "en/products/ecosystem/ethercat/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Single-channel User Manual",
+      "path": "/en/products/ethercat/index.html",
+      "source": "en/products/ecosystem/ethercat/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

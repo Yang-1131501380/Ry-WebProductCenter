@@ -1,0 +1,48 @@
+.site-icp {
+  display: block;
+  margin-top: 16px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.site-footer-text {
+  text-align: center;
+  white-space: pre-line;
+  font-size: 13px;
+}
+
+/* 站点法律信息放在所有内容栏之外，公开页面与冻结预览共用。 */
+.site-legal-footer {
+  flex: none;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 28px 20px 30px;
+  background: #303746;
+  color: #ffffff;
+  text-align: center;
+}
+.site-legal-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 28px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.site-legal-footer .site-footer-text,
+.site-legal-footer .site-icp {
+  margin: 0;
+  color: rgb(255 255 255 / 88%);
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+.site-legal-footer .site-footer-text { white-space: pre-line; }
+.site-legal-footer .site-icp:hover,
+.site-legal-footer .site-icp:focus-visible { color: #ffffff; text-decoration: underline; }
+@media (max-width: 620px) {
+  .site-legal-footer__inner { flex-direction: column; gap: 5px; }
+}

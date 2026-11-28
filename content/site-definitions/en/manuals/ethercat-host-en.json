@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ethercat-host-en",
+  "locale": "en",
+  "translationOf": "ethercat-host",
+  "kind": "software",
+  "title": "Dexterous Hand Host Computer over EtherCAT",
+  "navigationTitle": "EtherCAT Host Software",
+  "sourceDirectory": "en/products/hands/common/documents/ethercat-host",
+  "assetBase": "en/products/hands/common/documents/ethercat-host",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Dexterous Hand Host Computer over EtherCAT",
+      "path": "/en/products/ethercat-host/index.html",
+      "source": "en/products/hands/common/documents/ethercat-host/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

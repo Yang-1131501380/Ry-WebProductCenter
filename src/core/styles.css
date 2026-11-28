@@ -1,0 +1,8 @@
+/* Canonical shared order. The bundler and server reader consume this same entry. */
+@import './theme/variables.css';
+@import './theme/aliases.css';
+@import './site/page-frame.css';
+@import './site/navigation.css';
+@import './site/reference-navigation.css';
+@import './content/manual-content.css';
+@import './site/legal-footer.css';

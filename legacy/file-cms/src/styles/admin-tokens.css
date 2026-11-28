@@ -1,0 +1,27 @@
+:root {
+  --admin-canvas: #f3f4f6;
+  --admin-surface: #ffffff;
+  --admin-surface-muted: #f7f8fa;
+  --admin-border: #e4e7ec;
+  --admin-border-strong: #c7cdd6;
+  --admin-text: #242a34;
+  --admin-muted: #626d7d;
+  --admin-subtle: #778293;
+  --admin-accent: #245fc4;
+  --admin-accent-hover: #1b4c9e;
+  --admin-accent-soft: #edf3ff;
+  --admin-focus: #245fc4;
+  --admin-danger: #a13e30;
+  --admin-danger-soft: #fff1ee;
+  --admin-danger-border: #e9b9ae;
+  --admin-success: #22734b;
+  --admin-warning: #856019;
+  --admin-on-dark: #ffffff;
+  --admin-rail-text: #dfe8f2;
+  --admin-rail-hover: rgb(255 255 255 / 14%);
+  --admin-selection: rgb(36 95 196 / 13%);
+  --admin-overlay: rgb(24 32 46 / 28%);
+  --admin-overlay-strong: rgb(24 32 46 / 40%);
+  --admin-shadow: 0 12px 36px rgb(24 32 46 / 12%);
+  --admin-soft-shadow: 0 2px 8px rgb(24 32 46 / 6%);
+}

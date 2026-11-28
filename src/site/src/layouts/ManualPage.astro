@@ -1,0 +1,68 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro'
+import FilePreview from '../../theme/FilePreview.vue'
+import ManualVideo from '../../theme/ManualVideo.vue'
+import ThemeProvider from '../components/ThemeProvider.astro'
+import '../../theme/style.css'
+import 'virtual:ry-theme-colors.css'
+import { readPublicRoutes } from '../../build/site-data.mjs'
+import { publicRoute } from '../../build/public-routes.mjs'
+import { previewReturnPath } from '../../../core/site/localization.mjs'
+import { docsPath, docsUrl } from '../../build/public-url.mjs'
+import { pageStyleFiles } from '../../theme/styles.mjs'
+const unescape = value => value.replace(/&(quot|#39|lt|gt|amp);/g, (_, entity) => ({quot:'"', '#39':"'", lt:'<', gt:'>', amp:'&'}[entity]))
+
+const { frontmatter: fm, html, headings, sidebar, route } = Astro.props
+const pageStyles = import.meta.glob('../../theme/styles/*.css', { eager:true, query:'?inline', import:'default' })
+const pageCss = pageStyleFiles({ ...fm, content:html }).map(file => {
+  const css = pageStyles['../../theme/' + file.replace('src/site/theme/', '')]
+  if (typeof css !== 'string') throw new Error(`页面样式尚未接入打包：${file}`)
+  return css
+}).join('\n')
+Astro.locals.manualFrontmatter = fm
+Astro.locals.logicalRoute = route
+const publicPath = value => docsPath(publicRoute(value, readPublicRoutes()))
+Astro.locals.siteConfig = Astro.props.siteConfig
+Astro.locals.sitePageCss = pageCss
+Astro.locals.siteHeadings = headings
+const previewUrls = new Set(['url', 'preview', 'previewData', 'archiveIndex'])
+const filePreview = fm.filePreview && Object.fromEntries(Object.entries(fm.filePreview).map(([key, value]) => [key, previewUrls.has(key) ? publicPath(value) : value]))
+if (filePreview) filePreview.returnPath = publicPath(previewReturnPath(fm.filePreview))
+const redirect = fm.redirect && { ...fm.redirect, url: publicPath(fm.redirect.url), ...(fm.redirect.anchors && { anchors: Object.fromEntries(Object.entries(fm.redirect.anchors).map(([anchor, target]) => [anchor, publicPath(target)])) }) }
+const pagination = value => value ? { label: value.text, link: value.link } : false
+const frontmatter = {
+  title: fm.title, description: fm.description,
+  template: fm.sidebar === false ? 'splash' : 'doc',
+  tableOfContents: fm.outline === false ? false : { minHeadingLevel: 2, maxHeadingLevel: 3 },
+  pagefind: fm.search !== false,
+  prev: pagination(fm.prev), next: pagination(fm.next), editUrl: false,
+  head: [
+    { tag: 'link', attrs: { rel: 'canonical', href: docsUrl(fm.canonical ?? (route === '/index.html' ? '/' : route)) } },
+    ...(fm.noindex ? [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex' } }] : []),
+    { tag: 'meta', attrs: { property: 'og:url', content: docsUrl(route === '/index.html' ? '/' : publicPath(route)) } },
+    ...(import.meta.env.PUBLIC_BAIDU_SITE_VERIFICATION ? [{ tag: 'meta', attrs: { name: 'baidu-site-verification', content: import.meta.env.PUBLIC_BAIDU_SITE_VERIFICATION } }] : [])
+  ]
+}
+const parts = html.split(/<div data-manual-video="([^"]+)"><\/div>\n?/g)
+---
+{fm.filePreview ? (
+  <html lang={fm.locale === 'en' ? 'en' : 'zh-CN'} data-theme="light">
+    <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /><title>{fm.title}</title><meta name="robots" content="noindex" /><ThemeProvider /><style is:inline set:html={pageCss} /></head>
+    <body><main class="file-preview-page"><FilePreview file={filePreview} client:load /></main></body>
+  </html>
+) : (
+  <StarlightPage frontmatter={frontmatter} headings={headings} sidebar={sidebar} hasSidebar={fm.sidebar !== false}>
+    <article data-site-content class={fm.pageClass}>
+      {parts.map((part, index) => index % 2
+        ? <ManualVideo file={JSON.parse(unescape(part))} client:visible />
+        : <Fragment set:html={part} />)}
+    </article>
+    {fm.redirect && <script type="application/json" data-site-redirects set:html={JSON.stringify({ redirect }).replace(/</g, '\\u003c')} />}
+  </StarlightPage>
+)}
+{fm.redirect && <script is:inline define:vars={{ redirect }}>
+  let anchor = ''
+  try { anchor = decodeURIComponent(location.hash.slice(1)) } catch {}
+  const mapped = redirect.anchors?.[anchor]
+  location.replace(mapped?.startsWith('/') ? mapped : redirect.url + (mapped ? '#' + encodeURIComponent(mapped) : redirect.preserveHash ? location.hash : ''))
+</script>}

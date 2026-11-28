@@ -1,0 +1,15 @@
+<script is:inline data-astro-rerun>
+  window.StarlightThemeProvider = (() => {
+    const preference = () => {
+      try { return localStorage.getItem('starlight-theme') === 'dark' ? 'dark' : 'light' }
+      catch { return 'light' }
+    }
+    // 首次访问固定为亮色，只有用户手动选择才持久化暗色。
+    document.documentElement.dataset.theme = preference()
+    return {
+      updatePickers(theme = preference()) {
+        document.querySelectorAll('starlight-theme-select select').forEach(select => { select.value = theme })
+      }
+    }
+  })()
+</script>

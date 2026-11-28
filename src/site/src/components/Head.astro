@@ -1,0 +1,22 @@
+---
+import { withoutDocsBase } from '../../build/public-url.mjs'
+import StarlightHead from '@astrojs/starlight/components/Head.astro'
+import 'virtual:ry-theme-colors.css'
+import { ClientRouter } from 'astro:transitions'
+
+// 404 只生成一个入口；不向不存在的语言副本声明 alternate。
+if (/^\/(?:en\/)?404(?:\.html)?\/?$/.test(withoutDocsBase(Astro.url.pathname))) {
+  Astro.locals.starlightRoute.head = Astro.locals.starlightRoute.head.filter(entry => !(entry.tag === 'link' && entry.attrs?.rel === 'alternate' && /\/404(?:\.html)?\/?$/.test(String(entry.attrs?.href ?? ''))))
+}
+---
+<StarlightHead />
+<meta name="ry-locale" content={Astro.locals.manualFrontmatter?.locale ?? 'zh-CN'} />
+<style is:inline set:html={Astro.locals.sitePageCss ?? ''} />
+<ClientRouter fallback="none" />
+<script src="../../theme/site-navigation.ts"></script>
+<style is:global>
+  /* Keep client-side route swaps instantaneous. Content is replaced in place. */
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none; }
+</style>

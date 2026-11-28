@@ -1,0 +1,4 @@
+---
+import { renderToc } from '../../../core/site/page-frame.mjs'
+---
+{Astro.locals.starlightRoute.toc && <Fragment set:html={renderToc({ headings:Astro.locals.siteHeadings ?? [], locale:Astro.locals.manualFrontmatter?.locale }, Astro.locals.siteConfig?.site.tocTitle ?? '页面导航')} />}

@@ -1,0 +1,1010 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "id": "tpl-home",
+      "kind": "home",
+      "title": "首页模板",
+      "blocks": []
+    },
+    {
+      "id": "tpl-category",
+      "kind": "category",
+      "title": "分类模板",
+      "blocks": [
+        {
+          "id": "blk-category-list",
+          "type": "category-list",
+          "visible": true,
+          "props": {
+            "columns": 2,
+            "showDescription": true
+          },
+          "styles": {},
+          "responsive": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "tpl-manual",
+      "kind": "manual",
+      "title": "手册模板",
+      "blocks": [
+        {
+          "id": "blk-manual-body",
+          "type": "chapter-body-slot",
+          "visible": true,
+          "props": {},
+          "styles": {},
+          "responsive": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "tpl-download",
+      "kind": "download",
+      "title": "下载模板",
+      "blocks": []
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-home",
+      "kind": "home",
+      "title": "睿研智控",
+      "path": "/",
+      "templateId": "tpl-home",
+      "blocks": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "visible": true,
+          "props": {
+            "title": "睿研产品文档",
+            "subtitle": "RUIYAN PRODUCT DOCUMENTATION",
+            "text": "",
+            "imageAssetId": "site-image-home-documentation"
+          },
+          "styles": {},
+          "responsive": {},
+          "children": []
+        },
+        {
+          "id": "categories",
+          "type": "category-list",
+          "visible": true,
+          "props": {
+            "columns": 4
+          },
+          "styles": {},
+          "responsive": {},
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "page-8c36ffb9",
+      "kind": "category",
+      "title": "灵巧手资料",
+      "path": "/categories/hands.html",
+      "categoryId": "hands",
+      "templateId": "tpl-category",
+      "blocks": []
+    },
+    {
+      "id": "page-db8a388b",
+      "kind": "category",
+      "title": "夹爪资料",
+      "path": "/categories/grippers.html",
+      "categoryId": "grippers",
+      "templateId": "tpl-category",
+      "blocks": []
+    },
+    {
+      "id": "page-3e08e561",
+      "kind": "category",
+      "title": "伺服器资料",
+      "path": "/categories/servos.html",
+      "categoryId": "servos",
+      "templateId": "tpl-category",
+      "blocks": []
+    },
+    {
+      "id": "page-32986a1b",
+      "kind": "category",
+      "title": "生态产品资料",
+      "path": "/categories/ecosystem.html",
+      "categoryId": "ecosystem",
+      "templateId": "tpl-category",
+      "blocks": []
+    },
+    {
+      "id": "page-categories-software",
+      "kind": "generated",
+      "title": "上位机使用说明",
+      "path": "/categories/software.html",
+      "templateId": "tpl-download",
+      "generator": "software-index",
+      "blocks": []
+    },
+    {
+      "id": "page-8c47a3e9",
+      "kind": "manual",
+      "title": "RY-H1(16) 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h1-16/index.html",
+      "manualId": "ry-h1-16",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-05d88d73",
+      "kind": "manual",
+      "title": "RY-H1(16) 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h1-16/specifications.html",
+      "manualId": "ry-h1-16",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-102eee55",
+      "kind": "manual",
+      "title": "RY-H1(16) 灵巧手 · 通信协议",
+      "path": "/products/ry-h1-16/protocol.html",
+      "manualId": "ry-h1-16",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-205a5b65",
+      "kind": "manual",
+      "title": "RY-H1(16) 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h1-16/sdk.html",
+      "manualId": "ry-h1-16",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-3af1b046",
+      "kind": "manual",
+      "title": "RY-H1(16) 灵巧手 · 上位机使用",
+      "path": "/products/ry-h1-16/software.html",
+      "manualId": "ry-h1-16",
+      "chapterId": "software",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-4f2dc28d",
+      "kind": "manual",
+      "title": "RY-H1(16) 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h1-16/faq.html",
+      "manualId": "ry-h1-16",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-5db47a47",
+      "kind": "manual",
+      "title": "RY-H1(16)-A2 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h1-16-a2/index.html",
+      "manualId": "ry-h1-16-a2",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-2c576205",
+      "kind": "manual",
+      "title": "RY-H1(16)-A2 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h1-16-a2/specifications.html",
+      "manualId": "ry-h1-16-a2",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-76a22ab7",
+      "kind": "manual",
+      "title": "RY-H1(16)-A2 灵巧手 · 通信协议",
+      "path": "/products/ry-h1-16-a2/protocol.html",
+      "manualId": "ry-h1-16-a2",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-dd5afa8f",
+      "kind": "manual",
+      "title": "RY-H1(16)-A2 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h1-16-a2/sdk.html",
+      "manualId": "ry-h1-16-a2",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-d54f3388",
+      "kind": "manual",
+      "title": "RY-H1(16)-A2 灵巧手 · 上位机使用",
+      "path": "/products/ry-h1-16-a2/software.html",
+      "manualId": "ry-h1-16-a2",
+      "chapterId": "software",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-467dd85b",
+      "kind": "manual",
+      "title": "RY-H1(16)-A2 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h1-16-a2/faq.html",
+      "manualId": "ry-h1-16-a2",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-1fdd8dd0",
+      "kind": "manual",
+      "title": "RY-H2 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h2/index.html",
+      "manualId": "ry-h2",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-0571a36c",
+      "kind": "manual",
+      "title": "RY-H2 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h2/specifications.html",
+      "manualId": "ry-h2",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-a21a8056",
+      "kind": "manual",
+      "title": "RY-H2 灵巧手 · 通信协议",
+      "path": "/products/ry-h2/protocol.html",
+      "manualId": "ry-h2",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ba352154",
+      "kind": "manual",
+      "title": "RY-H2 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h2/sdk.html",
+      "manualId": "ry-h2",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ffe8c739",
+      "kind": "manual",
+      "title": "RY-H2 灵巧手 · 上位机使用",
+      "path": "/products/ry-h2/software.html",
+      "manualId": "ry-h2",
+      "chapterId": "software",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-f6d7d458",
+      "kind": "manual",
+      "title": "RY-H2 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h2/faq.html",
+      "manualId": "ry-h2",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-168a7adf",
+      "kind": "manual",
+      "title": "RY-H2-A1 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h2-a1/index.html",
+      "manualId": "ry-h2-a1",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-78a7a9ad",
+      "kind": "manual",
+      "title": "RY-H2-A1 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h2-a1/specifications.html",
+      "manualId": "ry-h2-a1",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-369a0f8f",
+      "kind": "manual",
+      "title": "RY-H2-A1 灵巧手 · 通信协议",
+      "path": "/products/ry-h2-a1/protocol.html",
+      "manualId": "ry-h2-a1",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-89c77387",
+      "kind": "manual",
+      "title": "RY-H2-A1 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h2-a1/sdk.html",
+      "manualId": "ry-h2-a1",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-3f2edc30",
+      "kind": "manual",
+      "title": "RY-H2-A1 灵巧手 · 上位机使用",
+      "path": "/products/ry-h2-a1/software.html",
+      "manualId": "ry-h2-a1",
+      "chapterId": "software",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-4e7da123",
+      "kind": "manual",
+      "title": "RY-H2-A1 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h2-a1/faq.html",
+      "manualId": "ry-h2-a1",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-17f83333",
+      "kind": "manual",
+      "title": "RY-H5 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h5/index.html",
+      "manualId": "ry-h5",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-779718f9",
+      "kind": "manual",
+      "title": "RY-H5 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h5/specifications.html",
+      "manualId": "ry-h5",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-91f1c33b",
+      "kind": "manual",
+      "title": "RY-H5 灵巧手 · 通信协议",
+      "path": "/products/ry-h5/protocol.html",
+      "manualId": "ry-h5",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-b979cd5b",
+      "kind": "manual",
+      "title": "RY-H5 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h5/sdk.html",
+      "manualId": "ry-h5",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-c80c1c7c",
+      "kind": "manual",
+      "title": "RY-H5 灵巧手 · 上位机使用",
+      "path": "/products/ry-h5/software.html",
+      "manualId": "ry-h5",
+      "chapterId": "software",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ad578e47",
+      "kind": "manual",
+      "title": "RY-H5 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h5/faq.html",
+      "manualId": "ry-h5",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ab5845c4",
+      "kind": "manual",
+      "title": "RY-H6 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h6/index.html",
+      "manualId": "ry-h6",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-7ba29fd8",
+      "kind": "manual",
+      "title": "RY-H6 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h6/specifications.html",
+      "manualId": "ry-h6",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-437dce62",
+      "kind": "manual",
+      "title": "RY-H6 灵巧手 · 通信协议",
+      "path": "/products/ry-h6/protocol.html",
+      "manualId": "ry-h6",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-63bb4b38",
+      "kind": "manual",
+      "title": "RY-H6 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h6/sdk.html",
+      "manualId": "ry-h6",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-edc6dcf5",
+      "kind": "manual",
+      "title": "RY-H6 灵巧手 · 上位机使用",
+      "path": "/products/ry-h6/software.html",
+      "manualId": "ry-h6",
+      "chapterId": "software",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-f35f093c",
+      "kind": "manual",
+      "title": "RY-H6 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h6/faq.html",
+      "manualId": "ry-h6",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-7730cef2",
+      "kind": "manual",
+      "title": "RY-J1-0102-120 二指夹爪 · 产品介绍与快速开始",
+      "path": "/products/ry-j1-0102-120/index.html",
+      "manualId": "ry-j1-0102-120",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-9dd368fa",
+      "kind": "manual",
+      "title": "RY-J1-0102-120 二指夹爪 · 技术参数与机械资料",
+      "path": "/products/ry-j1-0102-120/specifications.html",
+      "manualId": "ry-j1-0102-120",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-267b56b4",
+      "kind": "manual",
+      "title": "RY-J1-0102-120 二指夹爪 · 通信协议",
+      "path": "/products/ry-j1-0102-120/protocol.html",
+      "manualId": "ry-j1-0102-120",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-e869ac02",
+      "kind": "manual",
+      "title": "RY-J1-0102-120 二指夹爪 · SDK 与二次开发",
+      "path": "/products/ry-j1-0102-120/sdk.html",
+      "manualId": "ry-j1-0102-120",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-dfda9ae2",
+      "kind": "manual",
+      "title": "RY-J1-0102-120 二指夹爪 · 常见问题与支持",
+      "path": "/products/ry-j1-0102-120/faq.html",
+      "manualId": "ry-j1-0102-120",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-bd98b37b",
+      "kind": "manual",
+      "title": "RY-J1-0102-110 二指夹爪 · 产品介绍与快速开始",
+      "path": "/products/ry-j1-0102-110/index.html",
+      "manualId": "ry-j1-0102-110",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ry-j1-0102-90-index",
+      "kind": "manual",
+      "title": "RY-J1-0102-90 二指夹爪 · 产品介绍与快速开始",
+      "path": "/products/ry-j1-0102-90/index.html",
+      "manualId": "ry-j1-0102-90",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-22a7c951",
+      "kind": "manual",
+      "title": "RY-J1-0102-110 二指夹爪 · 技术参数与机械资料",
+      "path": "/products/ry-j1-0102-110/specifications.html",
+      "manualId": "ry-j1-0102-110",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-795e71c3",
+      "kind": "manual",
+      "title": "RY-J1-0102-110 二指夹爪 · 通信协议",
+      "path": "/products/ry-j1-0102-110/protocol.html",
+      "manualId": "ry-j1-0102-110",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ad7bada3",
+      "kind": "manual",
+      "title": "RY-J1-0102-110 二指夹爪 · SDK 与二次开发",
+      "path": "/products/ry-j1-0102-110/sdk.html",
+      "manualId": "ry-j1-0102-110",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-0bbea33f",
+      "kind": "manual",
+      "title": "RY-J1-0102-110 二指夹爪 · 常见问题与支持",
+      "path": "/products/ry-j1-0102-110/faq.html",
+      "manualId": "ry-j1-0102-110",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-a67bb684",
+      "kind": "manual",
+      "title": "RY-E1 智能交互平台 · 产品介绍",
+      "path": "/products/ry-e1/index.html",
+      "manualId": "ry-e1",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-c2020798",
+      "kind": "manual",
+      "title": "RY-E1 智能交互平台 · 技术参数与功能",
+      "path": "/products/ry-e1/specifications.html",
+      "manualId": "ry-e1",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-00f29eb3",
+      "kind": "manual",
+      "title": "RY-E1 智能交互平台 · 功能详细规格",
+      "path": "/products/ry-e1/functions.html",
+      "manualId": "ry-e1",
+      "chapterId": "functions",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-47d6d223",
+      "kind": "manual",
+      "title": "RY-E1 智能交互平台 · 结构与外观",
+      "path": "/products/ry-e1/structure.html",
+      "manualId": "ry-e1",
+      "chapterId": "structure",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-db9cddf5",
+      "kind": "manual",
+      "title": "RY-E1 智能交互平台 · 使用与安全规范",
+      "path": "/products/ry-e1/usage.html",
+      "manualId": "ry-e1",
+      "chapterId": "usage",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-e77ed541",
+      "kind": "manual",
+      "title": "RY-E1 智能交互平台 · 服务与版本信息",
+      "path": "/products/ry-e1/service.html",
+      "manualId": "ry-e1",
+      "chapterId": "service",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-7f3f6d45",
+      "kind": "manual",
+      "title": "睿研智控灵巧手上位机",
+      "path": "/products/hand-software/index.html",
+      "manualId": "hand-software",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-776c5ef1",
+      "kind": "manual",
+      "title": "16自由度上位机触觉操作说明",
+      "path": "/products/haptic-16/index.html",
+      "manualId": "haptic-16",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-77e97ca6",
+      "kind": "manual",
+      "title": "6自由度上位机触觉操作说明",
+      "path": "/products/haptic-6/index.html",
+      "manualId": "haptic-6",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-bd87e429",
+      "kind": "manual",
+      "title": "灵巧手EtherCAT上位机使用说明",
+      "path": "/products/ethercat-host/index.html",
+      "manualId": "ethercat-host",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-7874c9cd",
+      "kind": "manual",
+      "title": "1621 ROS相关操作手册",
+      "path": "/products/ros-1621/index.html",
+      "manualId": "ros-1621",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-bebcef27",
+      "kind": "manual",
+      "title": "0611 ROS相关操作文档",
+      "path": "/products/ros-0611/index.html",
+      "manualId": "ros-0611",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-29bc6082",
+      "kind": "manual",
+      "title": "Modbus RTU 说明",
+      "path": "/protocols/modbus-rtu.html",
+      "manualId": "modbus-rtu",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ec07eb61",
+      "kind": "redirect",
+      "title": "RY-H1(16) 灵巧手 · 上位机说明",
+      "path": "/products/ry-h1-16-software/index.html",
+      "targetPageId": "page-3af1b046",
+      "blocks": []
+    },
+    {
+      "id": "page-8d5ca087",
+      "kind": "redirect",
+      "title": "RY-H1(16)-A2 灵巧手 · 上位机说明",
+      "path": "/products/ry-h1-16-a2-software/index.html",
+      "targetPageId": "page-d54f3388",
+      "blocks": []
+    },
+    {
+      "id": "page-ba733b9e",
+      "kind": "redirect",
+      "title": "RY-H2 灵巧手 · 上位机说明",
+      "path": "/products/ry-h2-software/index.html",
+      "targetPageId": "page-ffe8c739",
+      "blocks": []
+    },
+    {
+      "id": "page-7c9f210f",
+      "kind": "redirect",
+      "title": "RY-H2-A1 灵巧手 · 上位机说明",
+      "path": "/products/ry-h2-a1-software/index.html",
+      "targetPageId": "page-3f2edc30",
+      "blocks": []
+    },
+    {
+      "id": "page-adf9fbcb",
+      "kind": "redirect",
+      "title": "RY-H5 灵巧手 · 上位机说明",
+      "path": "/products/ry-h5-software/index.html",
+      "targetPageId": "page-c80c1c7c",
+      "blocks": []
+    },
+    {
+      "id": "page-d361544a",
+      "kind": "redirect",
+      "title": "RY-H6 灵巧手 · 上位机说明",
+      "path": "/products/ry-h6-software/index.html",
+      "targetPageId": "page-edc6dcf5",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-h1-16-a2",
+      "kind": "download",
+      "title": "RY-H1(16)-A2 灵巧手 · 下载中心",
+      "path": "/products/ry-h1-16-a2/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-h2-a1",
+      "kind": "download",
+      "title": "RY-H2-A1 灵巧手 · 下载中心",
+      "path": "/products/ry-h2-a1/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-h5",
+      "kind": "download",
+      "title": "RY-H5 灵巧手 · 下载中心",
+      "path": "/products/ry-h5/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-h6",
+      "kind": "download",
+      "title": "RY-H6 灵巧手 · 下载中心",
+      "path": "/products/ry-h6/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-h1-16",
+      "kind": "download",
+      "title": "RY-H1(16) 灵巧手 · 下载中心",
+      "path": "/products/ry-h1-16/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-h2",
+      "kind": "download",
+      "title": "RY-H2 灵巧手 · 下载中心",
+      "path": "/products/ry-h2/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-j1-0102-120",
+      "kind": "download",
+      "title": "RY-J1-0102-120 二指夹爪 · 下载中心",
+      "path": "/products/ry-j1-0102-120/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-j1-0102-110",
+      "kind": "download",
+      "title": "RY-J1-0102-110 二指夹爪 · 下载中心",
+      "path": "/products/ry-j1-0102-110/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads-ry-j1-0102-90",
+      "kind": "download",
+      "title": "RY-J1-0102-90 二指夹爪 · 下载中心",
+      "path": "/products/ry-j1-0102-90/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-downloads",
+      "kind": "redirect",
+      "title": "下载中心",
+      "path": "/downloads.html",
+      "targetPageId": "page-downloads-ry-h1-16-a2",
+      "blocks": [],
+      "anchorTargets": {
+        "ry-h1-16-a2": "/products/ry-h1-16-a2/downloads.html",
+        "ry-h2-a1": "/products/ry-h2-a1/downloads.html",
+        "ry-h5": "/products/ry-h5/downloads.html",
+        "ry-h6": "/products/ry-h6/downloads.html",
+        "ry-h1-16": "/products/ry-h1-16/downloads.html",
+        "ry-h2": "/products/ry-h2/downloads.html",
+        "ry-j1-0102-120": "/products/ry-j1-0102-120/downloads.html",
+        "ry-j1-0102-110": "/products/ry-j1-0102-110/downloads.html",
+        "ethercat": "/products/ethercat/downloads.html"
+      }
+    },
+    {
+      "id": "page-aq-servo",
+      "kind": "manual",
+      "title": "AQ系列低压伺服驱动器 · 产品介绍",
+      "path": "/products/aq-servo/index.html",
+      "templateId": "tpl-manual",
+      "blocks": [],
+      "manualId": "aq-servo",
+      "chapterId": "index"
+    },
+    {
+      "id": "page-ar-servo",
+      "kind": "manual",
+      "title": "AR系列低压伺服驱动器 · 产品介绍",
+      "path": "/products/ar-servo/index.html",
+      "templateId": "tpl-manual",
+      "blocks": [],
+      "manualId": "ar-servo",
+      "chapterId": "index"
+    },
+    {
+      "id": "page-ethercat",
+      "kind": "manual",
+      "title": "EtherCAT · 产品介绍",
+      "path": "/products/ethercat/index.html",
+      "templateId": "tpl-manual",
+      "blocks": [],
+      "manualId": "ethercat",
+      "chapterId": "index"
+    },
+    {
+      "id": "page-downloads-ethercat",
+      "kind": "download",
+      "title": "EtherCAT · 下载中心",
+      "path": "/products/ethercat/downloads.html",
+      "templateId": "tpl-download",
+      "blocks": []
+    },
+    {
+      "id": "page-ethercat-dual-index",
+      "kind": "manual",
+      "title": "EtherCAT 转换模块（双通道） · 使用手册",
+      "path": "/products/ethercat-dual/index.html",
+      "templateId": "tpl-manual",
+      "manualId": "ethercat-dual",
+      "chapterId": "index",
+      "blocks": []
+    },
+    {
+      "id": "page-a65c3d0b",
+      "kind": "manual",
+      "title": "RY-J1-0102-90 二指夹爪 · 技术参数与机械资料",
+      "path": "/products/ry-j1-0102-90/specifications.html",
+      "manualId": "ry-j1-0102-90",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-aeaa033d",
+      "kind": "manual",
+      "title": "RY-J1-0102-90 二指夹爪 · 通信协议",
+      "path": "/products/ry-j1-0102-90/protocol.html",
+      "manualId": "ry-j1-0102-90",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-8cb01e6d",
+      "kind": "manual",
+      "title": "RY-J1-0102-90 二指夹爪 · SDK 与二次开发",
+      "path": "/products/ry-j1-0102-90/sdk.html",
+      "manualId": "ry-j1-0102-90",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ef6441a5",
+      "kind": "manual",
+      "title": "RY-J1-0102-90 二指夹爪 · 常见问题与支持",
+      "path": "/products/ry-j1-0102-90/faq.html",
+      "manualId": "ry-j1-0102-90",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-3d9d1ae0",
+      "kind": "manual",
+      "title": "RY-H2-W0611 灵巧手 · 产品介绍与快速开始",
+      "path": "/products/ry-h2-w0611/index.html",
+      "manualId": "ry-h2-w0611",
+      "chapterId": "index",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-9c7511bc",
+      "kind": "manual",
+      "title": "RY-H2-W0611 灵巧手 · 技术参数与机械资料",
+      "path": "/products/ry-h2-w0611/specifications.html",
+      "manualId": "ry-h2-w0611",
+      "chapterId": "specifications",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-3782a546",
+      "kind": "manual",
+      "title": "RY-H2-W0611 灵巧手 · 通信协议",
+      "path": "/products/ry-h2-w0611/protocol.html",
+      "manualId": "ry-h2-w0611",
+      "chapterId": "protocol",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-59920ea4",
+      "kind": "manual",
+      "title": "RY-H2-W0611 灵巧手 · SDK 与二次开发",
+      "path": "/products/ry-h2-w0611/sdk.html",
+      "manualId": "ry-h2-w0611",
+      "chapterId": "sdk",
+      "templateId": "tpl-manual",
+      "blocks": []
+    },
+    {
+      "id": "page-ea19dee8",
+      "kind": "manual",
+      "title": "RY-H2-W0611 灵巧手 · 常见问题与支持",
+      "path": "/products/ry-h2-w0611/faq.html",
+      "manualId": "ry-h2-w0611",
+      "chapterId": "faq",
+      "templateId": "tpl-manual",
+      "blocks": []
+    }
+  ]
+}

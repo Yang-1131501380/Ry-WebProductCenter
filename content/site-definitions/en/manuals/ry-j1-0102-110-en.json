@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "ry-j1-0102-110-en",
+  "kind": "product",
+  "locale": "en",
+  "translationOf": "ry-j1-0102-110",
+  "title": "RY-J1-0102-110 Two-finger Gripper",
+  "sourceDirectory": "en/products/grippers/ry-j1-0102-110/documents/manual",
+  "assetBase": "en/products/grippers/ry-j1-0102-110/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Product Introduction and Quick Start",
+      "path": "/en/products/ry-j1-0102-110/index.html",
+      "source": "en/products/grippers/ry-j1-0102-110/documents/manual/index.md",
+      "headingsMeta": true,
+      "order": 0,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "specifications",
+      "title": "Technical Parameters and Mechanical Data",
+      "path": "/en/products/ry-j1-0102-110/specifications.html",
+      "source": "en/products/grippers/ry-j1-0102-110/documents/manual/specifications.md",
+      "headingsMeta": true,
+      "order": 1,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "protocol",
+      "title": "Communication Protocol",
+      "path": "/en/products/ry-j1-0102-110/protocol.html",
+      "source": "en/products/grippers/ry-j1-0102-110/documents/manual/protocol.md",
+      "headingsMeta": true,
+      "order": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "sdk",
+      "title": "SDK and Secondary Development",
+      "path": "/en/products/ry-j1-0102-110/sdk.html",
+      "source": "en/products/grippers/ry-j1-0102-110/documents/manual/sdk.md",
+      "headingsMeta": true,
+      "order": 3,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "faq",
+      "title": "FAQ and Support",
+      "path": "/en/products/ry-j1-0102-110/faq.html",
+      "source": "en/products/grippers/ry-j1-0102-110/documents/manual/faq.md",
+      "headingsMeta": true,
+      "order": 4,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ry-j1-0102-110",
+  "navigationTitle": "RY Two-Finger Gripper User Manual"
+}

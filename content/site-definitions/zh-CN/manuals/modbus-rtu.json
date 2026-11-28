@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "modbus-rtu",
+  "kind": "topic",
+  "title": "Modbus RTU 说明",
+  "sourceDirectory": "zh-CN/products/hands/common/documents/modbus-rtu",
+  "assetBase": "zh-CN/products/hands/common/documents/modbus-rtu",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Modbus RTU 说明",
+      "path": "/protocols/modbus-rtu.html",
+      "source": "zh-CN/products/hands/common/documents/modbus-rtu/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "navigationTitle": "Modbus RTU 说明"
+}

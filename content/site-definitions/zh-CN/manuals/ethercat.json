@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ethercat",
+  "kind": "product",
+  "title": "EtherCAT 转换模块（单通道）",
+  "sourceDirectory": "zh-CN/products/ecosystem/ethercat/documents/manual",
+  "assetBase": "zh-CN/products/ecosystem/ethercat/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "单通道使用手册",
+      "path": "/products/ethercat/index.html",
+      "source": "zh-CN/products/ecosystem/ethercat/documents/manual/index.md",
+      "headingsMeta": true,
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ethercat",
+  "navigationTitle": "EtherCAT 转换模块（单通道）使用手册"
+}

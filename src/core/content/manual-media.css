@@ -1,0 +1,89 @@
+[data-site-content] img {
+  max-width: 100%;
+  height: auto;
+}
+
+:is(.tiptap, [data-site-content]) img {
+  display: block;
+  width: var(--manual-image-width, var(--manual-image-natural-width, auto));
+  max-width: min(var(--manual-image-content-width), var(--manual-image-width-limit));
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+  margin: 20px auto;
+  border: 0;
+  border-radius: 10px;
+  background: white;
+  cursor: zoom-in;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) :is(th, td) img {
+  max-width: 100%;
+  max-height: none;
+  margin: 8px auto;
+}
+
+:is(.tiptap, [data-site-content].manual-page) img[src] {
+  display: block;
+  width: var(--manual-image-width, var(--manual-image-natural-width, auto));
+  max-width: min(var(--manual-image-content-width), var(--manual-image-width-limit));
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+  margin: 20px auto;
+  border: 0;
+  border-radius: 10px;
+  background: white;
+  cursor: zoom-in;
+}
+
+:is(.tiptap, [data-site-content].manual-page) img[src][width] {
+  width: var(--manual-image-width, var(--manual-image-natural-width, auto));
+}
+:is(.tiptap, [data-site-content].manual-page) img[src]:not([data-image-size="custom"]) {
+  max-width: min(var(--manual-image-display-width), var(--manual-image-content-width), var(--manual-image-width-limit));
+}
+
+:is(.tiptap, [data-site-content].manual-page) img[src][data-image-size="custom"] {
+  max-width: min(100%, var(--manual-image-width-limit));
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) img[src]:not([data-image-size="custom"]) {
+  max-width: min(var(--manual-image-display-width), var(--manual-image-width-limit), calc(100vw - 64px));
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) img[src][data-image-size="custom"] {
+  max-width: 100%;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) img[src][width] {
+  /* 表格图片仅由单元格内容宽度约束，显式尺寸也保持原始比例。 */
+  width: var(--manual-image-width, var(--manual-image-natural-width, auto));
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) img[src] {
+  margin: 8px auto;
+}
+
+:is(.tiptap .manual-image, [data-site-content].manual-page img[src])[data-align="left"] {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+:is(.tiptap .manual-image, [data-site-content].manual-page img[src])[data-align="right"] {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.manual-video {
+  margin: 20px 0 28px;
+  scroll-margin-top: var(--ry-anchor-offset);
+}
+
+.manual-video video {
+  display: block;
+  width: 100%;
+  max-height: 75vh;
+  border-radius: 10px;
+  background: #111;
+}

@@ -1,0 +1,7 @@
+/* Adapters for Starlight's lifecycle and responsive utility DOM. */
+html[data-theme] { scroll-padding-top:0; }
+@media(min-width:997px) {
+  .site-toc-sticky .lg\:sl-hidden { display:none; }
+  .site-toc-sticky .lg\:sl-block { display:block; }
+}
+@media(max-width:996px) { [data-site-toc] .lg\:sl-block { display:none; } }

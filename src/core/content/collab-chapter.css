@@ -1,0 +1,114 @@
+/* Shared reading surface: editor, persisted draft preview and frozen chapter. */
+:where(.chapter-page,.workbench) {
+  --chapter-paper: #fcfcfa;
+  --chapter-ink: #202323;
+  --chapter-muted: #626665;
+  --chapter-line: #e4e4df;
+  --chapter-panel: #f7f7f3;
+  --chapter-link: #24598c;
+  --chapter-measure: 744px;
+  --chapter-font: system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  --chapter-body-size: 15px;
+  --chapter-leading: 1.72;
+  color: var(--chapter-ink);
+  font-family: var(--chapter-font);
+}
+.chapter-page { margin: 0; background: var(--chapter-paper); }
+.chapter-sheet { box-sizing: border-box; width: 100%; max-width: var(--chapter-measure); margin-inline: auto; min-width: 0; overflow-wrap: anywhere; }
+.chapter-page .chapter-sheet { padding: 48px 0 72px; width: calc(100% - 48px); }
+.chapter-title { font-size: 25px; line-height: 1.33; font-weight: 730; letter-spacing: -.025em; margin: 0 0 32px; }
+.chapter-page .chapter-sheet > :is(a,nav) { display: block; margin-bottom: 18px; }
+.chapter-sheet a { color: var(--chapter-link); }
+.chapter-prose { font-size: var(--chapter-body-size); line-height: var(--chapter-leading); min-width: 0; }
+.chapter-prose :is(.tiptap,[data-site-content]) { font: inherit; }
+.chapter-prose :is(h1,h2,h3,h4,h5,h6) { line-height: 1.4; margin: 28px 0 10px; letter-spacing: -.012em; }
+.chapter-prose h1 { font-size: 24px; }
+.chapter-prose h2 { font-size: 18px; }
+.chapter-prose h3 { font-size: 17px; }
+.chapter-prose :is(h4,h5,h6) { font-size: 15px; }
+.chapter-prose :is(p,ul,ol,figure,pre,blockquote,.manual-note) { margin: 0 0 16px; }
+.chapter-prose :is(ul,ol) { padding-inline-start: 1.55em; }
+.chapter-prose li > p { margin: 0; }
+.chapter-prose > :first-child, .chapter-prose .tiptap > :first-child { margin-top: 0; }
+.chapter-prose :is(img,svg) { max-width: 100%; height: auto; vertical-align: middle; }
+.chapter-prose pre { padding: 12px 16px; background: var(--chapter-panel); border: 1px solid var(--chapter-line); border-radius: 6px; overflow: auto; line-height: 1.55; }
+.chapter-prose code { font: .92em/1.55 ui-monospace, Consolas, monospace; }
+.chapter-prose :not(pre) > code { background: var(--chapter-panel); border-radius: 4px; padding: .1em .25em; }
+.chapter-prose .code-copy { display: none; }
+.chapter-prose mark { background: #f8e9a4; }
+.chapter-prose :is(.manual-note,[data-manual-note],blockquote) { background: #f7f4e9; border-inline-start: 3px solid #ad8050; padding: 10px 14px; border-radius: 0 5px 5px 0; }
+.chapter-prose :is(.manual-note,[data-manual-note],blockquote) > :last-child, .chapter-prose .manual-note__body > :last-child { margin-bottom: 0; }
+.chapter-prose .manual-note__title, .chapter-prose [data-manual-note][data-note-title]::before { display: block; font-weight: 650; margin-bottom: 4px; }
+.chapter-prose [data-manual-note][data-note-title]::before { content: attr(data-note-title); pointer-events: none; }
+/* Frozen chapters currently load this stylesheet without the manual styles. */
+.chapter-prose[data-site-content]:not(.manual-page) .markdown-table { width: fit-content; max-width: 100%; overflow-x: auto; margin-bottom: 18px; }
+.chapter-prose[data-site-content]:not(.manual-page) table { border-collapse: collapse; table-layout: auto; }
+.chapter-prose[data-site-content]:not(.manual-page) :is(th,td) { border-bottom: 1px solid var(--chapter-line); padding: 8px 10px; vertical-align: top; }
+.chapter-prose[data-site-content]:not(.manual-page) :is(th,td) > :last-child { margin-bottom: 0; }
+.chapter-prose[data-site-content]:not(.manual-page) th { background: var(--chapter-panel); font-weight: 650; }
+.chapter-prose[data-site-content]:not(.manual-page) .markdown-table[data-align='center'] { margin-inline: auto; }
+.chapter-prose[data-site-content]:not(.manual-page) .markdown-table[data-align='right'] { margin-inline-start: auto; }
+.chapter-prose[data-site-content]:not(.manual-page) img[data-align] { display: block; }
+.chapter-prose[data-site-content]:not(.manual-page) img[data-align='center'] { margin-inline: auto; }
+.chapter-prose[data-site-content]:not(.manual-page) img[data-align='right'] { margin-inline-start: auto; }
+
+/* Give percentage-sized media a definite containing width in image pairs. */
+.chapter-prose :is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table).markdown-table--image-pair:not(.markdown-table--resized) {
+  box-sizing: border-box;
+  width: min(calc(var(--ry-image-pair-width) + 2px), 100%);
+}
+/* In fixed layout the unassigned columns share only the remaining width. */
+.chapter-prose :is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table).markdown-table--resized > table {
+  width: calc(var(--manual-table-min-width) + var(--collab-table-auto-columns, 0) * (var(--manual-table-column-default) + 2 * var(--manual-table-padding-x)));
+  table-layout: fixed;
+}
+:is(.chapter-prose .tiptap, .chapter-prose[data-site-content].manual-page) .markdown-table--resized :is(th,td) {
+  min-width: 0;
+  white-space: normal;
+}
+:is(.chapter-prose .tiptap, .chapter-prose[data-site-content].manual-page) :is(.markdown-table--image-pair, .markdown-table--resized) :is(th,td) img[src]:not([data-image-size="custom"]) {
+  max-width: min(100%, var(--manual-image-display-width), var(--manual-image-width-limit));
+}
+.chapter-prose figure[data-collab-image] { margin: 0; display: flow-root; }
+.chapter-prose .selectedCell::after { content: ''; position: absolute; inset: 0; background: #4b91db30; pointer-events: none; }
+.chapter-prose figure[data-collab-resource]:not([data-collab-image]), .chapter-prose p:has(> a:only-child[href^='/api/resources/']), .chapter-prose p:has(> a:only-child[href*='attname=']), .chapter-prose p:has(> a:only-child[href*='/collab/']), .chapter-prose p:has(> a:only-child[href*='/downloads/']) {
+  box-sizing: border-box; border: 1px solid var(--chapter-line); border-radius: 7px; padding: 8px 12px; background: var(--chapter-panel); font-size: .9em;
+}
+.chapter-prose figure[data-collab-resource] a { color: inherit; }
+.chapter-prose figure[data-collab-resource] figcaption { overflow-wrap: anywhere; }
+.draft-ribbon { position: sticky; top: 0; z-index: 1; background: var(--chapter-panel); border-bottom: 1px solid var(--chapter-line); padding: 10px 24px; color: var(--chapter-muted); font: 13px/1.5 var(--chapter-font); }
+.draft-ribbon summary { display: inline-block; cursor: pointer; font-weight: 650; }
+.draft-ribbon summary::before { content: '▸ '; }
+.draft-ribbon details[open] > a { display: inline-block; }
+.draft-ribbon details[open] summary::before { content: '▾ '; }
+.draft-ribbon a { color: var(--chapter-link); margin-inline-start: 14px; }
+
+.chapter-prose figure[data-collab-resource]:not(:has(img)) figcaption,
+.chapter-prose p:has(> a:only-child[href^='/api/resources/']),
+.chapter-prose p:has(> a:only-child[href*='attname=']),
+.chapter-prose p:has(> a:only-child[href*='/collab/']),
+.chapter-prose p:has(> a:only-child[href*='/downloads/']) { display: flex; gap: 7px; align-items: center; }
+.chapter-prose figure[data-collab-resource]:not(:has(img)) figcaption::before,
+.chapter-prose p:has(> a:only-child[href^='/api/resources/'])::before,
+.chapter-prose p:has(> a:only-child[href*='attname='])::before,
+.chapter-prose p:has(> a:only-child[href*='/collab/'])::before,
+.chapter-prose p:has(> a:only-child[href*='/downloads/'])::before {
+  content: ''; flex: 0 0 14px; width: 14px; height: 14px; background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='m8 13 6-6a3 3 0 0 1 4 4l-8 8a5 5 0 0 1-7-7l8-8m-1 11 5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+.chapter-prose .tableWrapper .column-resize-handle { position: absolute; z-index: 2; top: 0; bottom: 0; right: -2px; width: 4px; background: #5794cd; pointer-events: none; }
+.chapter-prose .resize-cursor { cursor: col-resize; }
+.chapter-sheet .chapter-neighbors { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 32px; }
+.chapter-neighbors > :is(a,button) { border: 1px solid var(--chapter-line); border-radius: 6px; padding: 8px 12px; background: var(--chapter-paper); color: var(--chapter-link); }
+.published-chapter { display: grid; grid-template-columns: minmax(140px, 236px) minmax(0, 1fr) minmax(140px, 208px); gap: 20px; }
+.published-chapter > :is(.published-tree,.published-outline) { position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow: auto; padding: 12px 16px; font-size: 14px; }
+.published-chapter :is(.published-tree,.published-outline) a { display: block; padding-block: 3px; color: var(--chapter-link); overflow-wrap: anywhere; }
+.draft-chapter { --chapter-measure: var(--ry-content-max-width, 960px); }
+.draft-chapter > :is(.published-tree,.published-outline) { top: 68px; }
+.published-tree a[aria-current='page'] { background: #e9f2fb; font-weight: 700; }
+@media (max-width: 720px) {
+  .published-chapter { display: flex; flex-direction: column; gap: 0; }
+  .published-chapter > :is(.published-tree,.published-outline) { position: static; max-height: 12rem; width: min(100%, 36rem); }
+  .published-outline { order: -1; }
+}

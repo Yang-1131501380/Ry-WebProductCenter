@@ -1,0 +1,210 @@
+:is(.tiptap, [data-site-content]) :is(h1, h2, h3, h4, h5, h6) + :is(p, ul, ol, table, blockquote, div, figure, pre) {
+  margin-top: var(--ry-heading-space-after);
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 0 var(--ry-table-space);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table):focus-visible {
+  outline: 2px solid var(--ry-directory-hover);
+  outline-offset: 3px;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) > table {
+  display: table;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: auto;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) tr {
+  border: 0;
+  background: var(--ry-table-background);
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) tbody tr:nth-child(even) {
+  background: var(--ry-table-stripe);
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) tbody tr:hover {
+  background: var(--ry-table-hover);
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) :is(th, td) {
+  min-width: var(--ry-table-cell-min-width);
+  padding: var(--ry-table-cell-padding);
+  border: 0;
+  border-bottom: 1px solid var(--ry-table-border);
+  color: var(--ry-text);
+  font-size: var(--ry-font-size-table);
+  line-height: var(--ry-line-height-table);
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) th {
+  background: var(--ry-table-header);
+  font-weight: 650;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper, .markdown-table) :is(code, a, mjx-container) {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+:is(.tiptap, [data-site-content]) :is(.tableWrapper--resized, .markdown-table--resized) :is(th, td) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(h1, h2, h3, h4, h5, h6) + :is(p, ul, ol, table, blockquote, div, figure, pre) {
+  margin-top: var(--ry-heading-space-after);
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(.tableWrapper, .markdown-table) {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 0 var(--ry-table-space);
+  padding: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  border: 1px solid var(--manual-table-border);
+  border-radius: 8px;
+  background: var(--manual-table-background);
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(.tableWrapper, .markdown-table):focus-visible {
+  outline: 2px solid var(--ry-accent-hover);
+  outline-offset: 3px;
+}
+
+:is(.tiptap, [data-site-content].manual-page) table {
+  display: table;
+  width: auto;
+  min-width: var(--manual-table-min-width, 0px);
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: auto;
+  overflow: visible;
+  background: var(--manual-table-background);
+  font-size: var(--ry-font-size-table);
+}
+
+:is(.tiptap, [data-site-content].manual-page) tr {
+  border: 0;
+  background: transparent;
+}
+:is(.tiptap .tableWrapper.manual-image-pair, [data-site-content].manual-page .markdown-table--image-pair) > table {
+  width: min(var(--ry-image-pair-width), 100%);
+  table-layout: fixed;
+}
+
+:is(.tiptap, [data-site-content].manual-page) th {
+  background: var(--manual-table-header);
+  font-weight: 650;
+}
+
+:is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table) tbody tr:nth-child(even) {
+  background: var(--manual-table-stripe);
+}
+
+:is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table) tbody tr:hover {
+  background: var(--manual-table-hover);
+}
+
+:is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table) tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+:is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table) :not(pre) > code {
+  color: var(--ry-text);
+  background: var(--ry-table-code);
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+
+:is(.tiptap .tableWrapper, [data-site-content].manual-page .markdown-table) td:first-child {
+  font-weight: 650;
+  color: var(--ry-text);
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) p {
+  margin: 0;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) :is(p, a, code, mjx-container) {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+:is(.tiptap, [data-site-content].manual-page) .markdown-table__cell--compact {
+  --manual-table-column-min: var(--manual-table-column-compact);
+  width: auto;
+  white-space: nowrap;
+}
+
+:is(.tiptap, [data-site-content].manual-page) .markdown-table__cell--text {
+  --manual-table-column-min: var(--manual-table-column-text);
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(th, td) {
+  position: relative;
+  min-width: var(--manual-table-column-min, var(--ry-table-cell-min-width));
+  border: 0;
+  border-bottom: 1px solid var(--manual-table-border);
+  padding: var(--ry-table-cell-padding);
+  color: var(--manual-table-text);
+  font-size: inherit;
+  line-height: var(--ry-line-height-table);
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  --manual-image-display-width: 360px;
+  --manual-image-width-limit: var(--ry-table-image-width-limit, 420px);
+  --manual-image-height-limit: none;
+  --manual-image-content-width: 100%;
+}
+:is(.tiptap, [data-site-content].manual-page) .manual-image-comparison :is(th, td) {
+  --manual-image-display-width: 300px;
+}
+
+:is(.tiptap, [data-site-content].manual-page) .manual-image-comparison :is(th, td):first-child {
+  --manual-table-column-min: 6em;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(.tableWrapper, .markdown-table)[data-align="center"] {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+:is(.tiptap, [data-site-content].manual-page) :is(.tableWrapper, .markdown-table)[data-align="right"] {
+  margin-left: auto;
+  margin-right: 0;
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "aq-servo-en",
+  "locale": "en",
+  "translationOf": "aq-servo",
+  "productId": "aq-servo",
+  "kind": "product",
+  "title": "AQ Series Low-Voltage Servo Drive",
+  "navigationTitle": "AQ Series Low-Voltage Servo Drive User Manual",
+  "sourceDirectory": "en/products/servos/aq-servo/documents/manual",
+  "assetBase": "en/products/servos/aq-servo/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Product Overview",
+      "path": "/en/products/aq-servo/index.html",
+      "source": "en/products/servos/aq-servo/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+/* The supplied 01 navigation is the shared chrome for reading pages. */
+:root { --ry-reference-accent:#6866dd; --ry-nav-pad-x:3.125vw; }
+.page .header { border-bottom:1px solid var(--ry-divider); }
+[data-site-header] { gap:14px; }
+[data-site-header] .site-title--reference img { border-radius:0; }
+/* English is cropped directly from the first 414 columns of the Chinese image,
+   retaining its full 95px height. Both use the same source-pixel scale. */
+[data-site-header] .site-title--logo { --site-logo-scale:calc(414 / 833); }
+/* Every page uses the reading header: logo follows the directory gutter; the product menu follows
+   the centered article, including its inset. Percentages use the actual header
+   width rather than 100vw so a visible scrollbar cannot shift the alignment. */
+:root .page .header { padding-inline-start:var(--ry-sidebar-gutter,20px); }
+:root [data-site-header] .site-title--reference img { width:calc(min(14.479167vw,278px) * var(--site-logo-scale,1)); height:auto; }
+[data-site-header] .site-links--primary { margin-left:65px; gap:40px; }
+[data-site-header] .site-links--utility { gap:8px; }
+[data-site-header] .site-links > a,
+[data-site-header] .site-links > details > summary { min-height:44px; padding:0; }
+[data-site-header] .site-links > details > summary { display:flex; align-items:center; list-style:none; }
+[data-site-header] .site-links > details > summary::-webkit-details-marker { display:none; }
+.site-nav-label { display:block; width:146px; height:24px; overflow:hidden; color:transparent; font-size:0; background:var(--site-reference-label) center / 100% 100% no-repeat; }
+.site-nav-label--downloads { width:145px; }
+.site-nav-label--contact { width:143px; }
+.site-nav-label--official { width:148px; }
+[data-site-header] .site-links :is(.site-chevron,.site-external) { display:none; }
+[data-site-header] .site-links :is(a,summary):is(:hover,:focus-visible) > .site-nav-label { filter:brightness(.6); }
+[data-site-header] .site-links :is(summary.is-current,summary:has(+ .site-product-menu__panel a.active)) { background:transparent; }
+[data-site-header] .site-github, [data-site-header] .site-theme-toggle { width:30px; height:36px; border-radius:4px; }
+[data-site-header] .site-github { margin-left:34px; }
+[data-site-header] :is(.site-github,.site-theme-toggle) svg { width:30px; height:30px; color:#8b8b8b; }
+[data-site-header] .site-custom-menu > div { top:100%; right:0; width:320px; color:var(--ry-dropdown-text); background:var(--ry-dropdown-background); font-size:16px; line-height:1.7; }
+[data-site-header] .site-custom-menu p { margin:8px 0; white-space:pre-line; }
+
+/* Product and download dropdowns use the same white/purple reference language
+   as the contact panel, including hover, active and open-summary states. */
+[data-site-header] .site-product-menu__panel {
+  top:calc(100% + (var(--site-header-height,81px) - 100%) / 2);
+  background:#fff; border-color:#e4e4f2; border-radius:12px;
+  box-shadow:0 14px 36px #1b1b3a24;
+}
+[data-site-header] .site-product-menu__panel strong,
+[data-site-header] .site-product-menu__panel a { color:#565656; }
+[data-site-header] .site-product-menu__panel a:hover,
+[data-site-header] .site-product-menu__panel a:focus-visible {
+  color:#3f47a8; background:#d8ddf8;
+}
+[data-site-header] .site-product-menu__panel a.active {
+  color:#3b43a8; background:#bfc9ef;
+}
+[data-site-header] .site-product-menu__panel a.site-product-menu__category {
+  color:#565656; border-bottom-color:#d9d9ea;
+}
+[data-site-header] .site-product-menu__panel .site-product-menu__empty { color:#8a8a9a; }
+:root [data-site-header] .site-links .site-product-menu > summary:hover { background:transparent; filter:brightness(.7); }
+:root [data-site-header] .site-links .site-product-menu:has(a.active) > summary,
+:root [data-site-header] .site-links .site-product-menu > summary.is-current,
+:root [data-site-header] .site-links .site-product-menu[open] > summary {
+  background:transparent; filter:brightness(.5);
+}
+
+/* Contact dropdown follows the supplied light reference (purple icons, white panel). */
+[data-site-header] .site-contact-menu > div {
+  top:calc(100% + (var(--site-header-height,81px) - 100%) / 2);
+  left:0; right:auto;
+  width:360px; max-width:calc(100vw - 32px); padding:18px;
+  color:#565656; background:#fff; border:1px solid #e4e4f2; border-radius:12px;
+  box-shadow:0 14px 36px #1b1b3a24; font-size:15px; line-height:1.5;
+}
+.site-contact-list { display:block; }
+.site-contact-row { display:grid; grid-template-columns:46px minmax(0,1fr); gap:16px; align-items:center; padding:14px 0; border-bottom:1px solid #d9d9ea; }
+.site-contact-row:first-child { padding-top:0; }
+.site-contact-icon { display:grid; place-items:center; width:46px; height:46px; border-radius:50%; color:#fff; background:linear-gradient(145deg,#9aa1e8,#7b83d8); }
+.site-contact-icon svg { width:22px; height:22px; }
+.site-contact-value { min-width:0; color:#565656; font-size:15px; line-height:1.5; white-space:pre-line; overflow-wrap:anywhere; }
+.site-contact-menu .site-contact-value a { display:inline; padding:0; color:#565656; text-decoration:none; }
+.site-contact-menu .site-contact-value a:hover { color:#5f66c8; text-decoration:underline; }
+.site-contact-social { display:flex; flex-wrap:wrap; align-items:center; gap:13px; margin-top:0; padding-top:16px; }
+.site-contact-social__button { display:grid; place-items:center; flex:0 0 46px; width:46px; min-width:46px; height:46px; padding:0; border:0; border-radius:50%; color:#fff; background:linear-gradient(145deg,#9aa1e8,#7b83d8); text-decoration:none; cursor:pointer; transition:filter .15s ease,transform .15s ease; }
+.site-contact-menu a.site-contact-social__button { display:grid; place-items:center; padding:0; color:#fff; }
+.site-contact-social__button:hover { filter:brightness(1.08); transform:translateY(-1px); }
+.site-contact-menu a.site-contact-social__button:hover { filter:brightness(1.08); transform:translateY(-1px); }
+.site-contact-social__button:focus-visible { outline:2px solid #6f77d2; outline-offset:3px; }
+.site-contact-social__button svg { width:24px; height:24px; }
+.site-contact-brand-text { display:block; color:#fff; font-size:9px; font-weight:700; letter-spacing:0; line-height:1; white-space:nowrap; transform:translateY(.5px); }
+.site-contact-wechat { position:relative; flex:0 0 46px; width:46px; }
+.site-contact-wechat > summary { list-style:none; }
+.site-contact-wechat > summary::-webkit-details-marker { display:none; }
+.site-contact-wechat__qr { position:absolute; z-index:60; top:calc(100% + 18px); left:0; width:200px; padding:10px; border:1px solid #e4e4f2; border-radius:12px; background:#fff; box-shadow:0 14px 36px #1b1b3a2e; text-align:center; }
+.site-contact-wechat__qr img { display:block; width:100%; max-width:180px; height:auto; aspect-ratio:1; margin:0 auto; border-radius:6px; background:#fff; }
+.site-contact-wechat__qr span { display:block; margin-top:7px; color:#565656; font-size:12px; line-height:1.4; }
+@media(max-width:996px) {
+  .site-links--mobile .site-contact-menu > div { position:static; top:auto; width:auto; max-width:none; margin-top:8px; padding:14px; box-shadow:none; }
+  .site-links--mobile .site-contact-social { margin-top:0; padding-top:14px; }
+  .site-links--mobile .site-contact-wechat__qr { position:static; width:200px; margin:10px 0 0; }
+}
+[data-site-header] .site-search { margin-left:18px; }
+[data-site-header] .site-search button[data-open-modal] { display:block; width:285px; height:32px; min-width:0; padding:0; border:0; border-radius:18px; background:var(--site-reference-search) center / 100% 100% no-repeat; cursor:pointer; }
+[data-site-header] .site-search button[data-open-modal] > :is(svg,span,kbd) { display:none !important; }
+[data-site-header] .site-search button[data-open-modal]:hover { filter:brightness(.96); }
+.page { --site-header-height:clamp(52px,4.21875vw,200px); }
+@media(max-width:996px) { .page { --site-header-height:64px; } }
+
+/* A single width-based scale keeps the header identical on every page. */
+@media(min-width:997px) {
+  .page { --site-top-size: 17px; }
+  [data-site-header] { gap:.729167vw; }
+  [data-site-header] .site-links--primary { margin-left:3.385417vw; gap:1.9vw; }
+  [data-site-header] .site-nav-label { width:7.604167vw; }
+  [data-site-header] .site-nav-label--downloads { width:7.552083vw; }
+  [data-site-header] :is(.site-github,.site-theme-toggle) { width:1.5625vw; }
+  [data-site-header] :is(.site-github,.site-theme-toggle) svg { width:1.5625vw; height:1.5625vw; }
+}
+@media(max-width:996px) {
+  :root { --ry-nav-pad-x:18px; }
+  [data-site-header] { gap:10px; }
+  [data-site-header] .site-title--reference img { width:calc(clamp(160px,28vw,240px) * var(--site-logo-scale,1)); height:auto; }
+  [data-site-header] .site-search { margin-left:0; }
+  [data-site-header] .site-search button[data-open-modal] { display:grid; place-items:center; width:36px; height:36px; background:none; color:var(--ry-topnav-text); }
+  [data-site-header] .site-search button[data-open-modal] > svg { display:block !important; width:24px; height:24px; }
+  [data-site-header] .site-theme-toggle { width:32px; height:36px; }
+  .site-links--mobile .site-nav-label { width:auto; height:auto; color:inherit; font-size:inherit; background:none; }
+}
+/* Dark mode reverses the light-mode emphasis without changing artwork or geometry. */
+:root[data-theme='dark'] [data-site-header] .site-nav-label { filter:none; }
+:root[data-theme='dark'] [data-site-header] .site-links .site-product-menu:is(:hover,[open],:has(a.active)) > summary,
+:root[data-theme='dark'] [data-site-header] .site-links .site-product-menu > summary.is-current { filter:none; }
+:root[data-theme='dark'] [data-site-header] .site-links :is(a,summary):is(:hover,:focus-visible,.is-current,.active,[aria-current='page']) > .site-nav-label,
+:root[data-theme='dark'] [data-site-header] .site-links details[open] > summary > .site-nav-label,
+:root[data-theme='dark'] [data-site-header] .site-links .site-product-menu:has(a.active) > summary > .site-nav-label { filter:brightness(0) invert(1); }
+
+/* Breadcrumb section menu follows the shared product-dropdown language. */
+.page .page-breadcrumbs__sections {
+  min-width:min(300px,calc(100vw - 24px)); padding:12px;
+  max-height:max(80px,min(360px,calc(100dvh - 150px)));
+  border-color:#e4e4f2; border-radius:12px; background:#fff; color:#565656;
+  box-shadow:0 14px 36px #1b1b3a24;
+}
+.page .page-breadcrumbs__sections a { min-height:40px; padding:5px 8px; color:#565656; border-radius:4px; }
+.page .page-breadcrumbs__sections a:hover,
+.page .page-breadcrumbs__sections a:focus-visible { color:#3f47a8; background:#d8ddf8; }
+.page .page-breadcrumbs__sections a[aria-current='location'] { color:#3b43a8; background:#bfc9ef; }
+@media(min-width:997px) {
+  :root [data-site-header] .site-links--primary {
+    margin-left:calc(
+      var(--site-sidebar-width,300px) + var(--site-content-inset,16px) +
+      max(0px,(100% + var(--ry-sidebar-gutter,20px) + var(--ry-nav-pad-x) -
+        var(--site-sidebar-width,300px) - var(--site-document-grid-max)) / 2) -
+      var(--ry-sidebar-gutter,20px) - min(14.479167vw,278px) - .729167vw
+    );
+  }
+}
+
+/* Four category entries replace the single product menu label, so the header
+   keeps breathing room on laptop widths without dropping the utility links. */
+@media(min-width:997px) and (max-width:1279px) {
+  [data-site-header] .site-links--primary { margin-left:18px; gap:8px; }
+  [data-site-header] .site-links :is(a,summary) { gap:4px; }
+  [data-site-header] .site-links :is(.site-chevron,.site-external) { width:12px; }
+  [data-site-header] nav.site-links,
+  [data-site-header] nav.site-links summary { font-size:17px; }
+  [data-site-header] .site-nav-label { width:74px; }
+  [data-site-header] .site-nav-label--downloads { width:73px; }
+}
+
+/* Breadcrumb section trigger keeps the reading header flat on hover. */
+.page .page-breadcrumbs .page-breadcrumbs__section-trigger:is(:hover,[aria-expanded='true']) {
+  color:#111; background:transparent;
+}
+
+/* The reference-style category artwork already includes its chevron. */
+[data-site-header] .site-category-menu .site-chevron { display:none; }
+
+/* Mobile keeps a readable brand mark even on reading pages with a sidebar. */
+@media(max-width:996px) {
+  :root [data-site-header] .site-title--reference img { width:calc(clamp(160px,28vw,240px) * var(--site-logo-scale,1)); height:auto; }
+}
+
+/* Keep the established four category anchors, while drawing all six labels
+   in the same 23px / 20%-tracking reference-material style. Slot widths match
+   the former text summaries; the transparent artwork may use the gaps. */
+@media(min-width:997px) {
+  [data-site-header] .site-links--primary { display:grid; grid-template-columns:max(81px,4.21875vw) max(62px,3.229166667vw) max(81px,4.21875vw) max(100px,5.208333333vw); }
+  [data-site-header] .site-category-menu > summary { width:max-content; }
+  [data-site-header] .site-nav-label--category-hands,
+  [data-site-header] .site-nav-label--category-servos { width:5.555555556vw; }
+  [data-site-header] .site-nav-label--category-grippers { width:4.114583333vw; }
+  [data-site-header] .site-nav-label--category-ecosystem { width:6.979166667vw; }
+}
+@media(min-width:997px) and (max-width:1279px) {
+  [data-site-header] .site-links--primary { grid-template-columns:67px 50px 67px 84px; }
+}
+
+/* PDF 01–06 header geometry, at the common 1920 x 900 reference size.
+   Keep intrinsic artwork ratios; the logo and utility/control positions are
+   measured from the PDF rather than inferred from a browser screenshot.
+   The logo alone keeps its existing directory-gutter anchor, per the user. */
+@media(min-width:997px) {
+  :root .page .header { padding-inline-start:var(--ry-sidebar-gutter,20px); padding-inline-end:2.899305556vw; }
+  :root [data-site-header] .site-title--reference img { width:calc(14.479166667vw * var(--site-logo-scale,1)); height:auto; transform:none; }
+  :root [data-site-header] .site-links--primary {
+    margin-left:calc(
+      var(--site-sidebar-width,300px) + var(--site-content-inset,16px) +
+      max(0px,(100% + var(--ry-sidebar-gutter,20px) + 2.899305556vw -
+        var(--site-sidebar-width,300px) - var(--site-document-grid-max)) / 2) -
+      var(--ry-sidebar-gutter,20px) - 14.479166667vw - .729167vw -
+      var(--site-primary-artwork-inset,0px)
+    );
+  }
+  [data-site-header] .site-links--utility { gap:1.5625vw; margin-right:0; }
+  /* Both locales keep the Contact/official slots measured from the reference
+     artwork; English text is centred inside the same track instead of
+     introducing a second header layout. */
+  [data-site-header] .site-links--utility > .site-contact-menu { flex:0 0 7.395833333vw; width:7.395833333vw; }
+  [data-site-header] .site-links--utility > .site-external-link { flex:0 0 7.690972222vw; width:7.690972222vw; }
+  [data-site-header] .site-nav-label { height:1.215277778vw; background-size:contain; transform:translateY(.034722222vw); }
+  [data-site-header] .site-category-menu .site-nav-label { height:1.215277778vw; }
+  [data-site-header] .site-nav-label--contact { width:7.395833333vw; height:1.215277778vw; }
+  [data-site-header] .site-nav-label--official { width:7.690972222vw; height:1.215277778vw; }
+  [data-site-header] .site-github { margin-left:1.096041667vw; transform:translateY(.104479167vw); }
+  [data-site-header] > site-theme-toggle,
+  [data-site-header] > .site-theme-toggle { margin-left:-.083072917vw; }
+  [data-site-header] .site-theme-toggle { transform:translateY(.104479167vw); }
+  [data-site-header] .site-search { margin-left:.879375vw; }
+  [data-site-header] .site-search button[data-open-modal] {
+    width:14.809027778vw; height:1.631944444vw; background-size:contain; transform:translateY(.104479167vw);
+  }
+}
+@media(min-width:997px) and (max-width:1279px) {
+  /* Preserve the existing compact search hit area below laptop widths. */
+  [data-site-header] .site-search button[data-open-modal] { width:96px; height:30px; background-size:100% 100%; }
+}
+
+@media(min-width:1280px) and (max-width:1319px) {
+  /* The CN/EN slot shares this band, so the search pill gives up 4px to keep the
+     row inside the viewport instead of introducing a horizontal scrollbar. */
+  [data-site-header] .site-search button[data-open-modal] { width:calc(14.809027778vw - 30px); }
+}
+
+@media(min-width:997px) and (max-width:1024px) {
+  [data-site-header] .site-search { margin-left:0; }
+  [data-site-header] .site-search button[data-open-modal] { width:clamp(66px,calc(14.8vw - 81.5px),81px); }
+}
+
+/* CN/EN is one control in the fixed right-most header slot, as on the reference
+   site: the same position on every page and in both locales, never placed by the
+   flex spacer. The slot narrows on laptop widths so the added control cannot
+   push the row past the viewport; the spacer stays free to absorb the slack. */
+@media(min-width:997px) {
+  [data-site-header] .site-language-switch {
+    position:static; transform:none; width:64px; flex:0 0 64px; margin:0; padding:0;
+  }
+}
+
+@media(min-width:997px) and (max-width:1319px) {
+  [data-site-header] .site-language-switch { width:56px; flex:0 0 56px; }
+  [data-site-header] .site-language-option { padding-inline:2px; }
+}
+
+@media(min-width:997px) and (max-width:1279px) {
+  [data-site-header] .site-language-switch { font-size:17px; }
+}
+
+/* Below the desktop breakpoint the fixed menu button owns the header's right
+   gutter, so the search icon keeps that last slot and CN/EN sits next to it.
+   The switch stays in the same fixed place on every page and in both locales. */
+@media(max-width:996px) {
+  [data-site-header] .site-search { order:1; }
+}
+/* The control is a separate flex item on phones, so the tighter gap pays for the
+   extra track instead of pushing the search icon under the menu button. */
+@media(max-width:599px) {
+  [data-site-header] { gap:6px; }
+}
+
+@media(max-width:359px) {
+  :root [data-site-header] .site-title--reference img { width:calc(clamp(104px,calc(100vw - 216px),143px) * var(--site-logo-scale,1)); }
+}
+
+/* Keep the original logo/category coordinates above. The existing primary
+   margin aligns Hands with the article; both locales reserve the Chinese
+   brand width so using the English logo cannot move that anchor. */
+@media(min-width:997px) {
+  [data-site-header] .site-brand { flex:0 0 14.479166667vw; width:14.479166667vw; }
+  [data-site-header] .site-links--primary { flex:none; margin-right:max(0px,calc(8.420138889vw - max(100px,5.208333333vw))); }
+}
+
+/* English labels come from 导航栏.pdf: Source Han Sans SC Regular, 23pt,
+   #898989, with the supplied triangle/external icon. All six have the same
+   29px canvas and baseline, so descenders cannot change the scale. */
+@media(min-width:997px) {
+  /* Page 2 starts each cropped label at x=266,408,537,684 on a 1920px canvas.
+     Use those intervals rather than adding a uniform gap after each image. */
+  html[lang='en'] [data-site-header] .site-links--primary { grid-template-columns:7.395833333vw 6.71875vw 7.65625vw 8.59375vw; gap:0; margin-right:0; }
+  /* The Hands bitmap has 11px of leading space at 3x. Offset that space so
+     its visible left edge follows the same article-inset calculation as Chinese. */
+  html[lang='en'][data-has-sidebar] [data-site-header] .site-links--primary { --site-primary-artwork-inset:.190972222vw; }
+  html[lang='en'] [data-site-header] .site-links .site-nav-label { height:1.510416667vw; transform:none; }
+  html[lang='en'] [data-site-header] .site-nav-label--category-hands { width:5.885416667vw; }
+  html[lang='en'] [data-site-header] .site-nav-label--category-grippers { width:5.208333333vw; }
+  html[lang='en'] [data-site-header] .site-nav-label--category-servos { width:6.197916667vw; }
+  html[lang='en'] [data-site-header] .site-nav-label--category-ecosystem { width:8.59375vw; }
+  html[lang='en'] [data-site-header] .site-nav-label--contact { width:6.927083333vw; }
+  [data-site-header] .site-header-tools .site-nav-label--official { width:7.135416667vw; height:1.510416667vw; transform:none; }
+  /* Contact/Website canvases are 133/137px wide, separated by 29px in page 2. */
+  [data-site-header] .site-header-tools .site-links--utility { display:grid; grid-template-columns:minmax(0,133fr) minmax(0,137fr); flex-basis:15.572916667vw; width:15.572916667vw; min-width:15.572916667vw; gap:1.510416667vw; }
+}
+
+/* Right-side tools give up space before the fixed logo/category group does. */
+[data-site-header] .site-header-spacer { flex:1 0 0; min-width:0; }
+.site-header-tools { display:flex; flex:0 1 auto; align-items:center; gap:.729167vw; min-width:0; }
+.site-header-tools .site-links--utility { flex:0 1 16.649305555vw; width:16.649305555vw; min-width:128px; }
+.site-header-tools .site-links--utility > .site-contact-menu,
+.site-header-tools .site-links--utility > .site-external-link { flex:1 1 0; width:auto; min-width:0; }
+.site-header-tools .site-links--utility > .site-contact-menu > summary,
+.site-header-tools .site-links--utility > .site-external-link > .site-nav-label { width:100%; }
+[data-site-header] .site-header-tools :is(.site-gitee,.site-github,.site-theme-toggle) { display:grid; place-items:center; flex:none; width:clamp(18px,1.5625vw,30px); height:36px; margin:0; }
+[data-site-header] .site-header-tools :is(.site-gitee img,.site-github svg,.site-theme-toggle svg) { width:clamp(18px,1.5625vw,30px); height:clamp(18px,1.5625vw,30px); object-fit:contain; }
+[data-site-header] .site-gitee:focus-visible { outline:2px solid var(--ry-directory-accent); outline-offset:2px; border-radius:4px; }
+[data-site-header] .site-gitee .site-gitee__dark { display:none; }
+[data-theme='dark'] [data-site-header] .site-gitee .site-gitee__light { display:none; }
+[data-theme='dark'] [data-site-header] .site-gitee .site-gitee__dark { display:block; }
+.site-header-tools > site-theme-toggle { flex:none; margin:0; }
+[data-site-header] .site-header-tools .site-search { flex:0 1 14.809027778vw; width:14.809027778vw; min-width:44px; margin:0; }
+[data-site-header] .site-header-tools .site-search button[data-open-modal] { width:100%; }
+[data-site-header] .site-header-tools .site-language-switch { --site-language-size:clamp(52px,3.75vw,72px); flex:0 0 var(--site-language-size); width:var(--site-language-size); min-height:36px; justify-content:flex-start; margin:0; padding:0; gap:clamp(4px,.416666667vw,8px); color:var(--ry-reference-accent); font-size:clamp(16px,1.197916667vw,23px); }
+.site-language-switch svg { flex:none; width:clamp(18px,1.5625vw,30px); height:clamp(18px,1.5625vw,30px); }
+/* Both language images use a 219x88 canvas and the same globe pixels.
+   Align their left edges in the fixed control so lettering cannot move the globe. */
+.site-language-switch .site-language-artwork { display:block; flex:none; width:auto; height:calc(var(--site-language-size,72px) * 88 / 219); object-fit:contain; }
+[data-site-header] .site-header-tools .site-language-option { flex:none; padding:0; color:inherit; }
+
+@media(min-width:997px) and (max-width:1279px) {
+  [data-site-header] .site-links--primary { margin-right:16px; }
+  html[lang='en'] [data-site-header] .site-links--primary { grid-template-columns:repeat(4,max-content); gap:6px; margin-right:0; }
+}
+@media(min-width:997px) {
+  [data-site-header] .site-header-tools .site-gitee { transform:translateY(.104479167vw); }
+  .site-header-tools .site-contact-menu > .site-contact-panel { left:0; right:auto; }
+}
+@media(996px < width < 1536px) {
+  [data-site-header] .site-header-tools .site-search { flex:none; width:36px; min-width:0; }
+  [data-site-header] .site-header-tools .site-search button[data-open-modal] { display:grid; place-items:center; height:36px; background:none; color:var(--ry-topnav-text); }
+  [data-site-header] .site-header-tools .site-search button[data-open-modal] > svg { display:block !important; width:24px; height:24px; }
+}
+@media(max-width:996px) {
+  .site-header-tools { flex:none; gap:8px; }
+  [data-site-header] .site-header-tools > :is(.site-links--utility,.site-github) { display:none; }
+  [data-site-header] .site-header-tools :is(.site-gitee,.site-theme-toggle) { width:26px; }
+  [data-site-header] .site-header-tools :is(.site-gitee img,.site-theme-toggle svg) { width:26px; height:26px; }
+  [data-site-header] .site-header-tools .site-search { order:0; flex:none; width:32px; min-width:0; }
+  [data-site-header] .site-header-tools .site-search button[data-open-modal] { width:32px; }
+  [data-site-header] .site-header-tools .site-language-switch { --site-language-size:52px; gap:4px; font-size:16px; }
+  .site-language-switch svg { width:22px; height:22px; }
+}
+@media(max-width:459px) {
+  [data-site-header] { gap:3px; }
+  .site-header-tools { gap:2px; }
+  [data-site-header] .site-header-tools .site-gitee { width:18px; }
+  [data-site-header] .site-header-tools .site-gitee img { width:18px; height:18px; }
+  [data-site-header] .site-header-tools .site-theme-toggle { width:22px; }
+  [data-site-header] .site-header-tools .site-theme-toggle svg { width:20px; height:20px; }
+  [data-site-header] .site-header-tools .site-search,
+  [data-site-header] .site-header-tools .site-search button[data-open-modal] { width:24px; }
+  [data-site-header] .site-header-tools .site-search button[data-open-modal] > svg { width:20px; height:20px; }
+  [data-site-header] .site-header-tools .site-language-switch { --site-language-size:40px; gap:2px; font-size:14px; }
+  .site-language-switch svg { width:16px; height:16px; }
+}

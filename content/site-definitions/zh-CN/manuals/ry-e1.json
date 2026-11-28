@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "ry-e1",
+  "kind": "product",
+  "title": "RY-E1 智能交互平台",
+  "sourceDirectory": "zh-CN/products/ecosystem/ry-e1/documents/manual",
+  "assetBase": "zh-CN/products/ecosystem/ry-e1/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "产品介绍",
+      "path": "/products/ry-e1/index.html",
+      "source": "zh-CN/products/ecosystem/ry-e1/documents/manual/index.md",
+      "headingsMeta": true,
+      "order": 0,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "specifications",
+      "title": "技术规格与机械参数",
+      "path": "/products/ry-e1/specifications.html",
+      "source": "zh-CN/products/ecosystem/ry-e1/documents/manual/specifications.md",
+      "headingsMeta": true,
+      "order": 1,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "functions",
+      "title": "功能详细规格",
+      "path": "/products/ry-e1/functions.html",
+      "source": "zh-CN/products/ecosystem/ry-e1/documents/manual/functions.md",
+      "headingsMeta": true,
+      "order": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "structure",
+      "title": "结构与外观",
+      "path": "/products/ry-e1/structure.html",
+      "source": "zh-CN/products/ecosystem/ry-e1/documents/manual/structure.md",
+      "headingsMeta": true,
+      "order": 3,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "usage",
+      "title": "使用与安全规范",
+      "path": "/products/ry-e1/usage.html",
+      "source": "zh-CN/products/ecosystem/ry-e1/documents/manual/usage.md",
+      "headingsMeta": true,
+      "order": 4,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "service",
+      "title": "服务与版本信息",
+      "path": "/products/ry-e1/service.html",
+      "source": "zh-CN/products/ecosystem/ry-e1/documents/manual/service.md",
+      "headingsMeta": true,
+      "order": 5,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ry-e1",
+  "navigationTitle": "RY-E1睿研智能交互平台用户使用手册"
+}

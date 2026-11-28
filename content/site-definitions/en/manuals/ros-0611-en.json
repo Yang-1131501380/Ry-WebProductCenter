@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ros-0611-en",
+  "locale": "en",
+  "translationOf": "ros-0611",
+  "kind": "software",
+  "title": "0611 ROS Operation Document",
+  "navigationTitle": "0611 ROS",
+  "sourceDirectory": "en/products/hands/common/documents/ros-0611",
+  "assetBase": "en/products/hands/common/documents/ros-0611",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "0611 ROS Operation Document",
+      "path": "/en/products/ros-0611/index.html",
+      "source": "en/products/hands/common/documents/ros-0611/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    }
+  ]
+}

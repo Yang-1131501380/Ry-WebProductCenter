@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ry-h1-16-a2-en",
+  "kind": "product",
+  "locale": "en",
+  "translationOf": "ry-h1-16-a2",
+  "title": "RY-H1(16)-A2 Dexterous Hand",
+  "sourceDirectory": "en/products/hands/ry-h1-16-a2/documents/manual",
+  "assetBase": "en/products/hands/ry-h1-16-a2/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "Product Introduction and Quick Start",
+      "path": "/en/products/ry-h1-16-a2/index.html",
+      "source": "en/products/hands/ry-h1-16-a2/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "specifications",
+      "title": "Technical Parameters and Mechanical Data",
+      "path": "/en/products/ry-h1-16-a2/specifications.html",
+      "source": "en/products/hands/ry-h1-16-a2/documents/manual/specifications.md",
+      "order": 1,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "protocol",
+      "title": "Communication Protocol",
+      "path": "/en/products/ry-h1-16-a2/protocol.html",
+      "source": "en/products/hands/ry-h1-16-a2/documents/manual/protocol.md",
+      "order": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "sdk",
+      "title": "SDK and Secondary Development",
+      "path": "/en/products/ry-h1-16-a2/sdk.html",
+      "source": "en/products/hands/ry-h1-16-a2/documents/manual/sdk.md",
+      "order": 3,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "software",
+      "title": "Host Computer Usage",
+      "path": "/en/products/ry-h1-16-a2/software.html",
+      "fragments": [
+        {
+          "kind": "markdown",
+          "file": "en/products/hands/ry-h1-16-a2/documents/manual/software-title.md"
+        },
+        {
+          "kind": "markdown",
+          "file": "en/products/hands/ry-h1-16-a2/documents/manual/software-installation-drivers.md"
+        },
+        {
+          "kind": "markdown",
+          "file": "en/products/hands/ry-h1-16-a2/documents/manual/software.md"
+        }
+      ],
+      "order": 4,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "faq",
+      "title": "FAQ and Support",
+      "path": "/en/products/ry-h1-16-a2/faq.html",
+      "source": "en/products/hands/ry-h1-16-a2/documents/manual/faq.md",
+      "order": 5,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ry-h1-16-a2",
+  "navigationTitle": "RY-H1(16)-A2 Dexterous Hand User Manual"
+}

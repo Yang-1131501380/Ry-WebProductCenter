@@ -1,0 +1,341 @@
+{
+  "scripts/runtime/collab-ops/retention.mjs": {
+    "eslint(complexity)": 1
+  },
+  "scripts/runtime/images/compress-images.mjs": {
+    "eslint(complexity)": 1
+  },
+  "scripts/runtime/model/build-model.mjs": {
+    "eslint(complexity)": 2,
+    "unicorn(no-useless-fallback-in-spread)": 1
+  },
+  "scripts/runtime/model/chapters.mjs": {
+    "eslint(complexity)": 2
+  },
+  "scripts/runtime/model/markdown.mjs": {
+    "eslint(no-unused-vars)": 1,
+    "typescript(restrict-template-expressions)": 2
+  },
+  "scripts/runtime/model/migrate.mjs": {
+    "eslint(no-unused-vars)": 2
+  },
+  "scripts/runtime/model/parity.mjs": {
+    "eslint(complexity)": 1,
+    "unicorn(no-new-array)": 1
+  },
+  "scripts/runtime/model/preview.mjs": {
+    "eslint(no-unused-vars)": 1,
+    "typescript(require-array-sort-compare)": 2
+  },
+  "scripts/runtime/site/create-navigation-artwork.mjs": {
+    "typescript(no-misused-spread)": 1
+  },
+  "scripts/runtime/storage/upload-plan.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1,
+    "eslint(no-unused-vars)": 1
+  },
+  "scripts/runtime/storage/upload-qshell.mjs": {
+    "eslint(complexity)": 1
+  },
+  "scripts/runtime/storage/upload-run.mjs": {
+    "eslint(complexity)": 1
+  },
+  "scripts/runtime/storage/upload.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/collab/chapter-render.ts": {
+    "typescript(no-non-null-assertion)": 2
+  },
+  "src/collab/import/apply.ts": {
+    "eslint(complexity)": 1,
+    "typescript(no-base-to-string)": 1,
+    "typescript(restrict-template-expressions)": 1
+  },
+  "src/collab/import/hand-software-links.ts": {
+    "eslint(complexity)": 1
+  },
+  "src/collab/import/plan.ts": {
+    "eslint(complexity)": 3,
+    "typescript(no-explicit-any)": 9,
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/publish/prepare.ts": {
+    "eslint(complexity)": 2
+  },
+  "src/collab/publish/run.ts": {
+    "eslint(complexity)": 1
+  },
+  "src/collab/publish/snapshot.ts": {
+    "eslint(complexity)": 1
+  },
+  "src/collab/resources/batch.ts": {
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/resources/replace.ts": {
+    "typescript(no-non-null-assertion)": 2
+  },
+  "src/collab/resources/storage.ts": {
+    "eslint(complexity)": 1,
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/server/api.ts": {
+    "eslint(complexity)": 1,
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/server/chapter-preview.ts": {
+    "eslint(complexity)": 1,
+    "typescript(no-non-null-assertion)": 3
+  },
+  "src/collab/server/history.ts": {
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/server/products-migration.ts": {
+    "eslint(complexity)": 1
+  },
+  "src/collab/server/publication-status.ts": {
+    "typescript(no-misused-promises)": 1
+  },
+  "src/collab/server/spreadsheet-preview.ts": {
+    "typescript(no-non-null-assertion)": 2
+  },
+  "src/collab/server/sync.ts": {
+    "typescript(no-misused-promises)": 3
+  },
+  "src/collab/server/tree.ts": {
+    "eslint(complexity)": 1,
+    "typescript(no-misused-spread)": 1,
+    "typescript(no-non-null-assertion)": 4
+  },
+  "src/collab/ui/Chapter.tsx": {
+    "eslint(complexity)": 2
+  },
+  "src/collab/ui/LinkTool.tsx": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1,
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/ui/Outline.tsx": {
+    "eslint(complexity)": 2,
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/ui/Presence.tsx": {
+    "typescript(no-non-null-assertion)": 2
+  },
+  "src/collab/ui/ProductBar.tsx": {
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/ui/Publication.tsx": {
+    "eslint(complexity)": 1,
+    "typescript(no-misused-promises)": 4
+  },
+  "src/collab/ui/TableControls.tsx": {
+    "typescript(no-non-null-assertion)": 3
+  },
+  "src/collab/ui/Tree.tsx": {
+    "eslint(complexity)": 1,
+    "typescript(no-misused-promises)": 3
+  },
+  "src/collab/ui/main.tsx": {
+    "eslint(complexity)": 2,
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/collab/ui/sections.ts": {
+    "typescript(no-non-null-assertion)": 2
+  },
+  "src/collab/ui/useTree.ts": {
+    "eslint(complexity)": 1
+  },
+  "src/core/content/asset-publication.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1
+  },
+  "src/core/content/collab-paths.mjs": {
+    "eslint(no-control-regex)": 1
+  },
+  "src/core/content/excel-preview-data.mjs": {
+    "eslint(complexity)": 3
+  },
+  "src/core/content/file-preview-data.mjs": {
+    "eslint(complexity)": 2,
+    "eslint(no-control-regex)": 1
+  },
+  "src/core/content/layout.mjs": {
+    "eslint(no-unused-vars)": 1
+  },
+  "src/core/content/manual-layout.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1
+  },
+  "src/core/editor/markdown.mjs": {
+    "eslint(complexity)": 4
+  },
+  "src/core/filesystem/resource-files.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1
+  },
+  "src/core/markdown/heading-slug.mjs": {
+    "eslint(no-control-regex)": 1
+  },
+  "src/core/markdown/layout.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/core/markdown/links.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/core/markdown/resources.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/core/markdown/tables.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/core/model/model-io.mjs": {
+    "eslint(complexity)": 1,
+    "typescript(require-array-sort-compare)": 1
+  },
+  "src/core/model/render.mjs": {
+    "eslint(complexity)": 5,
+    "eslint(no-unused-vars)": 1,
+    "unicorn(no-useless-fallback-in-spread)": 1
+  },
+  "src/core/model/validate.mjs": {
+    "eslint(complexity)": 6,
+    "eslint(no-control-regex)": 2,
+    "eslint(no-unused-vars)": 1
+  },
+  "src/core/site/category-pagination.mjs": {
+    "typescript(no-base-to-string)": 1
+  },
+  "src/core/site/config-model.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 2
+  },
+  "src/core/site/english-pages.mjs": {
+    "eslint(no-unused-vars)": 1,
+    "unicorn(no-useless-spread)": 1
+  },
+  "src/core/site/navigation-labels.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/core/site/page-frame.mjs": {
+    "eslint(complexity)": 3,
+    "eslint(no-useless-escape)": 1
+  },
+  "src/core/site/reading-navigation-client.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/core/site/render.mjs": {
+    "eslint(complexity)": 2
+  },
+  "src/site/build/archive-index.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1
+  },
+  "src/site/build/category-bundles.mjs": {
+    "eslint(no-control-regex)": 1
+  },
+  "src/site/build/downloads-data.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/build/load-resources.mjs": {
+    "eslint(complexity)": 2
+  },
+  "src/site/build/page-frontmatter.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/build/prepare-docs.mjs": {
+    "eslint(complexity)": 1,
+    "typescript(require-array-sort-compare)": 2
+  },
+  "src/site/build/product-chapters.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/build/resource-delivery.mjs": {
+    "eslint(complexity)": 2,
+    "eslint(no-control-regex)": 1
+  },
+  "src/site/build/site-output.mjs": {
+    "eslint(complexity)": 1,
+    "typescript(await-thenable)": 1
+  },
+  "src/site/build/snapshot-input.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/build/software-chapters.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/build/static-files.mjs": {
+    "eslint(complexity)": 1,
+    "eslint(no-control-regex)": 1
+  },
+  "src/site/build/used-resources.mjs": {
+    "typescript(require-array-sort-compare)": 2
+  },
+  "src/site/build/verify-resource-delivery.mjs": {
+    "eslint(complexity)": 1,
+    "unicorn(no-new-array)": 1
+  },
+  "src/site/build/verify-site-output.mjs": {
+    "eslint(complexity)": 2,
+    "eslint(no-control-regex)": 1
+  },
+  "src/site/build/verify-snapshot.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/src/components/ThemeToggle.astro": {
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/site/src/env.d.ts": {
+    "typescript(no-explicit-any)": 1
+  },
+  "src/site/theme/ExcelPreview.vue": {
+    "typescript(no-non-null-assertion)": 1
+  },
+  "src/site/theme/FilePreview.vue": {
+    "eslint(complexity)": 1
+  },
+  "src/site/theme/FilePreviewPage.vue": {
+    "typescript(no-explicit-any)": 1
+  },
+  "src/site/theme/code-copy.ts": {
+    "typescript(no-misused-promises)": 1
+  },
+  "src/site/theme/preview-utils.ts": {
+    "eslint(no-control-regex)": 1
+  },
+  "src/site/theme/site-navigation.ts": {
+    "eslint(complexity)": 1,
+    "typescript(no-non-null-assertion)": 3
+  },
+  "src/site/theme/styles.mjs": {
+    "eslint(complexity)": 1
+  },
+  "src/site/theme/table-of-contents.ts": {
+    "eslint(complexity)": 1
+  },
+  "tests/collab/backend.test.mjs": {
+    "typescript(no-floating-promises)": 1,
+    "typescript(require-array-sort-compare)": 1,
+    "unicorn(prefer-string-starts-ends-with)": 2
+  },
+  "tests/collab/browser.test.mjs": {
+    "typescript(no-floating-promises)": 1,
+    "typescript(restrict-template-expressions)": 1
+  },
+  "tests/collab/editor-journey.test.mjs": {
+    "typescript(no-floating-promises)": 1
+  },
+  "tests/collab/hand-software-links.test.mjs": {
+    "typescript(no-floating-promises)": 2
+  },
+  "tests/collab/pilot.test.mjs": {
+    "typescript(no-floating-promises)": 3
+  },
+  "tests/collab/workbench-browser-fixes.test.mjs": {
+    "typescript(no-floating-promises)": 1,
+    "typescript(no-misused-promises)": 1
+  },
+  "tests/collab/workbench-fixes.test.mjs": {
+    "typescript(no-floating-promises)": 4
+  }
+}

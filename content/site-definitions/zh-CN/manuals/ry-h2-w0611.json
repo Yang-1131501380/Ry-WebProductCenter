@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "ry-h2-w0611",
+  "kind": "product",
+  "title": "RY-H2-W0611 灵巧手",
+  "sourceDirectory": "zh-CN/products/hands/ry-h2-w0611/documents/manual",
+  "assetBase": "zh-CN/products/hands/ry-h2-w0611/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "产品介绍与快速开始",
+      "path": "/products/ry-h2-w0611/index.html",
+      "source": "zh-CN/products/hands/ry-h2-w0611/documents/manual/index.md",
+      "order": 0,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "specifications",
+      "title": "技术参数与机械资料",
+      "path": "/products/ry-h2-w0611/specifications.html",
+      "source": "zh-CN/products/hands/ry-h2-w0611/documents/manual/specifications.md",
+      "order": 1,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "protocol",
+      "title": "通信协议",
+      "path": "/products/ry-h2-w0611/protocol.html",
+      "source": "zh-CN/products/hands/ry-h2-w0611/documents/manual/protocol.md",
+      "order": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "sdk",
+      "title": "SDK 与二次开发",
+      "path": "/products/ry-h2-w0611/sdk.html",
+      "source": "zh-CN/products/hands/ry-h2-w0611/documents/manual/sdk.md",
+      "order": 3,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "faq",
+      "title": "常见问题与支持",
+      "path": "/products/ry-h2-w0611/faq.html",
+      "source": "zh-CN/products/hands/ry-h2-w0611/documents/manual/faq.md",
+      "order": 4,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ry-h2-w0611",
+  "navigationTitle": "RY-H2-W0611 灵巧手用户使用手册"
+}

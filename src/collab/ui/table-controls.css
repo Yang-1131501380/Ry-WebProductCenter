@@ -1,0 +1,22 @@
+/* Context tools live above the scrollport; the selected cell is never under a floating bar. */
+.context-slot { display:flex; align-items:center; flex-wrap:wrap; gap:var(--s1); padding:var(--s1) var(--ry-page-gutter); padding-inline-start:var(--editor-inset, var(--ry-page-gutter)); z-index:2; background:var(--brand-wash) }
+.context-slot:empty { display:none }
+.chapter-table-controls,.image-controls,.control-group,.width-form,.width-form label,.width-input,.context-label { display:inline-flex; gap:var(--s1); align-items:center }
+.chapter-table-controls,.image-controls { flex-wrap:wrap; min-height:36px; gap:var(--s2); font-size:var(--xs); color:var(--secondary) }
+.context-label { color:var(--brand-dark); font-weight:var(--bold) }
+.context-slot .icon-button { width:28px; height:28px }
+.control-group { border-left:1px solid var(--brand-line); padding-left:var(--s2) }
+.width-input { background:var(--paper); border:1px solid var(--line-strong); border-radius:var(--r1); padding-right:var(--s1); color:var(--muted) }
+.width-input:focus-within { outline:2px solid var(--brand); outline-offset:1px }
+.workbench .width-input input { width:50px; border:0; outline:0; padding:var(--s1); font:var(--xs)/1.45 ui-monospace,Consolas,monospace; appearance:textfield; color:var(--ink) }
+.width-input input::-webkit-inner-spin-button { -webkit-appearance:none }
+.width-form .icon-button { background:var(--brand-tint); color:var(--brand-dark) }
+.replace-context { border:0; color:var(--brand-dark); font-size:var(--xs); margin-block:var(--s1) }
+/* ProseMirror keeps the heading row in tbody, so offset the site's striping. */
+.workbench-chapter .tiptap .tableWrapper tbody:has(> tr:first-child > th):not(:has(> tr:first-child > td)) > tr { background: transparent }
+.workbench-chapter .tiptap .tableWrapper tbody:has(> tr:first-child > th):not(:has(> tr:first-child > td)) > tr:nth-child(odd):not(:first-child) { background: var(--manual-table-stripe) }
+.workbench-chapter .tiptap .tableWrapper tbody:has(> tr:first-child > th):not(:has(> tr:first-child > td)) > tr:hover { background: var(--manual-table-hover) }
+.workbench-chapter .tiptap :is(th,td)[data-active-cell] { box-shadow:inset 0 0 0 2px var(--brand); }
+.workbench-chapter .tiptap .column-resize-handle { background:var(--brand) }
+.workbench-chapter .resize-cursor,.workbench-chapter .resize-cursor * { cursor:col-resize !important }
+@media (max-width:760px) { .chapter-table-controls,.control-group { gap:2px } .control-group { padding-left:var(--s1) } }

@@ -1,0 +1,141 @@
+@import "./fonts/noto-sans-sc.css";
+
+:root {
+  --ry-font-navigation: "Noto Sans SC Navigation", "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  --ry-background: #ffffff;
+  --ry-background-soft: #f2f0fd;
+  --ry-background-current: #e9e6fb;
+  --ry-text: #111111;
+  --ry-action-text: #111111;
+  --ry-text-muted: #111111;
+  --ry-divider: #e5e7eb;
+  --ry-accent: #b8b2ec;
+  --ry-accent-hover: #a199e9;
+  --ry-accent-soft: rgb(184 178 236 / 24%);
+  --ry-resource-link: #111111;
+  --ry-link: #2469a5;
+  --ry-link-hover: #1d5688;
+  --ry-warning: #b7791f;
+  --ry-warning-soft: #b7791f18;
+  --ry-directory-accent: #644078;
+  --ry-directory-hover: #563568;
+  --ry-directory-soft: rgb(86 53 104 / 9%);
+  --ry-pagination-border: var(--ry-divider);
+  --ry-table-background: #ffffff;
+  --ry-table-header: #f3f4f6;
+  --ry-table-border: #e5e7eb;
+  --ry-table-stripe: #fafafa;
+  --ry-table-hover: #f0f1f3;
+  --ry-table-code: #f3f4f6;
+  --ry-font-base: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ry-layout-desktop: 1;
+  --ry-content-width: 75%;
+  --ry-content-max-width: var(--site-content-width, 960px);
+  /* PC 手册正文列占正文与右侧目录总宽度的比例，按参考页默认为 75%。 */
+  --ry-doc-content-ratio: var(--ry-desktop-content-width, 75%);
+  --ry-image-max-width: 80%;
+  --ry-image-pair-width: 680px;
+  --ry-image-width-limit: 640px;
+  --ry-image-height-limit: min(60vh, 480px);
+  --ry-image-content-width: 85%;
+  --ry-table-image-width-limit: 420px;
+  --ry-table-image-height-limit: min(45vh, 360px);
+  --ry-page-gutter: clamp(24px, 2.5vw, 40px);
+  --ry-sidebar-gutter: 20px;
+  --ry-current-radius: 6px;
+  --ry-font-size-body: 12px;
+  --ry-font-size-ui: 14px;
+  /* Navigation sizing stays independent of document body and table typography. */
+  --ry-font-size-nav: 20px;
+  --ry-font-size-sidebar: 18.8px;
+  --ry-font-size-small: 13px;
+  --ry-font-size-toolbar: 16px;
+  --ry-font-size-table: 12px;
+  --ry-line-height-table: 1.6;
+  --ry-table-cell-padding: 12px 16px;
+  --ry-table-cell-min-width: 6rem;
+  /* 正文留白参考 https://io-ai.tech/telexperience/docs/glove2/user-guide/ */
+  --ry-content-space: 20px;
+  --ry-table-space: 16px;
+  --ry-line-height-body: 1.85;
+  --ry-heading-space-before: 52px;
+  --ry-subheading-space-before: 40px;
+  --ry-minor-heading-space-before: 32px;
+  --ry-heading-space-after: 32px;
+  --ry-title-space-after: 36px;
+  --ry-anchor-offset: 100px;
+  --ry-preview-toolbar-padding: 12px 20px;
+  --ry-office-background: #f3f4f6;
+  --ry-file-background: #fff;
+  --ry-file-text: #24292e;
+  --ry-sheet-grid: #e5e7eb;
+  --ry-markdown-code-background: #f3f4f6;
+  --ry-markdown-code-text: #24292e;
+  --ry-preview-code-background: #f3f4f6;
+  --ry-preview-code-text: #24292e;
+  --ry-preview-code-gutter: #6e7781;
+  --ry-preview-code-gutter-border: #ddd;
+}
+
+:root[data-theme='dark'], .dark {
+  --ry-background: #1b1b1f;
+  --ry-background-soft: #202127;
+  --ry-background-current: #2e3136;
+  --ry-text: #dfdfd6;
+  --ry-text-muted: #a4a4ac;
+  --ry-divider: #3c3f44;
+  --ry-accent: #a199e9;
+  --ry-accent-hover: #c7c3f3;
+  --ry-accent-soft: rgb(161 153 233 / 22%);
+  --ry-resource-link: #dfdfd6;
+  --ry-link: #8ec5ff;
+  --ry-link-hover: #b3d8ff;
+  --ry-directory-accent: #c7a6df;
+  --ry-directory-hover: #d4b9e8;
+  --ry-directory-soft: rgb(199 166 223 / 15%);
+  --ry-pagination-border: var(--ry-divider);
+  --ry-table-background: #1b1b1f;
+  --ry-table-header: #28282d;
+  --ry-table-border: #3c3f44;
+  --ry-table-stripe: #202127;
+  --ry-table-hover: #2e3136;
+  --ry-table-code: #28282d;
+  --ry-markdown-code-background: #24292e;
+  --ry-markdown-code-text: #e1e4e8;
+  --ry-preview-code-background: #24292e;
+  --ry-preview-code-text: #e1e4e8;
+  --ry-preview-code-gutter: #959da5;
+  --ry-preview-code-gutter-border: #444d56;
+}
+
+@media (min-width: 768px) {
+  :root { --ry-image-content-width: var(--ry-desktop-image-content-width, 85%); }
+}
+
+/* 桌面恢复阅读字号，窄屏沿用紧凑正文。 */
+@media (min-width: 60rem) {
+  :root {
+    --ry-font-base: "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+    --ry-font-size-body: 16px;
+    --ry-font-size-table: 16px;
+    --ry-font-size-sidebar: 15.04px;
+    --ry-line-height-body: 1.65;
+  }
+}
+
+/* JS 读取布局状态与锚点偏移，避免重复维护媒体查询和导航高度。 */
+@media (width < 60rem) {
+  :root {
+    --ry-layout-desktop: 0;
+    --ry-page-gutter: 20px;
+    --ry-content-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --ry-page-gutter: 18px;
+    --ry-preview-toolbar-padding: 10px 12px;
+    --ry-image-content-width: 94%;
+  }
+}

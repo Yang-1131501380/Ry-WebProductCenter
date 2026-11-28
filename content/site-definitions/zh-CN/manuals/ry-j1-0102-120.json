@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "ry-j1-0102-120",
+  "kind": "product",
+  "title": "RY-J1-0102-120 二指夹爪",
+  "sourceDirectory": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual",
+  "assetBase": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual",
+  "chapters": [
+    {
+      "id": "index",
+      "title": "产品介绍与快速开始",
+      "path": "/products/ry-j1-0102-120/index.html",
+      "source": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual/index.md",
+      "headingsMeta": true,
+      "order": 0,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "specifications",
+      "title": "技术参数与机械资料",
+      "path": "/products/ry-j1-0102-120/specifications.html",
+      "source": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual/specifications.md",
+      "headingsMeta": true,
+      "order": 1,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "protocol",
+      "title": "通信协议",
+      "path": "/products/ry-j1-0102-120/protocol.html",
+      "source": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual/protocol.md",
+      "headingsMeta": true,
+      "order": 2,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "sdk",
+      "title": "SDK 与二次开发",
+      "path": "/products/ry-j1-0102-120/sdk.html",
+      "source": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual/sdk.md",
+      "headingsMeta": true,
+      "order": 3,
+      "hidden": false,
+      "children": []
+    },
+    {
+      "id": "faq",
+      "title": "常见问题与支持",
+      "path": "/products/ry-j1-0102-120/faq.html",
+      "source": "zh-CN/products/grippers/ry-j1-0102-120/documents/manual/faq.md",
+      "headingsMeta": true,
+      "order": 4,
+      "hidden": false,
+      "children": []
+    }
+  ],
+  "productId": "ry-j1-0102-120",
+  "navigationTitle": "RY-J1-0102-120 二指夹爪"
+}

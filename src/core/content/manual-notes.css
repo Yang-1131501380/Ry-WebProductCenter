@@ -1,0 +1,53 @@
+:is(.tiptap, [data-site-content]) .manual-note {
+  --manual-note-accent: #59afd2;
+  --manual-note-title: #276885;
+  margin: 0 0 var(--ry-content-space);
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(12px, 2vw, 18px) clamp(14px, 2.5vw, 22px);
+  border: 1px solid color-mix(in srgb, var(--manual-note-accent) 28%, var(--ry-divider));
+  border-inline-start: 4px solid var(--manual-note-accent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--manual-note-accent) 11%, var(--ry-background));
+  color: inherit;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+:is(.dark, [data-theme='dark']) .manual-note {
+  --manual-note-title: #a0dffd;
+}
+
+:is(.tiptap, [data-site-content]) .manual-note__title {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  margin-bottom: .45em;
+  color: var(--manual-note-title);
+  font-weight: 700;
+}
+
+:is(.tiptap, [data-site-content]) .manual-note__title::before {
+  content: '';
+  flex: none;
+  width: 1.1em;
+  height: 1.1em;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='8.5'/%3E%3Cpath d='M10 9.5v4.5m0-8v.2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+:is(.tiptap, [data-site-content]) .manual-note__body {
+  margin: 0;
+}
+
+:is(.tiptap, [data-site-content]) .manual-note__body > :is(p, ul, ol) {
+  margin: 0 0 .65em;
+}
+
+:is(.tiptap, [data-site-content]) .manual-note__body > :is(ul, ol) {
+  padding-inline-start: 1.5em;
+}
+
+:is(.tiptap, [data-site-content]) .manual-note__body > :last-child {
+  margin-bottom: 0;
+}

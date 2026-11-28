@@ -1,0 +1,10 @@
+.workbench .resource-replace { position: fixed; z-index: 4; font-size: 12px; }
+.resource-comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin: 12px 0; }
+.resource-comparison > div { padding: 9px 10px; border: 1px solid var(--border-hairline); border-radius: 5px; overflow-wrap: anywhere; }
+.resource-comparison small:last-child:not(:first-child) { display: block; margin-top: 4px; }
+.resource-form { display: grid; gap: 8px; }
+.resource-form > button { justify-self: start; }
+.resource-form :is(input[type='file'],code) { max-width: 100%; overflow-wrap: anywhere; }
+.resource-scope { max-height: 14rem; overflow: auto; overflow-wrap: anywhere; padding-inline-start: 1.5rem; }
+.resource-form summary, .resource-form label { cursor: pointer; }
+.resource-result { display: block; color: var(--status-ok); }
